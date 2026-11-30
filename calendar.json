@@ -1333,10 +1333,10 @@
    "niche": "Fintech: corporate cards & spend management for small studios",
    "brand": "Fernhold",
    "palette_hint": "deep forest green + yellow + cream (glass)",
-   "status": "ready-pending-approval",
+   "status": "ready",
    "design_dir": "designs/2026-12-01-am-fernhold-spend-dashboard",
    "image": null,
-   "caption": null,
+   "caption": "Your finance lead shouldn't start the day chasing receipts.\nFintech dashboard UI design: company cards, spend approvals and bills in one glass view\n\nFernhold puts every company card under frosted glass, turns each approval into one yellow tap, and shows a month of spend as a dot matrix where the offsite spike lights itself up.\n\nSave this for your next fintech dashboard\nWhich card would you open first?\n\n#uiux #dashboarddesign #fintechdesign #glassmorphism #fintech",
    "media_id": null,
    "format": "carousel-dashboard",
    "ai": false,
@@ -1351,7 +1351,8 @@
    ],
    "rejected_designs": [
     "designs/2026-12-01-am-skyline-ops-flight-dashboard (owner: niche + card colours rejected, 2026-12-01)"
-   ]
+   ],
+   "approved": "owner said final in session 2026-12-01 01:4x Dhaka: post at the 08:37 slot"
   },
   {
    "id": "2026-12-01-pm",
