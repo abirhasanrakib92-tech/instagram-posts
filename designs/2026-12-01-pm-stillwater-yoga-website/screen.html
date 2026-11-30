@@ -1,0 +1,272 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+:root{--bg:#110D0C;--c1:#1A1513;--c2:#231C19;--ink:#F3ECE6;--ink2:rgba(243,236,230,.72);--ink3:rgba(243,236,230,.48);--clay:#C7795A;--clay2:#E3A487;--lil:#C9B8F0;--line:rgba(255,240,230,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1440px;background:var(--bg);color:var(--ink);font-family:'Manrope';-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
+.f{font-family:'Fraunces';font-weight:300;letter-spacing:-.02em}
+.it{font-family:'Fraunces';font-style:italic;font-weight:300;color:var(--lil)}
+.frame{width:1360px;margin:0 auto}
+.eb{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--clay2)}
+.eb i{width:24px;height:1px;background:var(--clay2)}
+.btn{display:inline-flex;align-items:center;gap:8px;height:52px;padding:0 24px;border-radius:999px;font-size:16px;font-weight:600}
+.btn.c{background:var(--clay);color:#1A0E08}
+.btn.g{border:1px solid rgba(255,240,230,.22);color:var(--ink)}
+.glass{background:rgba(26,20,18,.5);backdrop-filter:blur(20px) saturate(140%);-webkit-backdrop-filter:blur(20px) saturate(140%);border:1px solid rgba(255,240,230,.14)}
+.av{border-radius:50%;background-size:cover;background-position:center 30%;flex:none}
+/* nav */
+nav{height:96px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px;font-family:'Fraunces';font-size:28px;font-weight:400;letter-spacing:-.02em}
+.logo i{width:32px;height:32px;border-radius:50%;border:1.5px solid var(--lil);position:relative}
+.logo i:after{content:"";position:absolute;left:6px;right:6px;top:14px;height:1.5px;background:var(--lil);box-shadow:0 -6px 0 rgba(201,184,240,.5),0 6px 0 rgba(201,184,240,.5)}
+nav ul{display:flex;gap:40px;list-style:none;font-size:16px;color:var(--ink2)}
+nav .r{display:flex;align-items:center;gap:24px;font-size:16px;color:var(--ink2)}
+nav .btn{height:44px;font-size:14px}
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 560px;gap:40px;padding-top:24px;height:880px}
+.hl{display:flex;flex-direction:column;justify-content:space-between;padding:40px 0 8px}
+.hl h1{font-size:120px;line-height:.96;font-weight:300;letter-spacing:-.04em}
+.hl h1 .it{font-size:124px}
+.hl p{font-size:20px;line-height:32px;color:var(--ink2);max-width:520px;margin-top:32px}
+.hl .cta{display:flex;gap:12px;margin-top:40px}
+.next{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);padding-top:24px}
+.next div+div{border-left:1px solid var(--line);padding-left:24px}
+.next b{display:block;font-family:'Fraunces';font-weight:300;font-size:48px;letter-spacing:-.03em;line-height:1}
+.next span{font-size:14px;color:var(--ink3);display:block;margin-top:8px}
+.arch{position:relative;border-radius:280px 280px 32px 32px;background:url(hero.jpg) 68% center/cover;overflow:hidden}
+.arch:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,13,12,0) 55%,rgba(17,13,12,.7))}
+.slot{position:absolute;left:24px;right:24px;bottom:24px;border-radius:24px;padding:20px;z-index:2}
+.slot .top{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--ink2)}
+.slot h4{font-family:'Fraunces';font-weight:400;font-size:28px;letter-spacing:-.02em;margin-top:8px}
+.slot .row{display:flex;align-items:center;justify-content:space-between;margin-top:16px}
+.dots{display:flex;gap:4px}.dots i{width:16px;height:6px;border-radius:4px;background:var(--clay)}.dots i.e{background:rgba(255,255,255,.18)}
+.live{display:inline-flex;align-items:center;gap:8px;height:28px;padding:0 12px;border-radius:999px;font-size:12px;font-weight:600;background:rgba(201,184,240,.16);color:var(--lil)}
+.live i{width:6px;height:6px;border-radius:50%;background:var(--lil)}
+.temp{position:absolute;top:120px;right:24px;border-radius:20px;padding:16px;width:200px;z-index:2;font-size:12px;color:var(--ink2)}
+.temp b{display:block;font-family:'Fraunces';font-weight:300;font-size:40px;color:var(--ink);letter-spacing:-.03em;margin:4px 0}
+/* marquee */
+.mq{margin-top:96px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);height:96px;display:flex;align-items:center;justify-content:space-between;font-family:'Fraunces';font-weight:300;font-size:32px;color:var(--ink2)}
+.mq i{width:8px;height:8px;border-radius:50%;background:var(--clay)}
+.mq .it{color:var(--lil)}
+/* statement */
+.stm{padding:144px 0 0;display:grid;grid-template-columns:240px 1fr;gap:40px}
+.stm p{font-family:'Fraunces';font-weight:300;font-size:48px;line-height:60px;letter-spacing:-.02em}
+.stm p span{color:rgba(243,236,230,.34)}
+/* timetable */
+.tt{margin-top:144px;background:var(--c1);border:1px solid var(--line);border-radius:32px;padding:48px}
+.tth{display:flex;justify-content:space-between;align-items:flex-end}
+.tth h2{font-size:64px;line-height:1;margin-top:16px}
+.days{display:flex;gap:8px}
+.days a{width:80px;height:80px;border-radius:20px;border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;color:var(--ink3);text-transform:uppercase;letter-spacing:.1em}
+.days a b{font-family:'Fraunces';font-weight:300;font-size:28px;color:var(--ink);letter-spacing:0;text-transform:none;margin-top:2px}
+.days a.on{background:var(--lil);border-color:var(--lil);color:#2A2140}.days a.on b{color:#1A1428}
+.ttg{display:grid;grid-template-columns:1fr 400px;gap:32px;margin-top:40px}
+.cl{display:grid;grid-template-columns:96px 1fr 200px 160px 120px;align-items:center;height:96px;border-top:1px solid var(--line);padding:0 8px}
+.cl .tm{font-family:'Fraunces';font-weight:300;font-size:28px}
+.cl .tm small{display:block;font-family:'Manrope';font-size:12px;color:var(--ink3);margin-top:4px}
+.cl h5{font-size:20px;font-weight:600;letter-spacing:-.01em}.cl h5+span{font-size:14px;color:var(--ink3)}
+.cl .tch{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--ink2)}
+.sp{font-size:12px;color:var(--ink3)}.sp .bar{height:4px;border-radius:4px;background:rgba(255,255,255,.1);margin-top:8px;width:120px}.sp .bar i{display:block;height:100%;border-radius:4px;background:var(--clay)}
+.bk{justify-self:end;height:40px;padding:0 20px;border-radius:999px;border:1px solid rgba(255,240,230,.22);display:flex;align-items:center;font-size:14px;font-weight:600}
+.cl.act{background:linear-gradient(90deg,rgba(199,121,90,.16),rgba(199,121,90,0));border-radius:20px;border-top-color:transparent}
+.cl.act .bk{background:var(--clay);border-color:var(--clay);color:#1A0E08}
+.lvl{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;margin-left:8px;vertical-align:3px}
+.l1{background:rgba(201,184,240,.14);color:var(--lil)}.l2{background:rgba(199,121,90,.16);color:var(--clay2)}
+.side{border-radius:24px;overflow:hidden;position:relative;background:url(class.jpg) 40% center/cover}
+.side:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,13,12,.1),rgba(17,13,12,.85))}
+.side .in{position:absolute;left:24px;right:24px;bottom:24px;z-index:2}
+.side h3{font-size:40px;line-height:44px}
+.side p{font-size:14px;line-height:22px;color:var(--ink2);margin-top:12px}
+/* lake */
+.lake{margin-top:144px;height:640px;border-radius:32px;background:url(lake.jpg) center 62%/cover;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:56px}
+.lake:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,13,12,.7),rgba(17,13,12,.1) 70%)}
+.lake>*{position:relative}
+.lake h2{font-size:96px;line-height:96px;max-width:760px}
+.ls{display:flex;gap:16px}
+.ls div{border-radius:24px;padding:20px 24px;width:232px}
+.ls b{font-family:'Fraunces';font-weight:300;font-size:48px;letter-spacing:-.03em;display:block}
+.ls span{font-size:14px;color:var(--ink2)}
+/* teachers */
+.sec{margin-top:144px}
+.sh{display:flex;justify-content:space-between;align-items:flex-end}
+.sh h2{font-size:64px;line-height:68px;margin-top:16px}
+.sh p{max-width:400px;font-size:16px;line-height:26px;color:var(--ink2)}
+.tg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.tc{background:var(--c1);border:1px solid var(--line);border-radius:28px;padding:24px;height:400px;display:flex;flex-direction:column;justify-content:space-between}
+.tc .ph{width:144px;height:176px;border-radius:72px 72px 20px 20px;background-size:cover;background-position:center 30%}
+.tc h4{font-family:'Fraunces';font-weight:400;font-size:28px;letter-spacing:-.02em}
+.tc .rl{font-size:14px;color:var(--ink3);margin-top:4px}
+.tc .tags{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.tc .tags span{font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--ink2)}
+.tc.lit{background:linear-gradient(170deg,#3A2A44,#1A1513 70%);border-color:rgba(201,184,240,.3)}
+/* pricing table */
+.pt{margin-top:48px;border:1px solid var(--line);border-radius:32px;overflow:hidden}
+.pr{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;align-items:center;min-height:72px;border-top:1px solid var(--line)}
+.pr>div{padding:0 32px}
+.pr:first-child{border-top:0}
+.pr .k{font-size:16px;color:var(--ink2)}
+.pr.hd{min-height:200px;align-items:stretch}
+.pr.hd>div{padding-top:32px;padding-bottom:32px;display:flex;flex-direction:column;justify-content:space-between}
+.pr.hd h5{font-size:16px;font-weight:600}
+.pr.hd b{font-family:'Fraunces';font-weight:300;font-size:56px;letter-spacing:-.03em;line-height:1}
+.pr.hd b small{font-family:'Manrope';font-size:14px;color:var(--ink3);letter-spacing:0;margin-left:4px}
+.hot{background:rgba(199,121,90,.1);border-left:1px solid rgba(199,121,90,.4);border-right:1px solid rgba(199,121,90,.4)}
+.pr .hot{height:100%;display:flex;align-items:center}
+.pr.hd .hot{display:flex}
+.pop{align-self:flex-start;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--clay);color:#1A0E08}
+.ck{color:var(--lil)}.no{color:rgba(243,236,230,.28)}
+.pr.ft{min-height:96px}
+.pr.ft .btn{height:44px;font-size:14px}
+/* testimonial */
+.tst{margin-top:144px;display:grid;grid-template-columns:520px 1fr;gap:16px;height:560px}
+.tst .pic{border-radius:32px;background:url(class.jpg) 18% center/cover}
+.tst .q{background:var(--c1);border:1px solid var(--line);border-radius:32px;padding:56px;display:flex;flex-direction:column;justify-content:space-between}
+.tst blockquote{font-family:'Fraunces';font-weight:300;font-size:44px;line-height:56px;letter-spacing:-.02em}
+.who{display:flex;align-items:center;gap:16px}
+.who b{display:block;font-size:16px}.who span{font-size:14px;color:var(--ink3)}
+.stars{margin-left:auto;display:flex;gap:4px}
+/* footer */
+.foot{margin-top:144px;margin-bottom:40px;border-radius:32px;overflow:hidden;position:relative;background:url(lake.jpg) center 85%/cover}
+.foot:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,13,12,.94) 0%,rgba(17,13,12,.82) 55%,rgba(17,13,12,.35))}
+.foot>*{position:relative}
+.fc{padding:80px 56px 0;text-align:center}
+.fc h2{font-size:88px;line-height:92px}
+.fc p{font-size:18px;color:var(--ink2);margin-top:20px}
+.fc .cta{display:flex;justify-content:center;gap:12px;margin-top:32px}
+.fl{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;padding:96px 56px 0;font-size:14px;color:var(--ink2)}
+.fl h6{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);font-weight:600;margin-bottom:16px}
+.fl li{list-style:none;line-height:32px}
+.nl{display:flex;align-items:center;justify-content:space-between;height:56px;border-radius:999px;padding:0 6px 0 20px;margin-top:16px;color:var(--ink3)}
+.nl a{height:44px;width:44px;border-radius:50%;background:var(--clay);display:grid;place-items:center}
+.wm{font-family:'Fraunces';font-weight:300;font-size:288px;letter-spacing:-.05em;line-height:.8;text-align:center;padding:48px 0 32px;color:rgba(243,236,230,.92)}
+.wm .it{color:var(--lil)}
+.fb{display:flex;justify-content:space-between;padding:0 56px 32px;font-size:12px;color:var(--ink3)}
+</style></head>
+<body>
+<div class="frame">
+ <nav>
+  <div class="logo"><i></i>Stillwater</div>
+  <ul><li>Classes</li><li>Timetable</li><li>Teachers</li><li>Retreats</li><li>Membership</li></ul>
+  <div class="r"><span>Sign in</span><a class="btn c">Book a class{{icon:arrow-up-right:16:#1A0E08:2}}</a></div>
+ </nav>
+
+ <section class="hero">
+  <div class="hl">
+   <div>
+    <span class="eb"><i></i>Yoga &amp; breath studio · Since 2019</span>
+    <h1 style="margin-top:28px">Breathe <span class="it">slower.</span><br>Move <span class="it">softer.</span></h1>
+    <p>Small candlelit classes, heated floors and teachers who learn your name. Forty-two classes a week, never more than fourteen mats.</p>
+    <div class="cta"><a class="btn c">Try a week for $25{{icon:arrow-right:16:#1A0E08:2}}</a><a class="btn g">{{icon:calendar:16:#F3ECE6}}See tonight's classes</a></div>
+    <div style="display:flex;align-items:center;gap:16px;margin-top:40px"><div style="display:flex"><div class="av" style="width:44px;height:44px;margin-left:0px;border:2px solid #110D0C;background-image:url(sofia.jpg)"></div><div class="av" style="width:44px;height:44px;margin-left:-12px;border:2px solid #110D0C;background-image:url(kenji.jpg)"></div><div class="av" style="width:44px;height:44px;margin-left:-12px;border:2px solid #110D0C;background-image:url(amara.jpg)"></div><div class="av" style="width:44px;height:44px;margin-left:-12px;border:2px solid #110D0C;background-image:url(olivia.jpg)"></div></div><div style="font-size:14px;line-height:20px;color:var(--ink2)"><b style="color:var(--ink);font-weight:600">860 members</b> breathe here every week<br>Booked out most nights after 19:00</div></div>
+   </div>
+   <div class="next">
+    <div><b>42</b><span>classes every week</span></div>
+    <div><b>14</b><span>mats per room, max</span></div>
+    <div><b>4.9</b><span>from 1,280 reviews</span></div>
+   </div>
+  </div>
+  <div class="arch">
+   <div class="temp glass">Studio two, right now<b>31°C</b>heated floor · lights at 20%</div>
+   <div class="slot glass">
+    <div class="top"><span class="live"><i></i>Starts in 40 min</span><span>Tue 1 Dec · 20:30</span></div>
+    <h4>Candlelit Yin &amp; sound bath</h4>
+    <div class="row">
+     <div style="display:flex;align-items:center;gap:12px"><div class="av" style="width:40px;height:40px;background-image:url(mei.jpg)"></div><div style="font-size:14px">Mei Tanaka<div style="color:var(--ink3);font-size:12px">75 min · all levels</div></div></div>
+     <div style="text-align:right;font-size:12px;color:var(--ink2)"><div class="dots" style="margin-bottom:8px"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="e"></i><i class="e"></i><i class="e"></i></div>3 of 14 mats left</div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <div class="mq"><span>Vinyasa</span><i></i><span class="it">Yin</span><i></i><span>Breathwork</span><i></i><span class="it">Sound bath</span><i></i><span>Restorative</span><i></i><span class="it">Prenatal</span><i></i><span>Mobility</span></div>
+
+ <section class="stm">
+  <span class="eb"><i></i>Why Stillwater</span>
+  <p>Most studios sell you a workout. We keep the lights low, the rooms small and the phones in a basket, <span>so the only thing left to do for an hour is breathe, notice and let the day go quiet.</span></p>
+ </section>
+
+ <section class="tt">
+  <div class="tth">
+   <div><span class="eb"><i></i>This week's timetable</span><h2 class="f">Find your <span class="it">hour.</span></h2></div>
+   <div class="days">
+    <a>Mon<b>30</b></a><a class="on">Tue<b>1</b></a><a>Wed<b>2</b></a><a>Thu<b>3</b></a><a>Fri<b>4</b></a><a>Sat<b>5</b></a><a>Sun<b>6</b></a>
+   </div>
+  </div>
+  <div class="ttg">
+   <div>
+    <div class="cl"><div class="tm">06:30<small>60 min</small></div><div><h5>Sunrise Vinyasa<span class="lvl l2">Flow</span></h5><span>Studio one · warm room</span></div><div class="tch"><div class="av" style="width:36px;height:36px;background-image:url(kenji.jpg)"></div>Kenji Sato</div><div class="sp">Full · 2 on waitlist<div class="bar"><i style="width:100%"></i></div></div><a class="bk">Waitlist</a></div>
+    <div class="cl"><div class="tm">09:15<small>45 min</small></div><div><h5>Breath &amp; mobility<span class="lvl l1">Gentle</span></h5><span>Studio two · props provided</span></div><div class="tch"><div class="av" style="width:36px;height:36px;background-image:url(amara.jpg)"></div>Amara Okafor</div><div class="sp">6 of 14 left<div class="bar"><i style="width:57%"></i></div></div><a class="bk">Book</a></div>
+    <div class="cl"><div class="tm">12:30<small>30 min</small></div><div><h5>Lunch break reset<span class="lvl l1">Gentle</span></h5><span>Studio one · no mat needed</span></div><div class="tch"><div class="av" style="width:36px;height:36px;background-image:url(olivia.jpg)"></div>Olivia Grant</div><div class="sp">9 of 14 left<div class="bar"><i style="width:36%"></i></div></div><a class="bk">Book</a></div>
+    <div class="cl"><div class="tm">18:00<small>60 min</small></div><div><h5>Strong flow<span class="lvl l2">Flow</span></h5><span>Studio one · heated 32°C</span></div><div class="tch"><div class="av" style="width:36px;height:36px;background-image:url(kenji.jpg)"></div>Kenji Sato</div><div class="sp">1 of 14 left<div class="bar"><i style="width:93%"></i></div></div><a class="bk">Book</a></div>
+    <div class="cl act"><div class="tm">20:30<small>75 min</small></div><div><h5>Candlelit Yin &amp; sound bath<span class="lvl l1">All levels</span></h5><span>Studio two · heated floor</span></div><div class="tch"><div class="av" style="width:36px;height:36px;background-image:url(mei.jpg)"></div>Mei Tanaka</div><div class="sp">3 of 14 left<div class="bar"><i style="width:79%"></i></div></div><a class="bk">Book</a></div>
+    <div class="cl"><div class="tm">21:50<small>40 min</small></div><div><h5>Sleep nidra<span class="lvl l1">Restorative</span></h5><span>Studio two · blankets on us</span></div><div class="tch"><div class="av" style="width:36px;height:36px;background-image:url(sofia.jpg)"></div>Sofia Alvarez</div><div class="sp">11 of 14 left<div class="bar"><i style="width:21%"></i></div></div><a class="bk">Book</a></div>
+   </div>
+   <div class="side"><div class="in"><span class="eb"><i></i>New here?</span><h3 class="f" style="margin-top:12px">Your first week, <span class="it">$25.</span></h3><p>Seven days, any class, mat and towel included. Most people start with Tuesday's candlelit Yin.</p><a class="btn c" style="margin-top:20px;height:44px;font-size:14px">Start my week{{icon:arrow-right:16:#1A0E08:2}}</a></div></div>
+  </div>
+ </section>
+
+ <section class="lake">
+  <span class="eb" style="color:var(--lil)"><i style="background:var(--lil)"></i>The Stillwater method</span>
+  <h2 class="f">Still water <span class="it">runs</span><br>clear.</h2>
+  <div class="ls">
+   <div class="glass"><b>8 min</b><span>of breathwork opens every class</span></div>
+   <div class="glass"><b>20%</b><span>light level after sunset</span></div>
+   <div class="glass"><b>0</b><span>phones past the front desk</span></div>
+  </div>
+ </section>
+
+ <section class="sec">
+  <div class="sh"><div><span class="eb"><i></i>Teachers</span><h2 class="f">Four teachers.<br><span class="it">Thousands of hours.</span></h2></div><p>Every teacher holds a 500-hour certification and still takes class here twice a week. Ask them anything after.</p></div>
+  <div class="tg">
+   <div class="tc lit"><div class="ph" style="background-image:url(mei.jpg)"></div><div><h4>Mei Tanaka</h4><div class="rl">Founder · Yin &amp; sound</div><div class="tags"><span>14 yrs</span><span>Sound bath</span></div></div></div>
+   <div class="tc"><div class="ph" style="background-image:url(kenji.jpg)"></div><div><h4>Kenji Sato</h4><div class="rl">Vinyasa &amp; strength</div><div class="tags"><span>9 yrs</span><span>Heated flow</span></div></div></div>
+   <div class="tc"><div class="ph" style="background-image:url(amara.jpg)"></div><div><h4>Amara Okafor</h4><div class="rl">Breathwork &amp; mobility</div><div class="tags"><span>11 yrs</span><span>Prenatal</span></div></div></div>
+   <div class="tc"><div class="ph" style="background-image:url(olivia.jpg)"></div><div><h4>Olivia Grant</h4><div class="rl">Restorative &amp; nidra</div><div class="tags"><span>7 yrs</span><span>Sleep</span></div></div></div>
+  </div>
+ </section>
+
+ <section class="sec">
+  <div class="sh"><div><span class="eb"><i></i>Membership</span><h2 class="f">Simple, <span class="it">honest</span> pricing.</h2></div><p>No joining fee. Pause any month you travel. Cancel from the app in two taps.</p></div>
+  <div class="pt">
+   <div class="pr hd"><div><h5 style="color:var(--ink3);font-weight:500">Compare plans</h5><span style="font-size:14px;color:var(--ink3)">Prices in USD, tax included</span></div>
+    <div><h5>Drop in</h5><b>$24<small>/ class</small></b></div>
+    <div class="hot"><span class="pop">Most chosen</span><h5>Unlimited</h5><b>$129<small>/ month</small></b></div>
+    <div><h5>Ten pack</h5><b>$190<small>/ 10 classes</small></b></div></div>
+   <div class="pr"><div class="k">Classes</div><div>One</div><div class="hot">Every class, every day</div><div>Ten, valid 4 months</div></div>
+   <div class="pr"><div class="k">Book ahead</div><div>3 days</div><div class="hot">14 days</div><div>7 days</div></div>
+   <div class="pr"><div class="k">Mat &amp; towel</div><div>$4</div><div class="hot ck">{{icon:check:20:#C9B8F0:2}}</div><div class="ck">{{icon:check:20:#C9B8F0:2}}</div></div>
+   <div class="pr"><div class="k">Bring a friend</div><div class="no">{{icon:minus:20:#5F5753:2}}</div><div class="hot">2 free passes a month</div><div class="no">{{icon:minus:20:#5F5753:2}}</div></div>
+   <div class="pr"><div class="k">Retreat discount</div><div class="no">{{icon:minus:20:#5F5753:2}}</div><div class="hot">15% off</div><div>5% off</div></div>
+   <div class="pr ft"><div></div><div><a class="btn g">Book once</a></div><div class="hot"><a class="btn c">Go unlimited{{icon:arrow-right:16:#1A0E08:2}}</a></div><div><a class="btn g">Buy the pack</a></div></div>
+  </div>
+ </section>
+
+ <section class="tst">
+  <div class="pic"></div>
+  <div class="q">
+   <div>{{icon:quote:40:#C7795A:1.5}}
+   <blockquote style="margin-top:24px">I came for my back. I stayed because Tuesday night is the <span class="it">only hour</span> of my week nobody can reach me.</blockquote></div>
+   <div class="who"><div class="av" style="width:56px;height:56px;background-image:url(sofia.jpg)"></div><div><b>Sofia Alvarez</b><span>Member since 2022 · 212 classes</span></div>
+    <div class="stars">{{icon:star:16:#E3A487:2}}{{icon:star:16:#E3A487:2}}{{icon:star:16:#E3A487:2}}{{icon:star:16:#E3A487:2}}{{icon:star:16:#E3A487:2}}</div></div>
+  </div>
+ </section>
+
+ <footer class="foot">
+  <div class="fc">
+   <h2 class="f">Your mat is <span class="it">waiting.</span></h2>
+   <p>First week $25. Any class, any time, mat included.</p>
+   <div class="cta"><a class="btn c">Try a week for $25{{icon:arrow-right:16:#1A0E08:2}}</a><a class="btn g">Visit the studio</a></div>
+  </div>
+  <div class="fl">
+   <div><h6>Studio</h6><div style="line-height:24px">14 Lakeview Lane, second floor<br>Open daily 06:00 to 22:30</div>
+    <div class="nl glass">Get the weekly timetable<a>{{icon:arrow-right:16:#1A0E08:2}}</a></div></div>
+   <div><h6>Practice</h6><ul><li>Classes</li><li>Timetable</li><li>Private sessions</li><li>Retreats</li></ul></div>
+   <div><h6>Explore</h6><ul><li>Teachers</li><li>Membership</li><li>Gift cards</li><li>Careers</li></ul></div>
+   <div><h6>Follow</h6><ul><li>Instagram</li><li>Spotify playlists</li><li>Newsletter</li><li>Contact</li></ul></div>
+  </div>
+  <div class="wm">Still<span class="it">water</span></div>
+  <div class="fb"><span>© 2026 Stillwater Yoga Studio</span><span>Privacy · Terms · Accessibility</span></div>
+ </footer>
+</div>
+</body></html>

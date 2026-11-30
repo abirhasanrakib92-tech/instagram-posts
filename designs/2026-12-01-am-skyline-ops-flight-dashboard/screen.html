@@ -1,0 +1,287 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="mock-url" content="ops.skylineair.com/hub/dac">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+:root{--ink:#EEF4FF;--ink2:rgba(238,244,255,.74);--ink3:rgba(238,244,255,.52);--sky:#7CC4FF;--or:#FF8A3D;--gr:#5EE0A6;--navy:#0B1428;--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1440px;height:960px;overflow:hidden;font-family:'Geist';color:var(--ink);-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1;background:#060B16}
+.bgimg{position:absolute;inset:-40px;background:url(bg.jpg) center 60%/cover;filter:blur(10px) brightness(.46) saturate(1.2)}
+.bgtint{position:absolute;inset:0;background:radial-gradient(ellipse at 30% 45%,rgba(40,90,170,.28),rgba(0,0,0,0) 60%),radial-gradient(ellipse at 85% 100%,rgba(255,138,61,.16),rgba(0,0,0,0) 50%),linear-gradient(180deg,rgba(6,11,22,.35),rgba(6,11,22,.6))}
+.mono{font-family:'JetBrains Mono';letter-spacing:0}
+.serif{font-family:'Instrument Serif';font-style:italic;font-weight:400}
+.page{position:relative;display:grid;grid-template-columns:688px 688px;column-gap:16px;padding:20px 24px;height:960px;grid-template-rows:52px 1fr;row-gap:16px}
+.glass{background:rgba(12,20,38,.5);-webkit-backdrop-filter:blur(28px) saturate(150%);backdrop-filter:blur(28px) saturate(150%);border:1px solid rgba(255,255,255,.11);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 12px 32px rgba(0,0,0,.3)}
+.card{border-radius:24px;padding:20px;position:relative;overflow:hidden}
+.ph{background-size:cover;background-position:center 28%;border-radius:50%;flex:none}
+.t{font-size:16px;font-weight:500;letter-spacing:-.2px}
+.s{font-size:12px;color:var(--ink3);margin-top:4px}
+.ch{display:flex;align-items:flex-start;justify-content:space-between}
+.pill{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 10px;border-radius:999px;font-size:12px;font-weight:500;white-space:nowrap}
+.gp{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:var(--ink2)}
+.top{display:flex;align-items:center;gap:8px}
+.logo{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:600;letter-spacing:-.4px;margin-right:4px}
+.logo i{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#FF8A3D,#FFB27A);display:grid;place-items:center}
+.tabs{display:flex;gap:4px;border-radius:999px;padding:4px}
+.tabs a{height:40px;padding:0 16px;border-radius:999px;display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ink2)}
+.tabs a.on{background:var(--ink);color:#0B1428;font-weight:600}
+.tabs a em{font-style:normal;font-size:12px;font-weight:600;background:rgba(255,138,61,.2);color:var(--or);border-radius:99px;padding:0 6px;line-height:20px}
+.rb{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;flex:none;position:relative}
+.rb b{position:absolute;top:12px;right:12px;width:8px;height:8px;border-radius:50%;background:var(--or)}
+.srch{flex:1;height:48px;border-radius:999px;display:flex;align-items:center;gap:8px;padding:0 16px;font-size:14px;color:var(--ink3)}
+.srch kbd{margin-left:auto;font-family:'JetBrains Mono';font-size:12px;border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:0 6px;line-height:20px}
+.user{display:flex;align-items:center;gap:12px;border-radius:999px;padding:4px 16px 4px 4px;height:52px}
+.user b{display:block;font-size:14px;font-weight:500}.user span{font-size:12px;color:var(--ink3)}
+.half{display:flex;flex-direction:column;gap:16px;min-height:0}
+.ttl{height:96px;flex:none;display:flex;align-items:flex-end;justify-content:space-between;padding-left:4px}
+.ttl h1{font-size:48px;font-weight:300;letter-spacing:-1.8px;line-height:1}
+.ttl h1 .serif{color:var(--sky);font-size:56px;letter-spacing:-.6px}
+.ttl p{font-size:14px;color:var(--ink2);margin-top:12px}.ttl p b{color:var(--ink);font-weight:500}
+.clock{text-align:right}
+.clock .mono{font-size:28px;font-weight:300;letter-spacing:-.5px}
+.clock span{display:block;font-size:12px;color:var(--ink3);margin-top:4px}
+/* radar */
+.map{height:456px;flex:none;padding:0}
+.map svg{position:absolute;left:4px;top:0}
+.rl{font-family:'JetBrains Mono';font-size:10px;fill:rgba(160,200,255,.45)}
+.ap{font-family:'JetBrains Mono';font-size:12px;fill:rgba(238,244,255,.82);font-weight:500}
+.hub{font-family:'JetBrains Mono';font-size:12px;fill:#FFB27A;font-weight:600}
+.mh{position:absolute;left:20px;top:20px}
+.live{display:inline-flex;align-items:center;gap:8px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--gr);box-shadow:0 0 0 4px rgba(94,224,166,.18)}
+.vsel{position:absolute;right:16px;top:16px;bottom:16px;width:104px;border-radius:20px;padding:8px;display:flex;flex-direction:column;gap:8px}
+.vsel a{flex:1;border-radius:14px;display:flex;flex-direction:column;justify-content:center;padding:0 12px;font-size:12px;color:var(--ink3)}
+.vsel a b{font-size:24px;font-weight:300;color:var(--ink);letter-spacing:-.6px;margin-top:2px}
+.vsel a.on{background:rgba(255,138,61,.16);border:1px solid rgba(255,138,61,.45);color:#FFC59E}
+.vsel a.on b{color:#FFB27A}
+.tag{position:absolute;border-radius:16px;padding:12px 14px;font-size:12px;width:196px}
+.tag .fl{display:flex;justify-content:space-between;align-items:center}
+.tag .mono{font-size:14px;font-weight:600}
+.tag .r{color:var(--ink3);margin-top:4px}
+.bar2{height:4px;border-radius:4px;background:rgba(255,255,255,.12);margin-top:10px;overflow:hidden}
+.bar2 i{display:block;height:100%;border-radius:4px}
+.leg{position:absolute;right:140px;bottom:20px;display:flex;gap:16px;font-size:12px;color:var(--ink3)}
+.leg span{display:flex;align-items:center;gap:6px}.leg i{width:16px;height:2px;border-radius:2px}
+/* chart */
+.chart{flex:1;min-height:0}
+.ax{font-family:'JetBrains Mono';font-size:10px;fill:rgba(238,244,255,.45)}
+/* right */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;height:120px;flex:none}
+.kpi{min-width:0;border-radius:20px;padding:16px;display:flex;flex-direction:column;justify-content:space-between}
+.kpi .k{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ink3)}
+.kpi .v{font-size:36px;font-weight:300;letter-spacing:-1.4px;line-height:1}
+.kpi .v small{font-size:16px;color:var(--ink3);margin-left:2px;letter-spacing:0}
+.kpi .d{font-size:12px;color:var(--ink3)}.kpi .d b{font-weight:500;color:var(--gr)}
+.kpi.hot{background:linear-gradient(150deg,#FF8A3D,#E0662A);border:none;box-shadow:0 12px 32px rgba(255,138,61,.28)}
+.kpi.hot .k,.kpi.hot .d,.kpi.hot .v small{color:rgba(30,12,0,.62)}.kpi.hot .v{color:#1E0C00;font-weight:400}.kpi.hot .d b{color:#1E0C00}
+.board{height:400px;flex:none}
+.bh,.br{display:grid;grid-template-columns:84px 1.6fr 1fr 56px 64px 124px;align-items:center;column-gap:8px}
+.bh{font-size:12px;color:var(--ink3);padding:0 12px;margin-top:12px;height:28px}
+.br{height:52px;padding:0 12px;border-radius:14px;font-size:14px}
+.br+.br{margin-top:4px}
+.br:nth-child(odd){background:rgba(255,255,255,.035)}
+.br .fn{font-family:'JetBrains Mono';font-weight:600;font-size:14px}
+.br .rt{display:flex;flex-direction:column}.br .rt small{font-size:12px;color:var(--ink3);margin-top:2px}
+.br .ac{color:var(--ink2);font-size:12px}
+.flip{display:inline-flex;gap:2px}.flip i{font-style:normal;font-family:'JetBrains Mono';font-size:14px;font-weight:600;width:20px;height:28px;border-radius:6px;background:#0A1222;border:1px solid rgba(255,255,255,.08);display:grid;place-items:center;position:relative}
+.flip i:after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.6)}
+.st{justify-self:start}
+.st.del{background:rgba(255,138,61,.16);color:#FFB27A;border:1px solid rgba(255,138,61,.4)}
+.st.brd{background:rgba(124,196,255,.14);color:var(--sky);border:1px solid rgba(124,196,255,.35)}
+.st.ok{background:rgba(94,224,166,.12);color:var(--gr);border:1px solid rgba(94,224,166,.3)}
+.st.gc{background:rgba(255,255,255,.08);color:var(--ink);border:1px solid rgba(255,255,255,.2)}
+.bot{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:16px;min-height:0}
+.dis{background:linear-gradient(160deg,rgba(255,138,61,.16),rgba(12,20,38,.55) 55%)}
+.dis .big{display:flex;align-items:baseline;gap:8px;margin-top:16px}
+.dis .big b{font-size:40px;font-weight:300;letter-spacing:-1.4px;color:#FFB27A}
+.dis .big span{font-size:12px;color:var(--ink3)}
+.ai{margin-top:12px;border-radius:16px;padding:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);font-size:12px;line-height:16px;color:var(--ink2)}
+.ai b{color:var(--ink);font-weight:500}
+.ai .hd{display:flex;align-items:center;gap:6px;color:#FFC59E;font-weight:500;margin-bottom:4px}
+.btns{display:flex;gap:8px;margin-top:12px}
+.btn{height:40px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:14px;font-weight:500;padding:0 16px}
+.btn.o{background:var(--or);color:#1E0C00;flex:1}
+.cr{display:flex;align-items:center;gap:12px;height:48px}
+.cr+.cr{border-top:1px solid var(--line)}
+.cr .nm{flex:1;min-width:0}.cr .nm b{display:block;font-size:14px;font-weight:500}.cr .nm span{font-size:12px;color:var(--ink3)}
+.dh{width:72px;text-align:right;font-size:12px;color:var(--ink3)}
+.dh .bar2{margin-top:6px}
+</style></head>
+<body>
+<div class="bgimg"></div><div class="bgtint"></div>
+<div class="page">
+ <!-- header left -->
+ <div class="top">
+  <div class="logo"><i>{{icon:plane:20:#1E0C00:2.2}}</i>Skyline Ops</div>
+  <div class="tabs glass">
+   <a class="on">{{icon:radar:16:#0B1428}}Network</a><a>Flights <em>6</em></a><a>Crew</a><a>Fleet</a><a>Gates</a>
+  </div>
+ </div>
+ <!-- header right -->
+ <div class="top">
+  <div class="srch glass">{{icon:search:16:#8E98AC}}Search flights, tails, crew<kbd>⌘K</kbd></div>
+  <div class="rb glass">{{icon:cloud-lightning:20:#EEF4FF}}</div>
+  <div class="rb glass">{{icon:bell:20:#EEF4FF}}<b></b></div>
+  <div class="user glass"><div class="ph" style="width:44px;height:44px;background-image:url(sofia.jpg)"></div><div><b>Sofia Alvarez</b><span>Duty manager</span></div></div>
+ </div>
+
+ <!-- LEFT HALF -->
+ <div class="half">
+  <div class="ttl">
+   <div><h1>Hub is <span class="serif">94.2% on time</span></h1>
+   <p><b>128</b> aircraft airborne · <b>49</b> of 120 departures gone · <b>1</b> disruption open</p></div>
+   <div class="clock"><div class="mono">08:20</div><span>Tue 1 Dec · DAC</span></div>
+  </div>
+
+  <div class="card glass map">
+   <svg width="580" height="456" viewBox="0 0 600 472">
+    <defs>
+     <radialGradient id="sweep" cx="300" cy="236" r="216" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7CC4FF" stop-opacity="0"/><stop offset="1" stop-color="#7CC4FF" stop-opacity=".16"/></radialGradient>
+     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+<circle cx="300" cy="236" r="71" fill="none" stroke="rgba(160,200,255,.14)" stroke-dasharray="2 6"/>
+<circle cx="300" cy="236" r="143" fill="none" stroke="rgba(160,200,255,.14)" stroke-dasharray="2 6"/>
+<circle cx="300" cy="236" r="216" fill="none" stroke="rgba(160,200,255,.14)" stroke-dasharray="0"/>
+<line x1="300" y1="236" x2="300" y2="20" stroke="rgba(160,200,255,.06)"/>
+<line x1="300" y1="236" x2="408" y2="49" stroke="rgba(160,200,255,.06)"/>
+<line x1="300" y1="236" x2="487" y2="128" stroke="rgba(160,200,255,.06)"/>
+<line x1="300" y1="236" x2="516" y2="236" stroke="rgba(160,200,255,.06)"/>
+<line x1="300" y1="236" x2="487" y2="344" stroke="rgba(160,200,255,.06)"/>
+<line x1="300" y1="236" x2="408" y2="423" stroke="rgba(160,200,255,.06)"/>
+<line x1="300" y1="236" x2="300" y2="452" stroke="rgba(160,200,255,.06)"/>
+<line x1="300" y1="236" x2="192" y2="423" stroke="rgba(160,200,255,.06)"/>
+<line x1="300" y1="236" x2="113" y2="344" stroke="rgba(160,200,255,.06)"/>
+<line x1="300" y1="236" x2="84" y2="236" stroke="rgba(160,200,255,.06)"/>
+<line x1="300" y1="236" x2="113" y2="128" stroke="rgba(160,200,255,.06)"/>
+<line x1="300" y1="236" x2="192" y2="49" stroke="rgba(160,200,255,.06)"/>
+<text x="306" y="179" class="rl">1,000 km</text>
+<text x="306" y="107" class="rl">3,500 km</text>
+<text x="306" y="34" class="rl">8,000 km</text>
+<path d="M300,236 L374,33 A216,216 0 0 0 300,20 Z" fill="url(#sweep)"/>
+<path d="M300,236 Q238.8,138.9 129.8,103.0" fill="none" stroke="#FF8A3D" stroke-opacity="1" stroke-width="2" filter="url(#glow)"/>
+<circle cx="129.8" cy="103.0" r="4" fill="#0B1428" stroke="#FF8A3D" stroke-width="2"/>
+<text x="119.8" y="107.0" text-anchor="end" class="ap">LHR</text>
+<g transform="translate(246.6,171.0) rotate(-92)"><circle r="11" fill="#FF8A3D" opacity=".18"/><path d="M-5,-1 L6,0 L-5,1 Z M-1,-5 L1,0 L-1,5 Z" fill="#fff" transform="rotate(-45)"/></g>
+<path d="M300,236 Q236.0,193.2 159.4,200.9" fill="none" stroke="#7CC4FF" stroke-opacity="0.75" stroke-width="1.4" />
+<circle cx="159.4" cy="200.9" r="4" fill="#0B1428" stroke="#7CC4FF" stroke-width="2"/>
+<text x="149.4" y="204.9" text-anchor="end" class="ap">DXB</text>
+<g transform="translate(215.8,202.3) rotate(-126)"><circle r="11" fill="#7CC4FF" opacity=".18"/><path d="M-5,-1 L6,0 L-5,1 Z M-1,-5 L1,0 L-1,5 Z" fill="#fff" transform="rotate(-45)"/></g>
+<path d="M300,236 Q263.7,203.5 215.0,201.7" fill="none" stroke="#7CC4FF" stroke-opacity="0.75" stroke-width="1.4" />
+<circle cx="215.0" cy="201.7" r="4" fill="#0B1428" stroke="#7CC4FF" stroke-width="2"/>
+<text x="215.0" y="189.7" text-anchor="middle" class="ap">DEL</text>
+<path d="M300,236 Q280.5,231.9 263.0,241.2" fill="none" stroke="#7CC4FF" stroke-opacity="0.75" stroke-width="1.4" />
+<circle cx="263.0" cy="241.2" r="4" fill="#0B1428" stroke="#7CC4FF" stroke-width="2"/>
+<text x="253.0" y="245.2" text-anchor="end" class="ap">CCU</text>
+<path d="M300,236 Q239.2,263.3 209.7,323.2" fill="none" stroke="#7CC4FF" stroke-opacity="0.75" stroke-width="1.4" />
+<circle cx="209.7" cy="323.2" r="4" fill="#0B1428" stroke="#7CC4FF" stroke-width="2"/>
+<text x="199.7" y="327.2" text-anchor="end" class="ap">MLE</text>
+<g transform="translate(251.6,267.2) rotate(183)"><circle r="11" fill="#7CC4FF" opacity=".18"/><path d="M-5,-1 L6,0 L-5,1 Z M-1,-5 L1,0 L-1,5 Z" fill="#fff" transform="rotate(-45)"/></g>
+<path d="M300,236 Q309.9,304.4 361.1,350.8" fill="none" stroke="#7CC4FF" stroke-opacity="0.75" stroke-width="1.4" />
+<circle cx="361.1" cy="350.8" r="4" fill="#0B1428" stroke="#7CC4FF" stroke-width="2"/>
+<text x="371.1" y="354.8" text-anchor="start" class="ap">SIN</text>
+<g transform="translate(320.2,298.9) rotate(107)"><circle r="11" fill="#7CC4FF" opacity=".18"/><path d="M-5,-1 L6,0 L-5,1 Z M-1,-5 L1,0 L-1,5 Z" fill="#fff" transform="rotate(-45)"/></g>
+<path d="M300,236 Q300.2,301.4 342.1,351.7" fill="none" stroke="#7CC4FF" stroke-opacity="0.75" stroke-width="1.4" />
+<circle cx="342.1" cy="351.7" r="4" fill="#0B1428" stroke="#7CC4FF" stroke-width="2"/>
+<text x="332.1" y="355.7" text-anchor="end" class="ap">KUL</text>
+<path d="M300,236 Q326.9,278.8 374.9,294.5" fill="none" stroke="#7CC4FF" stroke-opacity="0.75" stroke-width="1.4" />
+<circle cx="374.9" cy="294.5" r="4" fill="#0B1428" stroke="#7CC4FF" stroke-width="2"/>
+<text x="384.9" y="298.5" text-anchor="start" class="ap">BKK</text>
+<g transform="translate(351.4,284.5) rotate(73)"><circle r="11" fill="#7CC4FF" opacity=".18"/><path d="M-5,-1 L6,0 L-5,1 Z M-1,-5 L1,0 L-1,5 Z" fill="#fff" transform="rotate(-45)"/></g>
+<path d="M300,236 Q361.5,248.9 417.2,219.5" fill="none" stroke="#7CC4FF" stroke-opacity="0.75" stroke-width="1.4" />
+<circle cx="417.2" cy="219.5" r="4" fill="#0B1428" stroke="#7CC4FF" stroke-width="2"/>
+<text x="427.2" y="223.5" text-anchor="start" class="ap">HKG</text>
+<path d="M300,236 Q389.8,232.5 456.7,172.7" fill="none" stroke="#7CC4FF" stroke-opacity="0.75" stroke-width="1.4" />
+<circle cx="456.7" cy="172.7" r="4" fill="#0B1428" stroke="#7CC4FF" stroke-width="2"/>
+<text x="466.7" y="176.7" text-anchor="start" class="ap">NRT</text>
+<g transform="translate(348.5,229.6) rotate(32)"><circle r="11" fill="#7CC4FF" opacity=".18"/><path d="M-5,-1 L6,0 L-5,1 Z M-1,-5 L1,0 L-1,5 Z" fill="#fff" transform="rotate(-45)"/></g>
+<circle cx="300" cy="236" r="18" fill="rgba(255,138,61,.16)"/><circle cx="300" cy="236" r="7" fill="#FF8A3D" filter="url(#glow)"/>
+<text x="300" y="270" text-anchor="middle" class="hub">DAC</text>
+   </svg>
+   <div class="mh"><div class="t">Hub radar</div><div class="s live"><i></i>Live · 10 routes out of DAC</div></div>
+   <div class="tag glass" style="left:20px;top:360px;border-color:rgba(255,138,61,.45)">
+    <div class="fl"><span class="mono" style="color:#FFB27A">SK 214</span><span class="pill st del" style="height:20px;padding:0 8px">+32 min</span></div>
+    <div class="r">Dhaka → London · B787-9</div>
+    <div class="bar2"><i style="width:38%;background:var(--or)"></i></div>
+   </div>
+   <div class="tag glass" style="left:352px;top:64px;width:208px">
+    <div class="fl"><span class="mono">SK 520</span><span style="color:var(--gr)">On time</span></div>
+    <div class="r">Dhaka → Tokyo · lands 16:05</div>
+    <div class="bar2"><i style="width:28%;background:var(--sky)"></i></div>
+   </div>
+   <div class="vsel glass">
+    <a>All<b>128</b></a><a>Departing<b>64</b></a><a>Arriving<b>58</b></a><a class="on">Delayed<b>6</b></a>
+   </div>
+   <div class="leg"><span><i style="background:var(--sky)"></i>On time</span><span><i style="background:var(--or)"></i>Delayed</span></div>
+  </div>
+
+  <div class="card glass chart">
+   <div class="ch"><div><div class="t">Departures by hour</div><div class="s">120 scheduled before noon · line = on-time %</div></div><span class="pill gp">{{icon:calendar-days:12:#B4BCCB}}Today</span></div>
+   <svg width="648" height="176" viewBox="0 0 648 176" style="margin-top:12px">
+    <defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="rgba(124,196,255,.06)"/><line x1="0" y1="0" x2="0" y2="6" stroke="rgba(124,196,255,.28)" stroke-width="2"/></pattern>
+    <linearGradient id="lit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB27A"/><stop offset="1" stop-color="#FF8A3D" stop-opacity=".55"/></linearGradient></defs>
+    <g stroke="rgba(255,255,255,.07)"><line x1="32" y1="16" x2="648" y2="16"/><line x1="32" y1="64" x2="648" y2="64"/><line x1="32" y1="112" x2="648" y2="112"/><line x1="32" y1="152" x2="648" y2="152"/></g>
+    <g class="ax"><text x="0" y="20">24</text><text x="0" y="68">16</text><text x="4" y="116">8</text><text x="4" y="156">0</text></g>
+    <!-- y = 152 - n*5.67 ; bars 48 wide, step 76, x0 52 -->
+    <g>
+     <rect x="52" y="101" width="48" height="51" rx="8" fill="url(#hatch)"/>
+     <rect x="128" y="73" width="48" height="79" rx="8" fill="url(#hatch)"/>
+     <rect x="204" y="44" width="48" height="108" rx="8" fill="url(#hatch)"/>
+     <rect x="280" y="27" width="48" height="125" rx="8" fill="url(#lit)" filter="url(#glow)"/>
+     <rect x="356" y="50" width="48" height="102" rx="8" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.12)" stroke-dasharray="3 4"/>
+     <rect x="432" y="61" width="48" height="91" rx="8" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.12)" stroke-dasharray="3 4"/>
+     <rect x="508" y="84" width="48" height="68" rx="8" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.12)" stroke-dasharray="3 4"/>
+     <rect x="584" y="95" width="48" height="57" rx="8" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.12)" stroke-dasharray="3 4"/>
+    </g>
+    <!-- on-time line 97,96,95,91 then forecast -->
+    <polyline points="76,30 152,33 228,36 304,48" fill="none" stroke="#7CC4FF" stroke-width="2"/>
+    <polyline points="304,48 380,40 456,36 532,34 608,32" fill="none" stroke="#7CC4FF" stroke-width="2" stroke-dasharray="4 5" opacity=".6"/>
+    <g fill="#0B1428" stroke="#7CC4FF" stroke-width="2"><circle cx="76" cy="30" r="3"/><circle cx="152" cy="33" r="3"/><circle cx="228" cy="36" r="3"/></g>
+    <circle cx="304" cy="48" r="5" fill="#FFB27A" stroke="#0B1428" stroke-width="2"/>
+    <g transform="translate(336,0)"><rect width="148" height="40" rx="10" fill="#EEF4FF"/><text x="12" y="17" font-family="JetBrains Mono" font-size="12" font-weight="600" fill="#0B1428">08:00 · 22 dep</text><text x="12" y="32" font-family="Geist" font-size="11" fill="#3A4660">91% on time · 7 gone</text></g>
+    <g class="ax" text-anchor="middle"><text x="76" y="172">05</text><text x="152" y="172">06</text><text x="228" y="172">07</text><text x="304" y="172" style="fill:#FFB27A">08</text><text x="380" y="172">09</text><text x="456" y="172">10</text><text x="532" y="172">11</text><text x="608" y="172">12</text></g>
+   </svg>
+  </div>
+ </div>
+
+ <!-- RIGHT HALF -->
+ <div class="half">
+  <div class="kpis">
+   <div class="kpi hot"><div class="k">Airborne now{{icon:plane-takeoff:16:#4A2410}}</div><div class="v">128</div><div class="d"><b>+9</b> vs last Tue</div></div>
+   <div class="kpi glass"><div class="k">On-time (D15){{icon:timer:16:#A3ACBD}}</div><div class="v">94.2<small>%</small></div><div class="d"><b>+1.8 pts</b> this week</div></div>
+   <div class="kpi glass"><div class="k">Avg delay{{icon:clock-3:16:#A3ACBD}}</div><div class="v">7.4<small>min</small></div><div class="d">target under 10</div></div>
+   <div class="kpi glass"><div class="k">Load factor{{icon:users:16:#A3ACBD}}</div><div class="v">86<small>%</small></div><div class="d"><b>21,480</b> pax today</div></div>
+  </div>
+
+  <div class="card glass board">
+   <div class="ch"><div><div class="t">Next departures · DAC</div><div class="s">Terminal 3 · gates 1–16</div></div>
+    <div style="display:flex;gap:8px"><span class="pill gp">{{icon:plane-takeoff:12:#B4BCCB}}Departures</span><span class="pill gp" style="opacity:.6">{{icon:plane-landing:12:#B4BCCB}}Arrivals</span></div></div>
+   <div class="bh"><span>Flight</span><span>Destination</span><span>Aircraft</span><span>Gate</span><span>ETD</span><span>Status</span></div>
+   <div>
+    <div class="br"><span class="fn" style="color:#FFB27A">SK 214</span><span class="rt">London<small>LHR · 286 pax</small></span><span class="ac">B787-9</span><span class="flip"><i>1</i><i>2</i></span><span class="mono">09:17</span><span class="pill st del">Delayed +32</span></div>
+    <div class="br"><span class="fn">SK 108</span><span class="rt">Dubai<small>DXB · 312 pax</small></span><span class="ac">A350-900</span><span class="flip"><i>0</i><i>7</i></span><span class="mono">08:50</span><span class="pill st brd">Boarding</span></div>
+    <div class="br"><span class="fn">SK 362</span><span class="rt">Singapore<small>SIN · 188 pax</small></span><span class="ac">A321neo</span><span class="flip"><i>1</i><i>5</i></span><span class="mono">09:05</span><span class="pill st ok">On time</span></div>
+    <div class="br"><span class="fn">SK 520</span><span class="rt">Tokyo<small>NRT · 254 pax</small></span><span class="ac">B787-9</span><span class="flip"><i>0</i><i>4</i></span><span class="mono">09:20</span><span class="pill st gc">Gate 3 → 4</span></div>
+    <div class="br"><span class="fn">SK 141</span><span class="rt">Bangkok<small>BKK · 176 pax</small></span><span class="ac">A321neo</span><span class="flip"><i>0</i><i>9</i></span><span class="mono">09:35</span><span class="pill st ok">On time</span></div>
+   </div>
+  </div>
+
+  <div class="bot">
+   <div class="card glass dis">
+    <div class="ch"><div><div class="t">SK 214 · tech hold</div><div class="s">Hydraulic sensor, tail S2-AKB</div></div><div class="ph" style="width:32px;height:32px;background-image:url(rohan.jpg);border:2px solid rgba(255,255,255,.2)"></div></div>
+    <div class="big"><b>41</b><span>London connections<br>at risk if +32 holds</span></div>
+    <div class="ai"><div class="hd">{{icon:sparkles:12:#FFC59E}}Recovery suggestion</div>Swap to <b>S2-AKD</b>, ready at gate 14. Departs <b>09:02</b>, saves 15 min, crew stays legal.</div>
+    <div class="btns"><div class="btn o">{{icon:arrow-up-right:16:#1E0C00:2.2}}Apply swap</div><div class="btn gp">Options</div></div>
+   </div>
+   <div class="card glass">
+    <div class="ch"><div><div class="t">Crew on duty</div><div class="s">SK 214 · duty hours used</div></div><span class="pill gp">4 of 13</span></div>
+    <div style="margin-top:8px">
+     <div class="cr"><div class="ph" style="width:36px;height:36px;background-image:url(daniel.jpg)"></div><div class="nm"><b>Capt. Daniel Reyes</b><span>Commander</span></div><div class="dh">2.4 / 13 h<div class="bar2"><i style="width:18%;background:var(--sky)"></i></div></div></div>
+     <div class="cr"><div class="ph" style="width:36px;height:36px;background-image:url(kenji.jpg)"></div><div class="nm"><b>Kenji Sato</b><span>First officer</span></div><div class="dh">2.4 / 13 h<div class="bar2"><i style="width:18%;background:var(--sky)"></i></div></div></div>
+     <div class="cr"><div class="ph" style="width:36px;height:36px;background-image:url(amara.jpg)"></div><div class="nm"><b>Amara Okafor</b><span>Purser · 11 cabin</span></div><div class="dh">3.1 / 12 h<div class="bar2"><i style="width:26%;background:var(--sky)"></i></div></div></div>
+     <div class="cr"><div class="ph" style="width:36px;height:36px;background-image:url(marcus.jpg)"></div><div class="nm"><b>Marcus Lee</b><span>Relief pilot</span></div><div class="dh" style="color:#FFB27A">On standby<div class="bar2"><i style="width:8%;background:var(--or)"></i></div></div></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</div>
+</body></html>
