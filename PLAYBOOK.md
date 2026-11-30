@@ -33,6 +33,21 @@ Do not edit `tools/render.py` or the mockup assets unless the owner asks.
   filter/selector (e.g. a floating glass rail of round icon buttons, a vertical pill selector like "Hole 1 / Hole 2", photo chips),
   unique card shapes, glowing highlighted chart elements (a lit bar, neon lines), thin large numbers. Every dashboard different.
 
+## Halo Lab standard (owner, 2026-12-01 — overrides earlier dark style notes where they clash)
+
+The owner rejected the first Skyline Ops dashboard (muddy colours, low-quality glass cards over a dark photo) and the first
+Stillwater website (dark photos inside a dark design). His reference is **Halo Lab** (https://dribbble.com/halolab), saved in
+`reference/halolab/ref-01.jpg … ref-09.jpg` + `profile-1/2.jpg`. Study them before every design; follow the style, never copy a shot.
+- **Dark websites use LIGHT, bright imagery.** Sunlit, high-key, airy photos (daylight, sunrise, white/cream interiors, pale skies).
+  Never put dark, moody, low-key photos inside a dark design: they disappear. Prompt generated photos as "bright high-key".
+- **Dark dashboards: clean solid surfaces, not photo + glass.** Deep tinted base (e.g. navy #0C1230), cards one step lighter with
+  no heavy borders, ONE vivid gradient hero card with dark text, one bright pop accent (lime/orange) for the key button, solid
+  colour status pills with dark text, glowing thin chart bars with a white value bubble on the lit one, uppercase mono card titles.
+- **Every card unique and premium:** give each design at least one signature card shape (boarding pass with notches, ticket,
+  folder tab, arch, stamp…), not just rounded rectangles.
+- **Strict 4pt grid** (see below): sizes, gaps, paddings, radii, line heights and font sizes all multiples of 4 (14 allowed for small body).
+- Pinterest links cannot be opened by the tools (robots.txt block); ask the owner for screenshots if he sends Pinterest refs.
+
 ## Niche focus + dark website style (owner, 2026-11-24 night)
 
 - New niches lean on **fintech, finance, creative agency and AI products** (AI assistants, agents, chatbots). Keep the app → dashboard → website rotation.
