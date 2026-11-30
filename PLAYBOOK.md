@@ -46,6 +46,8 @@ Stillwater website (dark photos inside a dark design). His reference is **Halo L
 - **Every card unique and premium:** give each design at least one signature card shape (boarding pass with notches, ticket,
   folder tab, arch, stamp…), not just rounded rectangles.
 - **Strict 4pt grid** (see below): sizes, gaps, paddings, radii, line heights and font sizes all multiples of 4 (14 allowed for small body).
+- **Niches (owner, 2026-12-01): fintech and finance first** (banking, cards, spend, wallets, payments, investing), with glass effects done well.
+  Fintech refs: `reference/halolab/ref-10-aybank.jpg`, `ref-11-omnio.jpg`, `ref-12-fintech-glass-dash.jpg`. Approved-direction samples: `designs/2026-12-01-am-fernhold-spend-dashboard`, `designs/2026-12-01-pm-nuvia-neobank-website`.
 - Pinterest links cannot be opened by the tools (robots.txt block); ask the owner for screenshots if he sends Pinterest refs.
 
 ## Niche focus + dark website style (owner, 2026-11-24 night)
