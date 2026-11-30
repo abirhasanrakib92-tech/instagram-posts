@@ -1167,7 +1167,10 @@
     "posts/2026-11/2026-11-28-am-keyhold-property-dashboard-3.jpg",
     "posts/2026-11/2026-11-28-am-keyhold-property-dashboard-4.jpg"
    ],
-   "approved": "owner said final (2026-11-24 night), dark glass UI + black mockup on #EEEEEE"
+   "approved": "owner said final (2026-11-24 night), dark glass UI + black mockup on #EEEEEE",
+   "replied_comment_ids": [
+    "18230686456331910"
+   ]
   },
   {
    "id": "2026-11-28-pm",
@@ -1209,7 +1212,10 @@
    ],
    "theme": "dark",
    "focus": "owner 2026-11-24: fintech / finance / creative agency / AI, dark refs in reference/website-dark",
-   "approved": "owner said Final (2026-11-25)"
+   "approved": "owner said Final (2026-11-25)",
+   "replied_comment_ids": [
+    "18122033890960282"
+   ]
   },
   {
    "id": "2026-11-29-am",
