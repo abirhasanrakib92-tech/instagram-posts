@@ -1,0 +1,30 @@
+{
+ "v4": {
+  "screen": "auto",
+  "flat": true,
+  "name": "Cinder",
+  "category": "Round-up savings app",
+  "tagline": "Every card payment rounds up. One slide moves the week's spare change into a trip.",
+  "font": "Urbanist",
+  "font_note": "Wide, airy and very thin at 200, so a balance reads like light on glass, with JetBrains Mono for the small ledger details.",
+  "gradient": ["#FFB38A", "#FF6B3D", "#E8508A", "#120A10"],
+  "paper": "#EEEEEE",
+  "palette": [["#FF6B3D", "Ember"], ["#FFB38A", "Peach glow"], ["#E8508A", "Rose"], ["#7CE3A8", "Mint"], ["#F4ECE8", "Ash white"], ["#120A10", "Night plum"]],
+  "zoom": [0, 116, 393, 380],
+  "zoom_title": "Spare change,<br>moved in one slide.",
+  "components_title": "Glass, ember<br>and a slider.",
+  "elements": {
+   "me": {"box": [16, 60, 176, 44], "r": 22},
+   "big": {"box": [16, 116, 361, 132], "r": 24},
+   "goal": {"box": [16, 248, 361, 48], "r": 16},
+   "rc": {"box": [16, 308, 361, 184], "r": 32},
+   "sl": {"box": [32, 412, 329, 64], "r": 32},
+   "pot1": {"box": [16, 544, 177, 148], "r": 24},
+   "pot2": {"box": [200, 544, 177, 148], "r": 24},
+   "nav": {"box": [24, 752, 345, 72], "r": 36}
+  },
+  "s2_floats": [["me", 400, 40, 560, -4, 3], ["pot1", 300, 60, 800, 3, 3], ["sl", 580, 40, 1120, -3, 3]],
+  "s4_floats": [["pot1", 360, 640, 40, 4, 1], ["big", 540, 40, 296, -2, 1], ["pot2", 340, 680, 300, -3, 2], ["goal", 880, 100, 620, 0, 1], ["rc", 800, 140, 760, -2, 1], ["nav", 720, 300, 1180, 2, 3]],
+  "bg2": "#EEEEEE", "bg4": "#EEEEEE", "s2_ink": "#120A10", "s4_ink": "#120A10"
+ }
+}
