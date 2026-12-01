@@ -1,0 +1,194 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+:root{--bg:#0F1311;--s1:#161B18;--s2:#1F2521;--sand:#EDE3D1;--s2t:rgba(237,227,209,.72);--s3t:rgba(237,227,209,.46);--br:#D9643F;--br2:#F08A63;--line:rgba(237,227,209,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1440px;background:var(--bg);color:var(--sand);font-family:'Inter Tight';-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
+.frame{width:1360px;margin:0 auto}
+.sf{font-family:'Instrument Serif';font-weight:400;letter-spacing:-.02em}
+.sf i{color:var(--br2)}
+.mono{font-family:'JetBrains Mono';letter-spacing:0}
+.eb{display:inline-flex;align-items:center;gap:8px;font-family:'JetBrains Mono';font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--br2)}
+.eb i{width:8px;height:8px;background:var(--br);border-radius:2px}
+.btn{display:inline-flex;align-items:center;gap:8px;height:56px;padding:0 28px;border-radius:999px;font-size:16px;font-weight:600}
+.btn.b{background:var(--br);color:#1A0B05}.btn.s{background:var(--sand);color:#0F1311}.btn.o{border:1px solid rgba(237,227,209,.26);color:var(--sand)}
+.av{border-radius:50%;background-size:cover;background-position:center 30%;flex:none}
+nav{height:96px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px;font-size:26px;font-weight:600;letter-spacing:-1px}
+.logo i{width:36px;height:36px;display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.logo i b{background:var(--br);border-radius:3px}.logo i b:nth-child(2){background:var(--sand)}.logo i b:nth-child(3){background:var(--sand)}
+nav ul{display:flex;gap:36px;list-style:none;font-size:15px;color:var(--s2t)}
+nav .r{display:flex;gap:8px}nav .btn{height:48px;font-size:14px;padding:0 20px}
+/* hero */
+.hero{display:grid;grid-template-columns:560px 1fr 360px;gap:16px;height:840px;margin-top:8px}
+.hl{display:flex;flex-direction:column;justify-content:space-between;padding:40px 8px 8px 0}
+.hl h1{font-size:120px;line-height:104px;margin-top:24px}
+.hl p{font-size:19px;line-height:30px;color:var(--s2t);max-width:440px;margin-top:28px}
+.hl .cta{display:flex;gap:12px;margin-top:36px}
+.stat{display:flex;gap:40px;border-top:1px solid var(--line);padding-top:24px}
+.stat b{display:block;font-size:44px;font-weight:300;letter-spacing:-1.6px}
+.stat span{font-size:13px;color:var(--s3t)}
+.photo{border-radius:28px;background:url(building.jpg) center/cover;position:relative}
+.photo .tag{position:absolute;left:20px;top:20px;height:36px;padding:0 14px;border-radius:999px;background:rgba(15,19,17,.5);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.24);display:flex;align-items:center;gap:8px;font-size:13px;font-weight:500}
+.photo .tag i{width:8px;height:8px;border-radius:50%;background:#7CE38B}
+.photo .yield{position:absolute;right:20px;bottom:20px;border-radius:20px;padding:16px 20px;background:rgba(255,255,255,.66);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:#0F1311}
+.photo .yield small{font-size:12px;color:rgba(15,19,17,.6)}.photo .yield b{display:block;font-size:40px;font-weight:400;letter-spacing:-1.6px;line-height:44px}
+.deal{border-radius:28px;background:var(--sand);color:#0F1311;padding:28px;display:flex;flex-direction:column}
+.deal .eb{color:#A1401F}.deal .eb i{background:#A1401F}
+.deal h3{font-family:'Instrument Serif';font-size:40px;line-height:44px;font-weight:400;margin-top:16px}
+.deal .addr{font-size:14px;color:rgba(15,19,17,.6);margin-top:8px}
+.kv{display:flex;justify-content:space-between;height:48px;align-items:center;border-top:1px solid rgba(15,19,17,.12);font-size:15px}
+.kv:first-of-type{margin-top:24px}
+.kv span{color:rgba(15,19,17,.6)}.kv b{font-weight:600}
+.fund{margin-top:24px}
+.fund .bar{height:12px;border-radius:6px;background:rgba(15,19,17,.1);overflow:hidden}.fund .bar i{display:block;width:74%;height:100%;background:repeating-linear-gradient(90deg,#D9643F 0 6px,#C8553D 6px 8px);border-radius:6px}
+.fund span{display:flex;justify-content:space-between;font-size:13px;margin-top:8px;color:rgba(15,19,17,.6)}.fund b{color:#0F1311}
+.inv{display:flex;align-items:center;gap:12px;margin-top:auto;font-size:13px;color:rgba(15,19,17,.6)}
+.inv .stk{display:flex}.inv .stk .av{width:32px;height:32px;border:2px solid var(--sand);margin-left:-8px}
+.deal .btn{margin-top:20px;justify-content:center}
+/* ticker */
+.tick{display:flex;justify-content:space-between;align-items:center;height:88px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px;font-family:'JetBrains Mono';font-size:14px;color:var(--s2t)}
+.tick span b{color:var(--sand);font-weight:500;margin-right:8px}.tick span em{font-style:normal;color:#7CE38B;margin-left:8px}
+/* steps */
+.sec{margin-top:144px}
+.sh{display:flex;justify-content:space-between;align-items:flex-end}
+.sh h2{font-size:88px;line-height:84px;margin-top:20px}
+.sh p{max-width:380px;font-size:16px;line-height:26px;color:var(--s2t)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+.st{border-radius:28px;background:var(--s1);border:1px solid var(--line);padding:32px;height:320px;display:flex;flex-direction:column}
+.st b{font-family:'Instrument Serif';font-size:120px;line-height:96px;font-weight:400;color:var(--br2)}
+.st h4{font-size:26px;font-weight:500;letter-spacing:-.8px;margin-top:auto}
+.st p{font-size:15px;line-height:24px;color:var(--s2t);margin-top:8px}
+/* listings */
+.list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+.ls{border-radius:28px;background:var(--s1);border:1px solid var(--line);padding:12px;overflow:hidden}
+.ls .im{height:280px;border-radius:20px;background-size:cover;position:relative}
+.ls .im span{position:absolute;left:12px;top:12px;height:32px;padding:0 12px;border-radius:999px;background:rgba(255,255,255,.7);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#0F1311;font-size:12px;font-weight:600;display:flex;align-items:center}
+.ls .bd{padding:16px 12px 8px}
+.ls h5{font-size:22px;font-weight:500;letter-spacing:-.6px}
+.ls .c{font-size:13px;color:var(--s3t);margin-top:4px}
+.ls .row{display:flex;justify-content:space-between;margin-top:20px;font-size:14px;color:var(--s2t)}
+.ls .row b{color:var(--sand);font-size:20px;font-weight:500;display:block}
+.ls .bar{height:6px;border-radius:3px;background:rgba(255,255,255,.08);margin-top:16px}.ls .bar i{display:block;height:100%;border-radius:3px;background:var(--br)}
+.rp{margin-top:24px;font-size:12px;color:rgba(15,19,17,.6)}
+.rp .rb{display:flex;align-items:flex-end;gap:4px;height:72px;margin-top:8px}
+.rp .rb i{flex:1;border-radius:4px;background:rgba(15,19,17,.14)}.rp .rb i:last-child{background:#D9643F}
+.app{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:144px;height:520px}
+.app .l{border-radius:28px;background:var(--br);color:#1A0B05;padding:48px;display:flex;flex-direction:column;justify-content:space-between}
+.app .l h2{font-family:'Instrument Serif';font-size:72px;line-height:72px;font-weight:400}
+.app .l p{font-size:17px;line-height:28px;color:rgba(26,11,5,.72);max-width:420px}
+.app .r{border-radius:28px;background:var(--s1);border:1px solid var(--line);padding:32px;display:flex;flex-direction:column}
+.app .r small{font-size:13px;color:var(--s3t)}
+.app .r .big{font-size:64px;font-weight:300;letter-spacing:-2.6px;line-height:64px;margin-top:8px}
+.app .r .big em{font-style:normal;color:rgba(237,227,209,.4)}
+.app .r .ch{display:inline-flex;align-items:center;height:28px;padding:0 10px;border-radius:999px;background:rgba(124,227,139,.14);color:#7CE38B;font-size:12px;font-weight:600;margin-top:12px;align-self:flex-start}
+.app .r svg{margin-top:auto}
+/* testimonial */
+.tst{display:grid;grid-template-columns:480px 1fr;gap:16px;margin-top:144px;height:600px}
+.tst .pic{border-radius:28px;background:url(investor.jpg) center 20%/cover}
+.tst .q{border-radius:28px;background:var(--s1);border:1px solid var(--line);padding:56px;display:flex;flex-direction:column;justify-content:space-between}
+.tst blockquote{font-family:'Instrument Serif';font-size:52px;line-height:60px}
+.tst blockquote i{color:var(--br2)}
+.tst .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tst .nums div{border-top:1px solid var(--line);padding-top:16px}
+.tst .nums b{display:block;font-size:36px;font-weight:300;letter-spacing:-1.2px}
+.tst .nums span{font-size:13px;color:var(--s3t)}
+.tst .who b{display:block;font-size:16px;font-weight:600}.tst .who span{font-size:14px;color:var(--s3t)}
+/* footer */
+.foot{margin-top:144px;margin-bottom:40px;border-radius:32px;overflow:hidden;background:var(--s1);border:1px solid var(--line)}
+.fc{margin:16px;border-radius:24px;height:440px;background:url(living.jpg) center 60%/cover;position:relative}
+.fc .box{position:absolute;left:32px;bottom:32px;width:560px;border-radius:24px;padding:36px;background:var(--sand);color:#0F1311}
+.fc .box h2{font-family:'Instrument Serif';font-size:56px;line-height:56px;font-weight:400}
+.fc .box h2 i{color:#A1401F}
+.fc .box .btn{margin-top:24px}
+.fl{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;padding:56px 56px 0;font-size:15px;color:var(--s2t)}
+.fl h6{font-family:'JetBrains Mono';font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--s3t);font-weight:500;margin-bottom:16px}
+.fl li{list-style:none;line-height:36px}
+.wm{font-size:304px;font-weight:600;letter-spacing:-.07em;line-height:.8;text-align:center;padding:64px 0 24px;color:var(--sand)}
+.wm span{font-family:'Instrument Serif';font-weight:400;font-style:italic;letter-spacing:-.03em;color:var(--br2)}
+.fb{display:flex;justify-content:space-between;padding:0 56px 32px;font-size:12px;color:var(--s3t);font-family:'JetBrains Mono'}
+</style></head>
+<body>
+<div class="frame">
+ <nav>
+  <div class="logo"><i><b></b><b></b><b></b><b></b></i>brickyard</div>
+  <ul><li>Properties</li><li>How it works</li><li>Returns</li><li>Learn</li></ul>
+  <div class="r"><a class="btn o">Log in</a><a class="btn s">Start with €50</a></div>
+ </nav>
+
+ <section class="hero">
+  <div class="hl">
+   <div>
+    <span class="eb"><i></i>Fractional property · Lisbon, Porto, Madrid</span>
+    <h1 class="sf">Own a brick of <i>Lisbon</i> from €50.</h1>
+    <p>Buy shares of rented city homes, collect rent every month and sell any time on our marketplace.</p>
+    <div class="cta"><a class="btn b">Browse properties{{icon:arrow-right:18:#1A0B05:2.2}}</a><a class="btn o">How it works</a></div>
+   </div>
+   <div class="stat"><div><b>€184M</b><span>property funded</span></div><div><b>7.4%</b><span>average yield</span></div><div><b>62k</b><span>investors</span></div></div>
+  </div>
+  <div class="photo">
+   <span class="tag"><i></i>Fully rented · 18 homes</span>
+   <div class="yield"><small>Rental yield</small><b>8.2%</b></div>
+  </div>
+  <div class="deal">
+   <span class="eb"><i></i>Open now · 6 days left</span>
+   <h3>Casa das Flores</h3>
+   <div class="addr">Rua das Flores 24, Lisbon · 18 apartments</div>
+   <div class="kv"><span>Property value</span><b>€3,600,000</b></div>
+   <div class="kv"><span>Monthly rent</span><b>€24,600</b></div>
+   <div class="kv"><span>Share price</span><b>€50</b></div>
+   <div class="fund"><div class="bar"><i></i></div><span><span><b>74%</b> funded</span><span>€936,000 left</span></span></div>
+   <div class="rp"><span>Rent paid out · last 12 months</span><div class="rb"><i style="height:62%"></i><i style="height:70%"></i><i style="height:66%"></i><i style="height:78%"></i><i style="height:74%"></i><i style="height:82%"></i><i style="height:80%"></i><i style="height:88%"></i><i style="height:86%"></i><i style="height:92%"></i><i style="height:90%"></i><i style="height:100%"></i></div></div>
+   <div class="inv"><div class="stk" style="margin-left:8px"><div class="av" style="background-image:url(amara.jpg)"></div><div class="av" style="background-image:url(kenji.jpg)"></div><div class="av" style="background-image:url(mei.jpg)"></div></div>2,140 investors</div>
+   <a class="btn b">Invest from €50{{icon:arrow-right:18:#1A0B05:2.2}}</a>
+  </div>
+ </section>
+
+ <div class="tick"><span><b>LIS · Flores 24</b>8.2%<em>▲ 74%</em></span><span><b>OPO · Ribeira 9</b>7.1%<em>funded</em></span><span><b>MAD · Lavapiés 31</b>6.8%<em>▲ 41%</em></span><span><b>LIS · Graça 5</b>7.6%<em>funded</em></span><span><b>OPO · Bonfim 12</b>7.9%<em>▲ 18%</em></span></div>
+
+ <section class="sec">
+  <div class="sh"><div><span class="eb"><i></i>How it works</span><h2 class="sf">Three steps to your <i>first rent.</i></h2></div><p>We buy, renovate and manage the homes. You own shares and get your cut of the rent.</p></div>
+  <div class="steps">
+   <div class="st"><b>01</b><h4>Pick a home</h4><p>Every listing shows the building, the rent roll and the yield.</p></div>
+   <div class="st"><b>02</b><h4>Buy shares</h4><p>From €50 a share, with no lock-in and no hidden fees.</p></div>
+   <div class="st"><b>03</b><h4>Collect rent</h4><p>Paid on the 5th of every month, straight into your account.</p></div>
+  </div>
+ </section>
+
+ <section class="sec">
+  <div class="sh"><div><span class="eb"><i></i>Live listings</span><h2 class="sf">Homes open <i>this week.</i></h2></div><a class="btn o">See all 24</a></div>
+  <div class="list">
+   <div class="ls"><div class="im" style="background-image:url(building.jpg);background-position:center 30%"><span>8.2% yield</span></div><div class="bd"><h5>Casa das Flores</h5><div class="c">Lisbon · 18 apartments</div><div class="row"><div>From<b>€50</b></div><div style="text-align:right">Funded<b>74%</b></div></div><div class="bar"><i style="width:74%"></i></div></div></div>
+   <div class="ls"><div class="im" style="background-image:url(living.jpg);background-position:30% center"><span>6.8% yield</span></div><div class="bd"><h5>Lavapiés 31</h5><div class="c">Madrid · 12 apartments</div><div class="row"><div>From<b>€50</b></div><div style="text-align:right">Funded<b>41%</b></div></div><div class="bar"><i style="width:41%"></i></div></div></div>
+   <div class="ls"><div class="im" style="background-image:url(building.jpg);background-position:center 85%;background-size:180%"><span>7.9% yield</span></div><div class="bd"><h5>Bonfim 12</h5><div class="c">Porto · 9 apartments</div><div class="row"><div>From<b>€50</b></div><div style="text-align:right">Funded<b>18%</b></div></div><div class="bar"><i style="width:18%"></i></div></div></div>
+  </div>
+ </section>
+
+ <section class="app">
+  <div class="l"><span class="eb" style="color:#1A0B05"><i style="background:#1A0B05"></i>Your portfolio</span><h2>Every brick, one calm screen.</h2><p>See rent arrive, property values update every quarter and sell shares on the marketplace in two taps.</p></div>
+  <div class="r"><small>Portfolio value · Rohan</small><div class="big">€2,611<em>.40</em></div><span class="ch">+8.8% since you started</span><svg width="592" height="180" viewBox="0 0 592 180"><defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9643F" stop-opacity=".4"/><stop offset="1" stop-color="#D9643F" stop-opacity="0"/></linearGradient></defs><line x1="0" y1="160" x2="592" y2="160" stroke="rgba(237,227,209,.12)"/><path d="M4.0,160.0 L57.1,150.4 L110.2,138.0 L163.3,123.0 L216.4,105.4 L269.5,90.4 L322.5,76.4 L375.6,61.4 L428.7,50.2 L481.8,38.9 L534.9,31.4 L588.0,20.1 L588.0,160 L4.0,160 Z" fill="url(#ga)"/><path d="M4.0,160.0 L57.1,150.4 L110.2,138.0 L163.3,123.0 L216.4,105.4 L269.5,90.4 L322.5,76.4 L375.6,61.4 L428.7,50.2 L481.8,38.9 L534.9,31.4 L588.0,20.1" fill="none" stroke="#F08A63" stroke-width="2.4"/><circle cx="588.0" cy="20.1" r="6" fill="#F08A63" stroke="#0F1311" stroke-width="2"/><g font-family="JetBrains Mono" font-size="11" fill="rgba(237,227,209,.44)"><text x="0" y="178">Jan</text><text x="284" y="178">Jun</text><text x="564" y="178">Dec</text></g></svg></div>
+ </section>
+
+ <section class="tst">
+  <div class="pic"></div>
+  <div class="q">
+   <blockquote>“I own a slice of <i>four buildings</i> and my rent lands before my own rent is due.”</blockquote>
+   <div class="nums"><div><b>€2,400</b><span>invested since 2024</span></div><div><b>€14.80</b><span>rent last month</span></div><div><b>4</b><span>properties</span></div></div>
+   <div class="who"><b>Rohan Mehta</b><span>Investor since 2024 · Porto</span></div>
+  </div>
+ </section>
+
+ <footer class="foot">
+  <div class="fc"><div class="box"><h2>Your first rent could land on <i>January 5.</i></h2><a class="btn b">Start with €50{{icon:arrow-right:18:#1A0B05:2.2}}</a></div></div>
+  <div class="fl">
+   <div><div style="max-width:340px;line-height:24px">Capital at risk. Property values and rents can go down as well as up. Brickyard is regulated by the CMVM.</div></div>
+   <div><h6>Invest</h6><ul><li>Properties</li><li>Marketplace</li><li>Returns</li><li>Fees</li></ul></div>
+   <div><h6>Company</h6><ul><li>About</li><li>Careers</li><li>Press</li><li>Security</li></ul></div>
+   <div><h6>Help</h6><ul><li>Learn</li><li>FAQ</li><li>Taxes</li><li>Contact</li></ul></div>
+  </div>
+  <div class="wm">brick<span>yard</span></div>
+  <div class="fb"><span>© 2026 Brickyard Capital, S.A.</span><span>Privacy · Terms · Risk</span></div>
+ </footer>
+</div>
+</body></html>
