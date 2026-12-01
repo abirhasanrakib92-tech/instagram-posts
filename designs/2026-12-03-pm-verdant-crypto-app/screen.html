@@ -1,0 +1,88 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="app-name" content="Verdant">
+<meta name="app-desc" content="A calm crypto and savings wallet where your money **glows around one living orb**, every coin sits one tap away, and **idle cash earns 4.1%** in a locked vault.">
+<meta name="fonts" content="Geist|Crisp and quiet, very thin at 200 for the balance so the orb stays the hero, with tight 500 labels for the coin rows.">
+<meta name="palette" content="#E9FFF6:Mint frost|#2DD4A7:Verdant|#14A37F:Deep mint|#1A1A1D:Graphite|#121214:Onyx|#0A0A0B:Night">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:393px;height:852px;overflow:hidden;font-family:'Geist';color:#F4F4F5;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1;background:#0A0A0B;position:relative}
+.glow{position:absolute;left:46px;top:96px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,167,.36),rgba(45,212,167,0) 70%);filter:blur(24px)}
+.orb{position:absolute;left:96px;top:92px;width:200px;height:200px;background:url(orb.jpg) center/118%;border-radius:50%;-webkit-mask-image:radial-gradient(circle,#000 62%,transparent 71%);mask-image:radial-gradient(circle,#000 62%,transparent 71%)}
+.sb{position:absolute;top:0;left:0;right:0;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 32px 0 40px;font-size:16px;font-weight:600}
+.sb span:last-child{display:flex;gap:4px;align-items:center}
+.gl{position:absolute;background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(255,255,255,.03) 50%,rgba(255,255,255,.06));backdrop-filter:blur(28px) saturate(1.6);-webkit-backdrop-filter:blur(28px) saturate(1.6);box-shadow:inset 0 1px 1px rgba(255,255,255,.2),0 16px 40px rgba(0,0,0,.4)}
+.gl::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(135deg,rgba(255,255,255,.4),rgba(255,255,255,.06) 40%,rgba(255,255,255,.04) 64%,rgba(45,212,167,.4));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.top{position:absolute;top:56px;left:20px;right:20px;height:44px;display:flex;align-items:center;justify-content:space-between}
+.me{display:flex;align-items:center;gap:12px}
+.me img{width:40px;height:40px;border-radius:20px;object-fit:cover}
+.me small{display:block;font-size:12px;line-height:16px;color:#6B6B73}.me b{font-size:16px;line-height:20px;font-weight:600}
+.ic{display:flex;gap:8px}
+.ic i{position:relative;width:40px;height:40px;border-radius:20px;display:grid;place-items:center;background:#1A1A1D;border:1px solid rgba(255,255,255,.07)}
+.ic i em{position:absolute;top:10px;right:11px;width:6px;height:6px;border-radius:3px;background:#2DD4A7}
+.bal{position:absolute;top:304px;left:0;right:0;text-align:center}
+.bal small{font-size:12px;line-height:16px;color:#6B6B73;letter-spacing:.08em;text-transform:uppercase}
+.bal b{display:block;font-weight:200;font-size:56px;line-height:64px;letter-spacing:-2.4px;margin-top:4px}
+.bal b em{font-style:normal;color:rgba(244,244,245,.4)}
+.bal span{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 12px;border-radius:14px;background:rgba(45,212,167,.14);color:#2DD4A7;font-size:12px;font-weight:600;margin-top:8px}
+.qa{position:absolute;top:448px;left:20px;right:20px;display:flex;justify-content:space-between}
+.qa div{width:72px;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12px;line-height:16px;color:#A1A1AA}
+.qa i{width:56px;height:56px;border-radius:28px;display:grid;place-items:center;background:#1A1A1D;border:1px solid rgba(255,255,255,.07)}
+.qa .on i{background:#2DD4A7;border:0;box-shadow:0 8px 24px rgba(45,212,167,.4)}
+.qa .on{color:#F4F4F5}
+.vault{top:540px;left:16px;right:16px;height:104px;border-radius:24px;padding:16px;display:flex;gap:16px;align-items:center}
+.ring{width:72px;height:72px;flex:none;position:relative}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:14px;font-weight:600}
+.vault .tx{flex:1}
+.vault .tx small{display:flex;align-items:center;gap:6px;font-size:12px;line-height:16px;color:#6B6B73}
+.vault .tx b{display:block;font-size:16px;line-height:20px;font-weight:600;margin-top:4px}
+.vault .tx p{font-size:24px;line-height:28px;font-weight:300;letter-spacing:-.8px;margin-top:4px}
+.vault .tx p em{font-style:normal;font-size:14px;color:#6B6B73;letter-spacing:0}
+.vault .apy{align-self:flex-start;height:24px;padding:0 8px;border-radius:12px;background:#2DD4A7;color:#0A0A0B;font-size:12px;line-height:24px;font-weight:700}
+.assets{position:absolute;top:656px;left:16px;right:16px;height:100px;border-radius:24px;background:#121214;border:1px solid rgba(255,255,255,.07);padding:4px 16px}
+.as{display:flex;align-items:center;gap:12px;height:46px}
+.as+.as{border-top:1px solid rgba(255,255,255,.07)}
+.coin{width:32px;height:32px;border-radius:16px;display:grid;place-items:center;font-size:15px;font-weight:700;color:#0A0A0B;flex:none}
+.as .n{flex:1}.as .n b{display:block;font-size:14px;line-height:18px;font-weight:600}.as .n small{font-size:12px;line-height:16px;color:#6B6B73}
+.as .v{text-align:right}.as .v b{display:block;font-size:14px;line-height:18px;font-weight:600}.as .v small{font-size:12px;line-height:16px}
+.nav{left:16px;right:16px;bottom:24px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:space-between;padding:0 10px}
+.nav .o{width:48px;height:44px;display:grid;place-items:center}
+.nav .a{height:44px;padding:0 16px;border-radius:22px;background:#2DD4A7;display:flex;align-items:center;gap:8px;color:#0A0A0B;font-size:14px;font-weight:600}
+.home{position:absolute;bottom:8px;left:50%;width:136px;height:4px;margin-left:-68px;border-radius:2px;background:#F4F4F5}
+</style></head><body>
+<div class="glow"></div><div class="orb"></div>
+<div class="sb"><span>9:41</span><span>{{icon:signal:16:#F4F4F5:2.4}}{{icon:wifi:16:#F4F4F5:2.4}}{{icon:battery-full:20:#F4F4F5:2}}</span></div>
+<div class="top">
+ <div class="me"><img src="olivia.jpg"><div><small>Good evening</small><b>Olivia</b></div></div>
+ <div class="ic"><i>{{icon:scan-line:18:#F4F4F5:1.8}}</i><i>{{icon:bell:18:#F4F4F5:1.8}}<em></em></i></div>
+</div>
+
+<div class="bal"><small>Total balance</small><b>$12,480<em>.36</em></b><span>{{icon:trending-up:12:#2DD4A7:2.4}}+3.42% · $412.80 this week</span></div>
+
+<div class="qa">
+ <div class="on"><i>{{icon:arrow-down-to-line:22:#0A0A0B:2}}</i>Deposit</div>
+ <div><i>{{icon:arrow-up-right:22:#F4F4F5:1.8}}</i>Send</div>
+ <div><i>{{icon:repeat-2:22:#F4F4F5:1.8}}</i>Swap</div>
+ <div><i>{{icon:piggy-bank:22:#F4F4F5:1.8}}</i>Earn</div>
+</div>
+
+<div class="vault gl">
+ <div class="ring"><svg width="72" height="72" viewBox="0 0 72 72"><circle cx="36" cy="36" r="30" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="6"/><circle cx="36" cy="36" r="30" fill="none" stroke="#2DD4A7" stroke-width="6" stroke-linecap="round" stroke-dasharray="123 189" transform="rotate(-90 36 36)"/></svg><b>65%</b></div>
+ <div class="tx"><small>{{icon:lock-keyhole:12:#6B6B73:2}}Locked · May 2027</small><b>Cabin in Asturias</b><p>$5,240<em> / $8,000</em></p></div>
+ <span class="apy">4.1% APY</span>
+</div>
+
+<div class="assets">
+ <div class="as"><span class="coin" style="background:#F4F4F5">₿</span><div class="n"><b>Bitcoin</b><small>0.0812 BTC</small></div><div class="v"><b>$7,963.20</b><small style="color:#2DD4A7">+2.1%</small></div></div>
+ <div class="as"><span class="coin" style="background:#2DD4A7">Ξ</span><div class="n"><b>Ether</b><small>1.24 ETH</small></div><div class="v"><b>$3,918.40</b><small style="color:#FF6B6D">−0.8%</small></div></div>
+</div>
+
+<div class="nav gl" data-nav>
+ <div class="a">{{icon:house:20:#0A0A0B:2}}Home</div>
+ <div class="o">{{icon:chart-candlestick:22:#A1A1AA:1.6}}</div>
+ <div class="o">{{icon:wallet:22:#A1A1AA:1.6}}</div>
+ <div class="o">{{icon:user-round:22:#A1A1AA:1.6}}</div>
+</div>
+<div class="home"></div>
+</body></html>

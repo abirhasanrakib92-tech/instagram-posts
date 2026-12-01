@@ -1,0 +1,180 @@
+{
+ "v4": {
+  "screen": "auto",
+  "flat": true,
+  "name": "Verdant",
+  "category": "Crypto & savings wallet",
+  "tagline": "Your money glows around one living orb, every coin is a tap away, and idle cash earns 4.1% in a vault.",
+  "font": "Geist",
+  "font_note": "Crisp and quiet, very thin at 200 for the balance so the orb stays the hero, with tight 500 labels for the coin rows.",
+  "gradient": [
+   "#2DD4A7",
+   "#14A37F",
+   "#121214",
+   "#0A0A0B"
+  ],
+  "paper": "#EEEEEE",
+  "palette": [
+   [
+    "#E9FFF6",
+    "Mint frost"
+   ],
+   [
+    "#2DD4A7",
+    "Verdant"
+   ],
+   [
+    "#14A37F",
+    "Deep mint"
+   ],
+   [
+    "#1A1A1D",
+    "Graphite"
+   ],
+   [
+    "#121214",
+    "Onyx"
+   ],
+   [
+    "#0A0A0B",
+    "Night"
+   ]
+  ],
+  "zoom": [
+   0,
+   104,
+   393,
+   300
+  ],
+  "zoom_title": "One orb,<br>one calm balance.",
+  "components_title": "Onyx glass<br>and a mint glow.",
+  "elements": {
+   "vault": {
+    "box": [
+     16,
+     540,
+     361,
+     104
+    ],
+    "r": 24
+   },
+   "assets": {
+    "box": [
+     16,
+     656,
+     361,
+     100
+    ],
+    "r": 24
+   },
+   "qa": {
+    "box": [
+     20,
+     444,
+     353,
+     88
+    ],
+    "r": 16
+   },
+   "top": {
+    "box": [
+     20,
+     56,
+     353,
+     44
+    ],
+    "r": 22
+   },
+   "nav": {
+    "box": [
+     16,
+     764,
+     361,
+     64
+    ],
+    "r": 32
+   },
+   "bal": {
+    "box": [
+     48,
+     300,
+     297,
+     128
+    ],
+    "r": 24
+   }
+  },
+  "s2_floats": [
+   [
+    "vault",
+    360,
+    60,
+    600,
+    -3,
+    3
+   ],
+   [
+    "assets",
+    300,
+    40,
+    820,
+    3,
+    3
+   ],
+   [
+    "nav",
+    580,
+    60,
+    1140,
+    -2,
+    3
+   ]
+  ],
+  "s4_floats": [
+   [
+    "bal",
+    420,
+    600,
+    60,
+    3,
+    2
+   ],
+   [
+    "vault",
+    560,
+    40,
+    280,
+    -2,
+    1
+   ],
+   [
+    "assets",
+    560,
+    40,
+    560,
+    2,
+    1
+   ],
+   [
+    "qa",
+    560,
+    520,
+    420,
+    -2,
+    2
+   ],
+   [
+    "nav",
+    760,
+    160,
+    1060,
+    0,
+    3
+   ]
+  ],
+  "bg2": "#EEEEEE",
+  "bg4": "#EEEEEE",
+  "s2_ink": "#16161A",
+  "s4_ink": "#16161A"
+ }
+}
