@@ -1,0 +1,89 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="app-name" content="Pip">
+<meta name="app-desc" content="A pocket money app for families where **every goal floats right on screen**, chores turn into small payouts, and **one hold sends pocket money** to your kid's card.">
+<meta name="fonts" content="Bricolage Grotesque|Round, friendly and a little bit cheeky, with heavy 700 numbers kids can read in a glance.">
+<meta name="palette" content="#FFF8DC:Butter|#FFE066:Lemon|#FFD23F:Pip yellow|#2A2A30:Graphite|#16161A:Ink|#0B0B0D:Night">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:393px;height:852px;overflow:hidden;font-family:'Bricolage Grotesque';color:#FFF8DC;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1;background:#0B0B0D;position:relative}
+.glow{position:absolute;left:120px;top:250px;width:320px;height:260px;border-radius:50%;background:rgba(255,210,63,.28);filter:blur(60px)}
+.sb{position:absolute;top:0;left:0;right:0;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 32px 0 40px;font-size:16px;font-weight:700}
+.sb span:last-child{display:flex;gap:4px;align-items:center}
+.gl{position:absolute;background:linear-gradient(135deg,rgba(255,255,255,.1),rgba(255,255,255,.03) 50%,rgba(255,255,255,.06));backdrop-filter:blur(28px) saturate(1.6);-webkit-backdrop-filter:blur(28px) saturate(1.6);box-shadow:inset 0 1px 1px rgba(255,255,255,.18),0 16px 40px rgba(0,0,0,.4)}
+.gl::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(135deg,rgba(255,255,255,.4),rgba(255,255,255,.06) 40%,rgba(255,255,255,.04) 64%,rgba(255,210,63,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.top{position:absolute;top:56px;left:16px;right:16px;height:44px;display:flex;align-items:center;justify-content:space-between}
+.logo{height:44px;padding:0 16px 0 4px;border-radius:22px;display:flex;align-items:center;gap:8px;font-size:22px;font-weight:800;letter-spacing:-.6px;background:#FFD23F;color:#0B0B0D}
+.logo i{width:36px;height:36px;border-radius:18px;background:#0B0B0D;display:grid;place-items:center}
+.par{display:flex;align-items:center;gap:8px}
+.par .b{width:44px;height:44px;border-radius:22px;background:#16161A;display:grid;place-items:center;border:1px solid rgba(255,255,255,.08)}
+.par img{width:44px;height:44px;border-radius:22px;object-fit:cover}
+.kids{position:absolute;top:116px;left:16px;display:flex;gap:8px}
+.kids a{height:40px;padding:0 16px;border-radius:20px;display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700;background:#16161A;border:1px solid rgba(255,255,255,.08);color:#B9B39A}
+.kids a.on{background:#FFF8DC;color:#0B0B0D;border-color:#FFF8DC}
+.kids a i{width:8px;height:8px;border-radius:4px;background:#FFD23F}
+.bal{position:absolute;top:172px;left:20px}
+.bal small{font-size:14px;color:#B9B39A;font-weight:500}
+.bal b{display:block;font-size:72px;line-height:76px;font-weight:700;letter-spacing:-3.2px;margin-top:4px}
+.bal b em{font-style:normal;color:rgba(255,248,220,.36)}
+.bal span{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 12px;border-radius:14px;background:rgba(255,210,63,.16);color:#FFD23F;font-size:13px;font-weight:700;margin-top:8px}
+.skate{position:absolute;right:-28px;top:180px;width:220px;height:220px;background:url(skate.jpg) center/cover;-webkit-mask-image:radial-gradient(circle,#000 52%,transparent 70%);mask-image:radial-gradient(circle,#000 52%,transparent 70%);transform:rotate(12deg)}
+.goal{top:332px;left:16px;right:16px;height:132px;border-radius:28px;padding:18px 20px}
+.goal .h{display:flex;justify-content:space-between;align-items:center}
+.goal .h b{font-size:18px;font-weight:700}.goal .h span{font-size:13px;color:#B9B39A}
+.goal .pr{display:flex;gap:3px;margin-top:16px;height:28px}
+.goal .pr i{flex:1;border-radius:6px;background:rgba(255,255,255,.08)}
+.goal .pr i.f{background:#FFD23F}.goal .pr i.n{background:#FFE066;box-shadow:0 0 12px rgba(255,210,63,.8)}
+.goal .ft{display:flex;justify-content:space-between;margin-top:12px;font-size:13px;color:#B9B39A}
+.goal .ft b{color:#FFF8DC}
+.chores{position:absolute;top:476px;left:16px;right:16px;height:212px;border-radius:28px;background:#16161A;border:1px solid rgba(255,255,255,.07);padding:16px 20px}
+.chores .h{display:flex;justify-content:space-between;align-items:center;font-size:16px;font-weight:700;margin-bottom:4px}
+.chores .h span{font-size:13px;color:#B9B39A;font-weight:500}
+.ch{display:flex;align-items:center;gap:12px;height:52px;border-top:1px solid rgba(255,255,255,.07)}
+.ch .ic{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:#2A2A30}
+.ch .n{flex:1}.ch .n b{display:block;font-size:15px;font-weight:700}.ch .n small{font-size:12px;color:#8A856F}
+.ch .v{font-size:15px;font-weight:800;color:#FFD23F}
+.ch .ok{height:28px;padding:0 10px;border-radius:14px;background:#FFF8DC;color:#0B0B0D;font-size:12px;font-weight:800;display:flex;align-items:center}
+.sw{top:700px;left:16px;right:16px;height:60px;border-radius:30px;display:flex;align-items:center;padding:0 6px}
+.sw .go{height:48px;padding:0 20px 0 6px;border-radius:24px;background:#FFD23F;color:#0B0B0D;display:flex;align-items:center;gap:8px;font-size:15px;font-weight:800}
+.sw .go i{width:36px;height:36px;border-radius:18px;background:#0B0B0D;display:grid;place-items:center}
+.sw .tx{flex:1;text-align:right;padding-right:16px;font-size:13px;color:#B9B39A;font-weight:600}
+.nav{left:16px;right:16px;bottom:20px;height:60px;border-radius:30px;display:flex;align-items:center;justify-content:space-between;padding:0 8px}
+.nav .o{width:48px;height:44px;display:grid;place-items:center}
+.nav .a{height:44px;padding:0 16px;border-radius:22px;background:#FFF8DC;display:flex;align-items:center;gap:8px;color:#0B0B0D;font-size:14px;font-weight:800}
+.home{position:absolute;bottom:8px;left:50%;width:136px;height:4px;margin-left:-68px;border-radius:2px;background:#FFF8DC}
+</style></head><body>
+<div class="glow"></div><div class="skate"></div>
+<div class="sb"><span>9:41</span><span>{{icon:signal:16:#FFF8DC:2.4}}{{icon:wifi:16:#FFF8DC:2.4}}{{icon:battery-full:20:#FFF8DC:2}}</span></div>
+<div class="top">
+ <div class="logo"><i>{{icon:sparkle:18:#FFD23F:2.4}}</i>pip</div>
+ <div class="par"><div class="b">{{icon:bell:18:#FFF8DC:1.8}}</div><img src="sofia.jpg"></div>
+</div>
+<div class="kids"><a class="on"><i></i>Leo · 11</a><a>Ava · 8</a><a style="padding:0 12px">{{icon:plus:16:#B9B39A:2.2}}</a></div>
+
+<div class="bal"><small>Leo's pocket</small><b>€42<em>.50</em></b><span>{{icon:calendar:12:#FFD23F:2.4}}+€5 every Saturday</span></div>
+
+<div class="goal gl">
+ <div class="h"><b>Skateboard goal</b><span>€42.50 of €80</span></div>
+ <div class="pr"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="n"></i><i></i><i></i><i></i><i></i></div>
+ <div class="ft"><span><b>53%</b> there</span><span>€37.50 to go · about 8 Saturdays</span></div>
+</div>
+
+<div class="chores">
+ <div class="h">Chores this week<span>+€2.50 earned · €2 waiting</span></div>
+ <div class="ch"><span class="ic">{{icon:cat:18:#FFD23F:2}}</span><div class="n"><b>Feed Miso</b><small>Done every day</small></div><span class="v">+€1.00</span></div>
+ <div class="ch"><span class="ic">{{icon:bed:18:#FFD23F:2}}</span><div class="n"><b>Tidy room</b><small>Leo says done · 18:20</small></div><span class="ok">Approve</span></div>
+ <div class="ch"><span class="ic">{{icon:book-open-check:18:#FFD23F:2}}</span><div class="n"><b>Homework streak</b><small>5 days in a row</small></div><span class="v">+€1.50</span></div>
+</div>
+
+<div class="sw gl"><div class="go"><i>{{icon:gift:18:#FFD23F:2.2}}</i>Hold to send €5</div><div class="tx">to Leo's card ···· 0811</div></div>
+
+<div class="nav gl" data-nav>
+ <div class="a">{{icon:house:20:#0B0B0D:2.2}}Home</div>
+ <div class="o">{{icon:circle-check:22:#B9B39A:1.8}}</div>
+ <div class="o">{{icon:credit-card:22:#B9B39A:1.8}}</div>
+ <div class="o">{{icon:user-round:22:#B9B39A:1.8}}</div>
+</div>
+<div class="home"></div>
+</body></html>

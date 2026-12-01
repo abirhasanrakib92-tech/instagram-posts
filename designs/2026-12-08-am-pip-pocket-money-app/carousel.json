@@ -1,0 +1,197 @@
+{
+ "v4": {
+  "screen": "auto",
+  "flat": true,
+  "name": "Pip",
+  "category": "Pocket money app for families",
+  "tagline": "Every goal floats right on screen, chores turn into small payouts, and one hold sends pocket money to your kid.",
+  "font": "Bricolage Grotesque",
+  "font_note": "Round, friendly and a little bit cheeky, with heavy 700 numbers kids can read in a glance.",
+  "gradient": [
+   "#FFE066",
+   "#FFD23F",
+   "#16161A",
+   "#0B0B0D"
+  ],
+  "paper": "#EEEEEE",
+  "palette": [
+   [
+    "#FFF8DC",
+    "Butter"
+   ],
+   [
+    "#FFE066",
+    "Lemon"
+   ],
+   [
+    "#FFD23F",
+    "Pip yellow"
+   ],
+   [
+    "#2A2A30",
+    "Graphite"
+   ],
+   [
+    "#16161A",
+    "Ink"
+   ],
+   [
+    "#0B0B0D",
+    "Night"
+   ]
+  ],
+  "zoom": [
+   0,
+   160,
+   393,
+   320
+  ],
+  "zoom_title": "A goal you can<br>almost ride.",
+  "components_title": "Ink glass<br>and a yellow spark.",
+  "elements": {
+   "goal": {
+    "box": [
+     16,
+     332,
+     361,
+     132
+    ],
+    "r": 28
+   },
+   "chores": {
+    "box": [
+     16,
+     476,
+     361,
+     212
+    ],
+    "r": 28
+   },
+   "sw": {
+    "box": [
+     16,
+     700,
+     361,
+     60
+    ],
+    "r": 30
+   },
+   "top": {
+    "box": [
+     16,
+     56,
+     361,
+     44
+    ],
+    "r": 22
+   },
+   "nav": {
+    "box": [
+     16,
+     772,
+     361,
+     60
+    ],
+    "r": 30
+   },
+   "kids": {
+    "box": [
+     16,
+     116,
+     248,
+     40
+    ],
+    "r": 20
+   },
+   "bal": {
+    "box": [
+     16,
+     168,
+     200,
+     148
+    ],
+    "r": 24
+   }
+  },
+  "s2_floats": [
+   [
+    "goal",
+    360,
+    40,
+    580,
+    -3,
+    3
+   ],
+   [
+    "kids",
+    300,
+    60,
+    860,
+    3,
+    3
+   ],
+   [
+    "sw",
+    580,
+    40,
+    1120,
+    -2,
+    3
+   ]
+  ],
+  "s4_floats": [
+   [
+    "bal",
+    380,
+    640,
+    40,
+    3,
+    2
+   ],
+   [
+    "goal",
+    560,
+    40,
+    290,
+    -2,
+    1
+   ],
+   [
+    "chores",
+    560,
+    40,
+    560,
+    2,
+    1
+   ],
+   [
+    "kids",
+    300,
+    660,
+    600,
+    -3,
+    2
+   ],
+   [
+    "sw",
+    600,
+    440,
+    920,
+    -2,
+    2
+   ],
+   [
+    "nav",
+    760,
+    160,
+    1140,
+    0,
+    3
+   ]
+  ],
+  "bg2": "#EEEEEE",
+  "bg4": "#EEEEEE",
+  "s2_ink": "#16161A",
+  "s4_ink": "#16161A"
+ }
+}
