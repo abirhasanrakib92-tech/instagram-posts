@@ -8,36 +8,36 @@
   "font": "Geist",
   "font_note": "Precise and neutral, very thin at 200 for balances that feel calm, with tight medium labels that stay readable on glass.",
   "gradient": [
-   "#C8F051",
-   "#7FA84A",
-   "#2B3520",
-   "#10140C"
+   "#B8C6FF",
+   "#5E8A7E",
+   "#244A41",
+   "#0F2420"
   ],
   "paper": "#EEEEEE",
   "palette": [
    [
-    "#C8F051",
-    "Lime"
+    "#F2F7F5",
+    "Frost"
    ],
    [
-    "#7FA84A",
-    "Fern"
+    "#B8C6FF",
+    "Holo blue"
    ],
    [
-    "#2B3520",
-    "Olive glass"
+    "#F6B6DD",
+    "Holo pink"
    ],
    [
-    "#A9B49A",
-    "Sage"
+    "#5E8A7E",
+    "Sea sage"
    ],
    [
-    "#EEF2E8",
-    "Mist"
+    "#244A41",
+    "Pine glass"
    ],
    [
-    "#10140C",
-    "Moss black"
+    "#0F2420",
+    "Deep pine"
    ]
   ],
   "zoom": [
@@ -47,7 +47,7 @@
    340
   ],
   "zoom_title": "Every cost pinned<br>on the trip itself.",
-  "components_title": "Olive glass<br>and one lime action.",
+  "components_title": "Pine glass<br>and a holo touch.",
   "elements": {
    "goal": {
     "box": [
