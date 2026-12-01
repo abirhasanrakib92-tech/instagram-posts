@@ -1492,8 +1492,8 @@
    "niche": "Fintech: global payroll for contractors",
    "brand": "Payloom",
    "palette_hint": "black + signal orange, warm glow",
-   "status": "planned",
-   "design_dir": null,
+   "status": "ready-pending-approval",
+   "design_dir": "designs/2026-12-03-am-payloom-payroll-website",
    "image": null,
    "caption": null,
    "media_id": null,
@@ -1502,7 +1502,17 @@
    "originally": "2026-12-01-am",
    "theme": "dark",
    "previous_plan": "Hartwell & Rao (Law firm)",
-   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening",
+   "slug": "payloom-payroll-website",
+   "images": [
+    "posts/2026-12/2026-12-03-am-payloom-payroll-website-1.jpg",
+    "posts/2026-12/2026-12-03-am-payloom-payroll-website-2.jpg",
+    "posts/2026-12/2026-12-03-am-payloom-payroll-website-3.jpg",
+    "posts/2026-12/2026-12-03-am-payloom-payroll-website-4.jpg",
+    "posts/2026-12/2026-12-03-am-payloom-payroll-website-5.jpg",
+    "posts/2026-12/2026-12-03-am-payloom-payroll-website-6.jpg",
+    "posts/2026-12/2026-12-03-am-payloom-payroll-website-7.jpg"
+   ]
   },
   {
    "id": "2026-12-03-pm",
