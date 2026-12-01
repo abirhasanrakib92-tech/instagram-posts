@@ -1356,6 +1356,33 @@
    "posted_at": "2026-12-01T08:40+06:00"
   },
   {
+   "id": "2026-12-01-xtra",
+   "date": "2026-12-01",
+   "slot": "xtra",
+   "type": "app",
+   "niche": "Fintech: round-up savings pots for trips",
+   "brand": "Cinder",
+   "palette_hint": "deep pine teal + frost white + holo accents (Ripple ref)",
+   "status": "posted",
+   "design_dir": "designs/2026-12-01-xtra-cinder-roundup-app",
+   "image": null,
+   "images": [
+    "posts/2026-12/2026-12-01-xtra-cinder-roundup-app-1.jpg",
+    "posts/2026-12/2026-12-01-xtra-cinder-roundup-app-2.jpg",
+    "posts/2026-12/2026-12-01-xtra-cinder-roundup-app-3.jpg",
+    "posts/2026-12/2026-12-01-xtra-cinder-roundup-app-4.jpg",
+    "posts/2026-12/2026-12-01-xtra-cinder-roundup-app-5.jpg",
+    "posts/2026-12/2026-12-01-xtra-cinder-roundup-app-6.jpg"
+   ],
+   "caption": "Spare change shouldn't vanish. It should land you in Lisbon.\nFintech app UI design: round-up savings with trip goals and clear glass cards\n\nCinder pins every trip cost on the city itself, fills the goal with a striped progress bar, and sweeps a week of round-ups into it with one hold.\n\nSave this for your next fintech app\nWould you trust a hold-to-sweep button with your money?\n\n#uidesign #appdesign #mobileappdesign #fintechapp #glassmorphism",
+   "media_id": "17925470841454694",
+   "format": "carousel-app-v4",
+   "theme": "dark",
+   "slug": "cinder-roundup-app",
+   "approved": "owner said 'post kore daw ekhoni' in session 2026-12-01",
+   "note": "Extra app post on 2026-12-01 midday: grid needed an app after Orrery (website); Fernhold dashboard had gone out first by mistake."
+  },
+  {
    "id": "2026-12-01-pm",
    "date": "2026-12-01",
    "slot": "pm",
