@@ -49,6 +49,7 @@ Stillwater website (dark photos inside a dark design). His reference is **Halo L
 - **Niches (owner, 2026-12-01): fintech and finance first** (banking, cards, spend, wallets, payments, investing), with glass effects done well.
   Fintech refs: `reference/halolab/ref-10-aybank.jpg`, `ref-11-omnio.jpg`, `ref-12-fintech-glass-dash.jpg`. Approved-direction samples: `designs/2026-12-01-am-fernhold-spend-dashboard`, `designs/2026-12-01-pm-nuvia-neobank-website`.
 - **App glass refs (owner, 2026-12-01):** `reference/app-glass-v5/ref-01 … ref-04` (light crypto wallet glass, lime score Venn glass, ShutEye teal, ember AI blur). Apps follow this: blurred colour-wash background, frosted glass cards, very thin big numbers with dimmed leading digits, slide-to-act, floating glass nav pill. Sample: `designs/unscheduled-cinder-roundup-app`.
+  **Owner, 2026-12-01: the dark ember version was rejected ("color valo lage nai"); use the LIGHT look and colours of `ref-01`/`ref-05`** (frost-white top with fine halftone dots, grey-to-black thin balance, white glass card with a green slide knob, lilac/blush/apricot/lime/green blurred wash at the bottom, light glass nav). This overrides DARK ONLY for app designs.
 - Pinterest links cannot be opened by the tools (robots.txt block); ask the owner for screenshots if he sends Pinterest refs.
 
 ## Niche focus + dark website style (owner, 2026-11-24 night)
