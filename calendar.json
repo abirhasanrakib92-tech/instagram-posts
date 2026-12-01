@@ -1563,8 +1563,8 @@
    "niche": "Insurtech: AI claims handling",
    "brand": "Clearclaim",
    "palette_hint": "navy glass + electric blue",
-   "status": "planned",
-   "design_dir": null,
+   "status": "ready-pending-approval",
+   "design_dir": "designs/2026-12-04-am-clearclaim-claims-dashboard",
    "image": null,
    "caption": null,
    "media_id": null,
@@ -1573,7 +1573,14 @@
    "originally": "2026-12-02-am",
    "theme": "dark",
    "previous_plan": "Staywise (Hotel revenue management)",
-   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening",
+   "slug": "clearclaim-claims-dashboard",
+   "images": [
+    "posts/2026-12/2026-12-04-am-clearclaim-claims-dashboard-1.jpg",
+    "posts/2026-12/2026-12-04-am-clearclaim-claims-dashboard-2.jpg",
+    "posts/2026-12/2026-12-04-am-clearclaim-claims-dashboard-3.jpg",
+    "posts/2026-12/2026-12-04-am-clearclaim-claims-dashboard-4.jpg"
+   ]
   },
   {
    "id": "2026-12-04-pm",
