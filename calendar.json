@@ -1391,7 +1391,7 @@
    "niche": "Fintech: fractional investing in luxury watches",
    "brand": "Caliber",
    "palette_hint": "black + ivory + dial blue",
-   "status": "ready-pending-approval",
+   "status": "ready",
    "design_dir": "designs/2026-12-01-pm-caliber-watch-invest-website",
    "image": null,
    "caption": null,
@@ -1413,7 +1413,8 @@
    "rejected_designs": [
     "designs/2026-12-01-pm-stillwater-yoga-website (owner: niche rejected, 2026-12-01)",
     "designs/2026-12-01-pm-nuvia-neobank-website (owner rejected niche + design, 2026-12-01 19:20)"
-   ]
+   ],
+   "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)"
   },
   {
    "id": "2026-12-02-am",
@@ -1426,8 +1427,8 @@
    "palette_hint": "ember glass + coral + cream",
    "slug": "halves-bill-split-app",
    "caption": null,
-   "status": "ready-pending-approval",
-   "approved": "owner asked to schedule all app designs (2026-11-21)",
+   "status": "ready",
+   "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)",
    "replaces": "Spotly",
    "format": "carousel-app-v4",
    "ai": false,
@@ -1465,7 +1466,7 @@
    "niche": "Fintech: VC fund investor reporting",
    "brand": "Northvale",
    "palette_hint": "monochrome + acid lime",
-   "status": "ready-pending-approval",
+   "status": "ready",
    "design_dir": "designs/2026-12-02-pm-northvale-fund-dashboard",
    "image": null,
    "caption": null,
@@ -1482,7 +1483,8 @@
     "posts/2026-12/2026-12-02-pm-northvale-fund-dashboard-2.jpg",
     "posts/2026-12/2026-12-02-pm-northvale-fund-dashboard-3.jpg",
     "posts/2026-12/2026-12-02-pm-northvale-fund-dashboard-4.jpg"
-   ]
+   ],
+   "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)"
   },
   {
    "id": "2026-12-03-am",
@@ -1493,7 +1495,7 @@
    "niche": "Fintech: global payroll for contractors",
    "brand": "Payloom",
    "palette_hint": "black + signal orange, warm glow",
-   "status": "ready-pending-approval",
+   "status": "ready",
    "design_dir": "designs/2026-12-03-am-payloom-payroll-website",
    "image": null,
    "caption": null,
@@ -1513,7 +1515,8 @@
     "posts/2026-12/2026-12-03-am-payloom-payroll-website-5.jpg",
     "posts/2026-12/2026-12-03-am-payloom-payroll-website-6.jpg",
     "posts/2026-12/2026-12-03-am-payloom-payroll-website-7.jpg"
-   ]
+   ],
+   "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)"
   },
   {
    "id": "2026-12-03-pm",
@@ -1526,8 +1529,8 @@
    "palette_hint": "black + mint orb",
    "slug": "verdant-crypto-app",
    "caption": null,
-   "status": "ready-pending-approval",
-   "approved": "owner asked to schedule all app designs (2026-11-21)",
+   "status": "ready",
+   "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)",
    "replaces": "Closet",
    "format": "carousel-app-v4",
    "ai": false,
@@ -1564,7 +1567,7 @@
    "niche": "Insurtech: AI claims handling",
    "brand": "Clearclaim",
    "palette_hint": "navy glass + electric blue",
-   "status": "ready-pending-approval",
+   "status": "ready",
    "design_dir": "designs/2026-12-04-am-clearclaim-claims-dashboard",
    "image": null,
    "caption": null,
@@ -1581,7 +1584,8 @@
     "posts/2026-12/2026-12-04-am-clearclaim-claims-dashboard-2.jpg",
     "posts/2026-12/2026-12-04-am-clearclaim-claims-dashboard-3.jpg",
     "posts/2026-12/2026-12-04-am-clearclaim-claims-dashboard-4.jpg"
-   ]
+   ],
+   "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)"
   },
   {
    "id": "2026-12-04-pm",
@@ -1592,7 +1596,7 @@
    "niche": "Finance: private banking & wealth",
    "brand": "Aldermoor",
    "palette_hint": "burgundy to black + cream, metallic",
-   "status": "ready-pending-approval",
+   "status": "ready",
    "design_dir": "designs/2026-12-04-pm-aldermoor-private-bank-website",
    "image": null,
    "caption": null,
@@ -1612,7 +1616,8 @@
     "posts/2026-12/2026-12-04-pm-aldermoor-private-bank-website-5.jpg",
     "posts/2026-12/2026-12-04-pm-aldermoor-private-bank-website-6.jpg",
     "posts/2026-12/2026-12-04-pm-aldermoor-private-bank-website-7.jpg"
-   ]
+   ],
+   "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)"
   },
   {
    "id": "2026-12-05-am",
@@ -1625,8 +1630,8 @@
    "palette_hint": "black + electric violet",
    "slug": "halo-ring-app",
    "caption": null,
-   "status": "ready-pending-approval",
-   "approved": "owner asked to schedule all app designs (2026-11-21)",
+   "status": "ready",
+   "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)",
    "replaces": "Fade",
    "format": "carousel-app-v4",
    "ai": false,
@@ -1664,7 +1669,7 @@
    "niche": "Energy: solar portfolio monitoring",
    "brand": "Sunfield",
    "palette_hint": "photo-led + amber",
-   "status": "ready-pending-approval",
+   "status": "ready",
    "design_dir": "designs/2026-12-05-pm-sunfield-solar-dashboard",
    "image": null,
    "caption": null,
@@ -1681,7 +1686,8 @@
     "posts/2026-12/2026-12-05-pm-sunfield-solar-dashboard-2.jpg",
     "posts/2026-12/2026-12-05-pm-sunfield-solar-dashboard-3.jpg",
     "posts/2026-12/2026-12-05-pm-sunfield-solar-dashboard-4.jpg"
-   ]
+   ],
+   "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)"
   },
   {
    "id": "2026-12-06-am",
@@ -1692,7 +1698,7 @@
    "niche": "Proptech: fractional real-estate investing",
    "brand": "Brickyard",
    "palette_hint": "charcoal green + sand + brick terracotta",
-   "status": "ready-pending-approval",
+   "status": "ready",
    "design_dir": "designs/2026-12-06-am-brickyard-property-website",
    "image": null,
    "caption": null,
@@ -1712,7 +1718,8 @@
     "posts/2026-12/2026-12-06-am-brickyard-property-website-5.jpg",
     "posts/2026-12/2026-12-06-am-brickyard-property-website-6.jpg",
     "posts/2026-12/2026-12-06-am-brickyard-property-website-7.jpg"
-   ]
+   ],
+   "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)"
   },
   {
    "id": "2026-12-06-pm",
@@ -1723,7 +1730,7 @@
    "niche": "Fintech: travel money card & FX",
    "brand": "Wayfare",
    "palette_hint": "plum glass + sakura pink over Kyoto dusk photo",
-   "status": "ready-pending-approval",
+   "status": "ready",
    "design_dir": "designs/2026-12-06-pm-wayfare-travel-money-app",
    "image": null,
    "media_id": null,
@@ -1739,7 +1746,8 @@
     "posts/2026-12/2026-12-06-pm-wayfare-travel-money-app-4.jpg",
     "posts/2026-12/2026-12-06-pm-wayfare-travel-money-app-5.jpg",
     "posts/2026-12/2026-12-06-pm-wayfare-travel-money-app-6.jpg"
-   ]
+   ],
+   "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)"
   },
   {
    "id": "2026-12-07-am",
@@ -1750,7 +1758,7 @@
    "niche": "Fintech: merchant payments & payouts",
    "brand": "Tillr",
    "palette_hint": "dark dot-matrix + orange",
-   "status": "ready-pending-approval",
+   "status": "ready",
    "design_dir": "designs/2026-12-07-am-tillr-payments-dashboard",
    "image": null,
    "caption": null,
@@ -1767,7 +1775,8 @@
     "posts/2026-12/2026-12-07-am-tillr-payments-dashboard-2.jpg",
     "posts/2026-12/2026-12-07-am-tillr-payments-dashboard-3.jpg",
     "posts/2026-12/2026-12-07-am-tillr-payments-dashboard-4.jpg"
-   ]
+   ],
+   "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)"
   },
   {
    "id": "2026-12-07-pm",
@@ -1778,7 +1787,7 @@
    "niche": "Fintech: AI bookkeeping for freelancers",
    "brand": "Countwise",
    "palette_hint": "near-black + mint, bright photos",
-   "status": "ready-pending-approval",
+   "status": "ready",
    "design_dir": "designs/2026-12-07-pm-countwise-bookkeeping-website",
    "image": null,
    "caption": null,
@@ -1798,7 +1807,8 @@
     "posts/2026-12/2026-12-07-pm-countwise-bookkeeping-website-5.jpg",
     "posts/2026-12/2026-12-07-pm-countwise-bookkeeping-website-6.jpg",
     "posts/2026-12/2026-12-07-pm-countwise-bookkeeping-website-7.jpg"
-   ]
+   ],
+   "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)"
   },
   {
    "id": "2026-12-08-am",
@@ -1809,7 +1819,7 @@
    "niche": "Fintech: kids pocket money & debit card",
    "brand": "Pip",
    "palette_hint": "ink black + pip yellow, 3D skateboard",
-   "status": "ready-pending-approval",
+   "status": "ready",
    "design_dir": "designs/2026-12-08-am-pip-pocket-money-app",
    "image": null,
    "caption": null,
@@ -1828,7 +1838,8 @@
     "posts/2026-12/2026-12-08-am-pip-pocket-money-app-4.jpg",
     "posts/2026-12/2026-12-08-am-pip-pocket-money-app-5.jpg",
     "posts/2026-12/2026-12-08-am-pip-pocket-money-app-6.jpg"
-   ]
+   ],
+   "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)"
   },
   {
    "id": "2026-12-08-pm",
@@ -1839,7 +1850,7 @@
    "niche": "Fintech: treasury & cash forecasting for CFOs",
    "brand": "Runway",
    "palette_hint": "near-black glass over indigo/ice aurora",
-   "status": "ready-pending-approval",
+   "status": "ready",
    "design_dir": "designs/2026-12-08-pm-runway-cash-dashboard",
    "image": null,
    "caption": null,
@@ -1856,7 +1867,8 @@
     "posts/2026-12/2026-12-08-pm-runway-cash-dashboard-2.jpg",
     "posts/2026-12/2026-12-08-pm-runway-cash-dashboard-3.jpg",
     "posts/2026-12/2026-12-08-pm-runway-cash-dashboard-4.jpg"
-   ]
+   ],
+   "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)"
   },
   {
    "id": "2026-12-09-am",
