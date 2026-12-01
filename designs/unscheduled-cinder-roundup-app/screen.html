@@ -1,104 +1,132 @@
 <!doctype html>
 <html><head><meta charset="utf-8">
 <meta name="app-name" content="Cinder">
-<meta name="app-desc" content="A savings app that turns **spare change into trips**: every card payment rounds up, and one **slide moves the week's change** into the pot you choose.">
-<meta name="fonts" content="Urbanist|Wide, airy and very thin at 200, so a balance reads like light through frosted glass, with tabular figures so every amount lines up.">
-<meta name="palette" content="#3CC46A:Leaf green|#A98DE0:Lilac|#E3A0C0:Blush|#E9B67E:Apricot|#F6F5F8:Frost white|#16161A:Ink">
+<meta name="app-desc" content="A savings app that turns **spare change into trips**: every card payment rounds up, the jar fills as you spend, and one **hold on the ring sweeps the week's change** into your goal.">
+<meta name="fonts" content="Outfit|Geometric and very thin at 200, so the balance floats inside the glass jar like a reading on an instrument.">
+<meta name="palette" content="#3CC46A:Leaf green|#A98DE0:Lilac|#E3A0C0:Blush|#E9B67E:Apricot|#F3F1F7:Mist|#0E0D14:Night ink">
 <link rel="stylesheet" href="../../assets/fonts.css">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-html,body{width:393px;height:852px;overflow:hidden;font-family:'Urbanist';color:#16161A;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1;background:#F6F5F8;position:relative}
-.bg{position:absolute;inset:-60px;filter:blur(40px)}
+html,body{width:393px;height:852px;overflow:hidden;font-family:'Outfit';color:#F3F1F7;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1;background:#0E0D14;position:relative}
+.bg{position:absolute;inset:-60px;filter:blur(56px)}
 .bg i{position:absolute;border-radius:50%}
-.dots{position:absolute;left:0;right:0;top:0;height:340px;background:radial-gradient(circle,rgba(22,22,26,.09) 1px,transparent 1.4px) 0 0/4px 4px;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 100%)}
 .sb{position:absolute;top:0;left:0;right:0;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 32px 0 40px;font-size:16px;font-weight:600}
 .sb span:last-child{display:flex;gap:4px;align-items:center}
-.top{position:absolute;top:72px;left:24px;right:16px;display:flex;align-items:center;justify-content:space-between}
-.wal{display:flex;align-items:center;gap:8px;font-size:20px;line-height:24px;font-weight:300;color:#A9A8B0;letter-spacing:-.4px}
-.wal b{color:#16161A;font-weight:400}
-.pill{height:32px;padding:0 12px;border-radius:16px;font-size:14px;line-height:32px;font-weight:500;color:#16161A;background:rgba(255,255,255,.72);box-shadow:0 4px 12px rgba(22,22,26,.06),inset 0 0 0 1px rgba(255,255,255,.9)}
-.rb{width:56px;height:56px;border-radius:28px;display:grid;place-items:center;background:rgba(255,255,255,.8);box-shadow:0 8px 24px rgba(22,22,26,.08),inset 0 0 0 1px #fff}
-.big{position:absolute;top:156px;left:20px;font-weight:200;font-size:88px;line-height:96px;letter-spacing:-4px;white-space:nowrap}
-.big .dim{color:#C6C5CC}
-.big small{font-size:40px;letter-spacing:-1px;color:#A9A8B0}
-.goal{position:absolute;top:260px;left:24px;right:24px;display:flex;justify-content:space-between;font-size:14px;line-height:20px;color:#8C8B93}
-.goal b{color:#16161A;font-weight:600}
-.rc{position:absolute;top:304px;left:24px;right:24px;height:196px;border-radius:40px;padding:24px 24px 16px;background:linear-gradient(170deg,rgba(255,255,255,.86),rgba(247,240,250,.62));backdrop-filter:blur(24px) saturate(1.3);-webkit-backdrop-filter:blur(24px) saturate(1.3);box-shadow:0 24px 48px rgba(120,90,160,.18),inset 0 0 0 1px rgba(255,255,255,.9),inset 0 -12px 24px rgba(255,255,255,.4)}
-.rc h4{font-size:16px;line-height:20px;font-weight:500;letter-spacing:-.2px}
-.rc .n{position:absolute;top:20px;right:24px;text-align:right;font-weight:200;font-size:48px;line-height:48px;letter-spacing:-2px}
-.rc .n small{display:block;font-size:12px;line-height:16px;letter-spacing:0;font-weight:500;color:#8C8B93;margin-top:4px}
-.rc .ln{margin-top:16px;width:160px;height:1px;background:rgba(22,22,26,.16)}
-.sl{position:absolute;left:16px;right:16px;bottom:16px;height:64px;border-radius:32px;background:linear-gradient(180deg,rgba(236,232,240,.9),rgba(250,248,252,.9));box-shadow:inset 0 2px 6px rgba(22,22,26,.08);display:flex;align-items:center;padding:4px}
-.kn{width:56px;height:56px;border-radius:28px;background:radial-gradient(circle at 35% 28%,#7BE39A,#3CC46A 58%,#26A453);display:grid;place-items:center;box-shadow:0 8px 20px rgba(60,196,106,.45),inset 0 1px 0 rgba(255,255,255,.6)}
-.sl span{flex:1;text-align:center;font-size:16px;line-height:20px;color:#8C8B93;padding-right:16px}
-.sl em{position:absolute;right:24px;width:8px;height:8px;border-radius:4px;background:#3CC46A;box-shadow:0 0 8px #3CC46A}
-.pots{position:absolute;top:516px;left:16px;right:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.pot{height:160px;border-radius:28px;padding:16px;position:relative;color:#fff;text-shadow:0 1px 8px rgba(90,40,70,.28);background:linear-gradient(170deg,rgba(255,255,255,.28),rgba(255,255,255,.08));backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
-.pot .t{display:flex;justify-content:space-between;align-items:flex-start}
-.pot b{display:block;font-size:24px;line-height:28px;font-weight:300;letter-spacing:-.4px}
-.pot small{display:block;font-size:12px;line-height:16px;color:rgba(255,255,255,.8)}
-.pot .d{font-size:12px;line-height:16px;font-weight:500;color:rgba(255,255,255,.85)}
-.pot svg.ch{overflow:visible;position:absolute;left:16px;top:72px}
-.pot .f{position:absolute;left:16px;right:16px;bottom:16px;display:flex;align-items:center;justify-content:space-between}
-.pot .ic{width:36px;height:36px;border-radius:18px;display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6);background:rgba(255,255,255,.16)}
-.pot .v{text-align:right;font-size:16px;line-height:20px;font-weight:400;white-space:nowrap}
-.pot .v small{display:inline;font-size:12px;line-height:16px}
-.nav{position:absolute;left:24px;right:24px;bottom:28px;height:72px;display:flex;align-items:center;gap:8px}
-.nav .add{width:200px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:16px;font-weight:500;color:#16161A;background:linear-gradient(170deg,rgba(255,255,255,.9),rgba(226,246,230,.7));backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 12px 28px rgba(20,90,50,.24),inset 0 0 0 1px #fff}
-.nav .grp{flex:1;height:64px;border-radius:32px;display:flex;align-items:center;gap:12px;padding:4px;background:rgba(255,255,255,.2);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)}
-.nav .o{width:56px;height:56px;border-radius:28px;display:grid;place-items:center;background:linear-gradient(170deg,rgba(255,255,255,.9),rgba(226,246,230,.7));box-shadow:0 8px 20px rgba(20,90,50,.2),inset 0 0 0 1px #fff}
-.nav .m{width:40px;display:grid;place-items:center}
-.home{position:absolute;bottom:8px;left:50%;width:136px;height:4px;margin-left:-68px;border-radius:2px;background:#fff}
+.gl{background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.03));backdrop-filter:blur(24px) saturate(1.4);-webkit-backdrop-filter:blur(24px) saturate(1.4);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),inset 0 1px 0 rgba(255,255,255,.2)}
+.top{position:absolute;top:64px;left:16px;right:16px;display:flex;align-items:center;justify-content:space-between}
+.hi{display:flex;align-items:center;gap:12px}
+.hi img{width:40px;height:40px;border-radius:20px;object-fit:cover;box-shadow:0 0 0 2px rgba(255,255,255,.16)}
+.hi b{display:block;font-size:16px;line-height:20px;font-weight:500}.hi small{display:flex;align-items:center;gap:4px;font-size:12px;line-height:16px;color:rgba(243,241,247,.56)}
+.hi small i{width:6px;height:6px;border-radius:3px;background:#3CC46A;box-shadow:0 0 6px #3CC46A}
+.rb{width:40px;height:40px;border-radius:20px;display:grid;place-items:center}
+/* arch jar */
+.jar{position:absolute;top:120px;left:16px;right:16px;height:304px;border-radius:180px 180px 32px 32px;overflow:hidden}
+.fill{position:absolute;left:0;right:0;bottom:0;height:76%;background:linear-gradient(180deg,rgba(169,141,224,.32) 0%,rgba(227,160,192,.28) 40%,rgba(233,182,126,.24) 70%,rgba(60,196,106,.36) 100%)}
+.wave{position:absolute;left:0;top:-8px}
+.ticks{position:absolute;right:20px;top:96px;bottom:24px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;font-size:12px;line-height:16px;color:rgba(243,241,247,.4)}
+.ticks span{display:flex;align-items:center;gap:4px}.ticks span:after{content:'';width:8px;height:1px;background:rgba(243,241,247,.32)}
+.jar .ey{position:absolute;top:40px;left:0;right:0;text-align:center}
+.jar .ey span{display:inline-block;height:28px;padding:0 12px;border-radius:14px;font-size:12px;line-height:28px;font-weight:500;letter-spacing:1.2px;text-transform:uppercase;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.jar .bal{position:absolute;top:156px;left:0;right:0;text-align:center;font-weight:200;font-size:72px;line-height:80px;letter-spacing:-3px}
+.jar .bal small{font-size:32px;letter-spacing:-1px;color:rgba(243,241,247,.56)}
+.jar .of{position:absolute;top:240px;left:0;right:0;text-align:center;font-size:14px;line-height:20px;color:rgba(243,241,247,.72)}
+.jar .of b{color:#F3F1F7;font-weight:600}
+/* week dots */
+.wk{position:absolute;top:436px;left:16px;right:16px;height:136px;border-radius:28px;padding:16px 20px}
+.wk .r{display:flex;justify-content:space-between;align-items:baseline}
+.wk .r b{font-size:16px;line-height:20px;font-weight:500}.wk .r span{font-size:12px;line-height:16px;color:rgba(243,241,247,.56)}
+.wk .r em{font-style:normal;font-weight:200;font-size:28px;line-height:32px;letter-spacing:-1px}
+.cols{display:flex;justify-content:space-between;margin-top:8px}
+.col{display:flex;flex-direction:column;align-items:center;gap:4px;width:32px}
+.st{height:40px;display:flex;flex-direction:column-reverse;gap:2px}
+.st i{width:8px;height:4px;border-radius:2px;background:rgba(243,241,247,.32)}
+.col.on .st i{background:#3CC46A;box-shadow:0 0 6px rgba(60,196,106,.8)}
+.col small{font-size:12px;line-height:12px;color:rgba(243,241,247,.48)}
+.col.on small{color:#F3F1F7;font-weight:600}
+/* sweep ring */
+.sw{position:absolute;top:588px;left:16px;right:16px;height:80px;border-radius:40px;display:flex;align-items:center;padding:0 8px 0 24px}
+.sw .tx{flex:1}
+.sw b{display:block;font-size:16px;line-height:20px;font-weight:500}
+.sw small{display:block;font-size:12px;line-height:16px;color:rgba(243,241,247,.56);margin-top:4px}
+.ring{width:64px;height:64px;position:relative;display:grid;place-items:center}
+.ring svg.rg{position:absolute;inset:0}
+.ring .c{width:48px;height:48px;border-radius:24px;display:grid;place-items:center;background:radial-gradient(circle at 35% 28%,#7BE39A,#3CC46A 60%,#23944B);box-shadow:0 0 24px rgba(60,196,106,.55)}
+/* pots */
+.ph{position:absolute;top:684px;left:24px;right:24px;display:flex;justify-content:space-between;font-size:14px;line-height:20px;font-weight:500}
+.ph span{color:rgba(243,241,247,.56);font-weight:400}
+.rows{position:absolute;top:712px;left:16px;right:16px;display:flex;flex-direction:column;gap:8px}
+.row{height:64px;border-radius:20px;display:flex;align-items:center;gap:12px;padding:0 16px 0 12px}
+.row .pg{width:40px;height:40px;position:relative;display:grid;place-items:center}
+.row .pg svg.rg{position:absolute;inset:0}
+.row .nm{flex:1}.row .nm b{display:block;font-size:16px;line-height:20px;font-weight:500}.row .nm small{font-size:12px;line-height:16px;color:rgba(243,241,247,.56)}
+.row .am{text-align:right;font-size:16px;line-height:20px}.row .am small{display:block;font-size:12px;line-height:16px;color:#7BE39A}
+.fade{position:absolute;left:0;right:0;bottom:0;height:136px;background:linear-gradient(180deg,rgba(14,13,20,0),rgba(14,13,20,.88) 60%)}
+.nav{position:absolute;left:16px;right:16px;bottom:24px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:space-between;padding:0 8px}
+.nav .o{width:56px;height:48px;display:grid;place-items:center}
+.nav .act{height:48px;padding:0 20px 0 16px;border-radius:24px;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;background:linear-gradient(160deg,rgba(255,255,255,.24),rgba(255,255,255,.08));box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.home{position:absolute;bottom:8px;left:50%;width:136px;height:4px;margin-left:-68px;border-radius:2px;background:#F3F1F7}
 </style></head><body>
 <div class="bg">
- <i style="left:220px;top:380px;width:300px;height:280px;background:#A98DE0;opacity:.95"></i>
- <i style="left:-60px;top:500px;width:340px;height:300px;background:#E3A0C0"></i>
- <i style="left:160px;top:600px;width:320px;height:260px;background:#E9B67E"></i>
- <i style="left:40px;top:760px;width:360px;height:220px;background:#C9DC7E"></i>
- <i style="left:-40px;top:820px;width:520px;height:240px;background:#3CC46A"></i>
+ <i style="left:-40px;top:160px;width:280px;height:280px;background:#A98DE0;opacity:.55"></i>
+ <i style="left:240px;top:220px;width:260px;height:260px;background:#E3A0C0;opacity:.45"></i>
+ <i style="left:120px;top:380px;width:240px;height:200px;background:#E9B67E;opacity:.35"></i>
+ <i style="left:200px;top:600px;width:280px;height:220px;background:#3CC46A;opacity:.35"></i>
+ <i style="left:-80px;top:700px;width:260px;height:200px;background:#A98DE0;opacity:.3"></i>
 </div>
-<div class="dots"></div>
-<div class="sb"><span>9:41</span><span>{{icon:signal:16:#16161A:2.4}}{{icon:wifi:16:#16161A:2.4}}{{icon:battery-full:20:#16161A:2}}</span></div>
+<div class="sb"><span>9:41</span><span>{{icon:signal:16:#F3F1F7:2.4}}{{icon:wifi:16:#F3F1F7:2.4}}{{icon:battery-full:20:#F3F1F7:2}}</span></div>
 
 <div class="top">
- <div class="wal">Lisbon pot <b>(EUR)</b>{{icon:chevron-down:16:#16161A:1.6}}<span class="pill">+€46.80</span></div>
- <div class="rb">{{icon:layout-grid:24:#16161A:1.4}}</div>
+ <div class="hi"><img src="mei.jpg"><div><b>Morning, Mei</b><small><i></i>Round-ups on · 4 pots</small></div></div>
+ <div class="rb gl">{{icon:bell:20:#F3F1F7:1.6}}</div>
 </div>
 
-<div class="big"><span class="dim">€2,</span>418<small>.60</small></div>
-<div class="goal"><span>Goal <b>€3,200</b> by 12 Jun</span><span><b>76%</b> saved</span></div>
-
-<div class="rc">
- <h4>We found spare change<br>from this week's payments</h4>
- <div class="n">31<small>round-ups</small></div>
- <div class="ln"></div>
- <div class="sl"><div class="kn">{{icon:arrow-right:24:#FFFFFF:2}}</div><span>Move €46.80 to Lisbon</span><em></em></div>
+<div class="jar gl">
+ <div class="fill">
+  <svg class="wave" width="361" height="16" viewBox="0 0 361 16"><path d="M0 8 C40 0 80 16 120 8 S200 0 240 8 S320 16 361 6" fill="none" stroke="#C9F2D6" stroke-width="1.5" opacity=".9"/></svg>
+ </div>
+ <div class="ey"><span>Lisbon · June</span></div>
+ <div class="bal">€2,418<small>.60</small></div>
+ <div class="of"><b>76%</b> of €3,200 · 193 days left</div>
 </div>
 
-<div class="pots">
- <div class="pot">
-  <div class="t"><div><b>Rainy day</b><small>Emergency</small></div><span class="d">+2.10%</span></div>
-  <svg class="ch" width="148" height="32" viewBox="0 0 148 32"><line x1="0" y1="16" x2="148" y2="16" stroke="rgba(255,255,255,.6)" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="2"/><path d="M0 24 C30 22 44 10 74 12 S120 6 148 4" fill="none" stroke="#fff" stroke-width="1.2"/><circle cx="74" cy="12" r="4" fill="none" stroke="#fff" stroke-width="1.2"/><circle cx="148" cy="4" r="3.5" fill="#fff"/></svg>
-  <div class="f"><div class="ic">{{icon:umbrella:16:#FFFFFF:1.4}}</div><div class="v">€5,120<small> /6k</small></div></div>
- </div>
- <div class="pot">
-  <div class="t"><div><b>Laptop</b><small>Tech</small></div><span class="d">+8.40%</span></div>
-  <svg class="ch" width="148" height="32" viewBox="0 0 148 32"><line x1="0" y1="16" x2="148" y2="16" stroke="rgba(255,255,255,.6)" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="2"/><path d="M0 8 C30 6 44 24 74 24 S120 12 148 10" fill="none" stroke="#fff" stroke-width="1.2"/><circle cx="74" cy="24" r="4" fill="none" stroke="#fff" stroke-width="1.2"/><circle cx="148" cy="10" r="3.5" fill="#fff"/></svg>
-  <div class="f"><div class="ic">{{icon:laptop:16:#FFFFFF:1.4}}</div><div class="v">€1,340<small> /2k</small></div></div>
- </div>
- <div class="pot">
-  <div class="t"><div><b>Tax 2027</b><small>Self-employed</small></div><span class="d">-3.60%</span></div>
-  <div class="f"><div class="ic">{{icon:landmark:16:#FFFFFF:1.4}}</div><div class="v">€3,860<small> /5k</small></div></div>
- </div>
- <div class="pot">
-  <div class="t"><div><b>Gifts</b><small>December</small></div><span class="d">+12.0%</span></div>
-  <div class="f"><div class="ic">{{icon:gift:16:#FFFFFF:1.4}}</div><div class="v">€280<small> /400</small></div></div>
+<div class="wk gl">
+ <div class="r"><div><b>Spare change</b><br><span>31 round-ups · last 7 days</span></div><em>€46.80</em></div>
+ <div class="cols">
+  <div class="col"><div class="st"><i></i><i></i><i></i><i></i></div><small>W</small></div>
+  <div class="col"><div class="st"><i></i><i></i><i></i><i></i><i></i><i></i></div><small>T</small></div>
+  <div class="col"><div class="st"><i></i><i></i><i></i></div><small>F</small></div>
+  <div class="col"><div class="st"><i></i><i></i><i></i><i></i><i></i></div><small>S</small></div>
+  <div class="col"><div class="st"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>S</small></div>
+  <div class="col"><div class="st"><i></i><i></i></div><small>M</small></div>
+  <div class="col on"><div class="st"><i></i><i></i><i></i><i></i></div><small>T</small></div>
  </div>
 </div>
 
-<div class="nav" data-nav>
- <div class="add">{{icon:loader:20:#16161A:1.6}}Add money</div>
- <div class="grp"><div class="o">{{icon:piggy-bank:24:#16161A:1.4}}</div><div class="m">{{icon:grip:20:#FFFFFF:2}}</div></div>
+<div class="sw gl">
+ <div class="tx"><b>Sweep €46.80 into Lisbon</b><small>Hold the ring for one second</small></div>
+ <div class="ring">
+  <svg class="rg" width="64" height="64" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="2"/><circle cx="32" cy="32" r="30" fill="none" stroke="#7BE39A" stroke-width="2" stroke-linecap="round" stroke-dasharray="113 189" transform="rotate(-90 32 32)"/></svg>
+  <div class="c">{{icon:arrow-up:24:#0E0D14:2}}</div>
+ </div>
+</div>
+
+<div class="ph">Other pots <span>€10,600 saved</span></div>
+<div class="rows">
+ <div class="row gl">
+  <div class="pg"><svg class="rg" width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="3"/><circle cx="20" cy="20" r="18" fill="none" stroke="#A98DE0" stroke-width="3" stroke-linecap="round" stroke-dasharray="96 113" transform="rotate(-90 20 20)"/></svg>{{icon:umbrella:16:#F3F1F7:1.6}}</div>
+  <div class="nm"><b>Rainy day</b><small>€5,120 of €6,000</small></div><div class="am">85%<small>+€120</small></div>
+ </div>
+ <div class="row gl">
+  <div class="pg"><svg class="rg" width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="3"/><circle cx="20" cy="20" r="18" fill="none" stroke="#E9B67E" stroke-width="3" stroke-linecap="round" stroke-dasharray="87 113" transform="rotate(-90 20 20)"/></svg>{{icon:landmark:16:#F3F1F7:1.6}}</div>
+  <div class="nm"><b>Tax 2027</b><small>€3,860 of €5,000</small></div><div class="am">77%<small>+€300</small></div>
+ </div>
+</div>
+<div class="fade"></div>
+<div class="nav gl" data-nav>
+ <div class="o">{{icon:house:22:#9C9AA3:1.6}}</div>
+ <div class="act">{{icon:piggy-bank:20:#F3F1F7:1.6}}Pots</div>
+ <div class="o">{{icon:credit-card:22:#9C9AA3:1.6}}</div>
+ <div class="o">{{icon:chart-pie:22:#9C9AA3:1.6}}</div>
 </div>
 <div class="home"></div>
 </body></html>

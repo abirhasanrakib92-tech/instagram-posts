@@ -4,14 +4,14 @@
   "flat": true,
   "name": "Cinder",
   "category": "Round-up savings app",
-  "tagline": "Every card payment rounds up. One slide moves the week's spare change into a trip.",
-  "font": "Urbanist",
-  "font_note": "Wide, airy and very thin at 200, so a balance reads like light through frosted glass, with tabular figures so every amount lines up.",
+  "tagline": "Every card payment rounds up, the jar fills as you spend, and one hold sweeps the week into your trip.",
+  "font": "Outfit",
+  "font_note": "Geometric and very thin at 200, so the balance floats inside the glass jar like a reading on an instrument.",
   "gradient": [
    "#A98DE0",
    "#E3A0C0",
    "#3CC46A",
-   "#16161A"
+   "#0E0D14"
   ],
   "paper": "#EEEEEE",
   "palette": [
@@ -32,152 +32,154 @@
     "Apricot"
    ],
    [
-    "#F6F5F8",
-    "Frost white"
+    "#F3F1F7",
+    "Mist"
    ],
    [
-    "#16161A",
-    "Ink"
+    "#0E0D14",
+    "Night ink"
    ]
   ],
   "zoom": [
    0,
-   116,
+   112,
    393,
-   380
+   476
   ],
-  "zoom_title": "Spare change,<br>moved in one slide.",
-  "components_title": "Frost, bloom<br>and a slider.",
+  "zoom_title": "A jar that fills<br>as you spend.",
+  "components_title": "Glass jar, dot weeks<br>and a hold ring.",
   "elements": {
-   "big": {
+   "jar": {
     "box": [
      16,
-     144,
+     120,
      361,
-     112
+     304
     ],
-    "r": 24
+    "r": 32,
+    "shape": "arch"
    },
-   "goal": {
+   "wk": {
     "box": [
      16,
-     252,
+     436,
      361,
-     36
+     136
     ],
-    "r": 16
+    "r": 28
    },
-   "rc": {
+   "sw": {
     "box": [
-     24,
-     304,
-     345,
-     196
+     16,
+     588,
+     361,
+     80
     ],
     "r": 40
    },
-   "sl": {
-    "box": [
-     40,
-     420,
-     313,
-     64
-    ],
-    "r": 32
-   },
-   "pot1": {
+   "row": {
     "box": [
      16,
-     516,
-     177,
-     160
+     712,
+     361,
+     64
     ],
-    "r": 28
+    "r": 20
    },
-   "pot2": {
+   "hi": {
     "box": [
+     16,
+     64,
      200,
-     516,
-     177,
-     160
+     40
     ],
-    "r": 28
+    "r": 20
    },
    "nav": {
     "box": [
-     24,
-     756,
-     345,
+     16,
+     764,
+     361,
      64
     ],
     "r": 32
+   },
+   "ring": {
+    "box": [
+     305,
+     596,
+     64,
+     64
+    ],
+    "r": 32,
+    "shape": "circle"
    }
   },
   "s2_floats": [
    [
-    "pot1",
-    300,
-    60,
-    760,
-    3,
+    "wk",
+    420,
+    40,
+    700,
+    -4,
     3
    ],
    [
-    "sl",
+    "sw",
     580,
     40,
-    1120,
+    1100,
     -3,
     3
    ]
   ],
   "s4_floats": [
    [
-    "pot1",
-    340,
-    660,
+    "jar",
+    440,
+    600,
     40,
-    4,
+    3,
     1
    ],
    [
-    "big",
-    540,
+    "hi",
+    400,
     40,
-    296,
-    -2,
-    1
-   ],
-   [
-    "pot2",
     320,
-    700,
-    330,
     -3,
     2
    ],
    [
-    "goal",
-    880,
-    100,
-    640,
-    0,
-    1
-   ],
-   [
-    "rc",
-    800,
-    140,
-    760,
+    "wk",
+    560,
+    40,
+    440,
     -2,
     1
    ],
    [
-    "nav",
-    720,
-    300,
-    1180,
+    "ring",
+    200,
+    820,
+    560,
+    0,
+    3
+   ],
+   [
+    "sw",
+    760,
+    100,
+    800,
     2,
+    1
+   ],
+   [
+    "nav",
+    760,
+    160,
+    1150,
+    0,
     3
    ]
   ],

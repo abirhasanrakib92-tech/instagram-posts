@@ -15,7 +15,7 @@ carousel.json "screen" (1179x2556).
   6 fixed CTA (unchanged)
 """
 import asyncio, sys, json, pathlib, base64, io, random
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageChops
 from playwright.async_api import async_playwright
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import render as R
@@ -41,6 +41,11 @@ def element(shot, box, radius, shape='rect'):
     c = shot.crop((round(x*S), round(y*S), round((x+w)*S), round((y+h)*S))).convert('RGBA')
     k = 4; m = Image.new('L', (c.width*k, c.height*k), 0); d = ImageDraw.Draw(m)
     if shape == 'circle': d.ellipse([0, 0, c.width*k-1, c.height*k-1], fill=255)
+    elif shape == 'arch':  # round top (radius = half width), normal radius at the bottom
+        d.rounded_rectangle([0, 0, c.width*k-1, c.height*k-1], radius*S*k, fill=255)
+        a = Image.new('L', m.size, 0)
+        ImageDraw.Draw(a).rounded_rectangle([0, 0, c.width*k-1, c.height*k + c.width*k], c.width*k//2, fill=255)
+        m = ImageChops.multiply(m, a)
     else: d.rounded_rectangle([0, 0, c.width*k-1, c.height*k-1], radius*S*k, fill=255)
     c.putalpha(m.resize(c.size, Image.LANCZOS))
     return c
