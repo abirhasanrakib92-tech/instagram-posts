@@ -1749,8 +1749,8 @@
    "niche": "Fintech: merchant payments & payouts",
    "brand": "Tillr",
    "palette_hint": "dark dot-matrix + orange",
-   "status": "planned",
-   "design_dir": null,
+   "status": "ready-pending-approval",
+   "design_dir": "designs/2026-12-07-am-tillr-payments-dashboard",
    "image": null,
    "caption": null,
    "media_id": null,
@@ -1759,7 +1759,14 @@
    "originally": "2026-12-05-am",
    "theme": "dark",
    "previous_plan": "Gatepass (Event ticketing sales)",
-   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening",
+   "slug": "tillr-payments-dashboard",
+   "images": [
+    "posts/2026-12/2026-12-07-am-tillr-payments-dashboard-1.jpg",
+    "posts/2026-12/2026-12-07-am-tillr-payments-dashboard-2.jpg",
+    "posts/2026-12/2026-12-07-am-tillr-payments-dashboard-3.jpg",
+    "posts/2026-12/2026-12-07-am-tillr-payments-dashboard-4.jpg"
+   ]
   },
   {
    "id": "2026-12-07-pm",
