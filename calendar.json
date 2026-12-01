@@ -1776,9 +1776,9 @@
    "type": "website",
    "niche": "Fintech: AI bookkeeping for freelancers",
    "brand": "Countwise",
-   "palette_hint": "light-on-dark mint",
-   "status": "planned",
-   "design_dir": null,
+   "palette_hint": "near-black + mint, bright photos",
+   "status": "ready-pending-approval",
+   "design_dir": "designs/2026-12-07-pm-countwise-bookkeeping-website",
    "image": null,
    "caption": null,
    "media_id": null,
@@ -1787,7 +1787,17 @@
    "originally": "2026-12-05-pm",
    "theme": "dark",
    "previous_plan": "Craftschool (Online course platform for designers)",
-   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening",
+   "slug": "countwise-bookkeeping-website",
+   "images": [
+    "posts/2026-12/2026-12-07-pm-countwise-bookkeeping-website-1.jpg",
+    "posts/2026-12/2026-12-07-pm-countwise-bookkeeping-website-2.jpg",
+    "posts/2026-12/2026-12-07-pm-countwise-bookkeeping-website-3.jpg",
+    "posts/2026-12/2026-12-07-pm-countwise-bookkeeping-website-4.jpg",
+    "posts/2026-12/2026-12-07-pm-countwise-bookkeeping-website-5.jpg",
+    "posts/2026-12/2026-12-07-pm-countwise-bookkeeping-website-6.jpg",
+    "posts/2026-12/2026-12-07-pm-countwise-bookkeeping-website-7.jpg"
+   ]
   },
   {
    "id": "2026-12-08-am",
