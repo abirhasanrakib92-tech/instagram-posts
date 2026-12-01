@@ -1,0 +1,101 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="app-name" content="Halo">
+<meta name="app-desc" content="A smart ring companion that turns a night of sleep into **one readiness score**, shows the three signals behind it, and **plots your heart through the night** in violet light.">
+<meta name="fonts" content="Geist|Calm and readable for every signal, paired with the Doto dot-matrix face for the one number that matters.">
+<meta name="palette" content="#F4F4F5:Frost|#C9BBFF:Lilac|#7B5CFF:Halo violet|#3A2B8C:Deep violet|#121214:Onyx|#0A0A0B:Night">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:393px;height:852px;overflow:hidden;font-family:'Geist';color:#F4F4F5;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1;background:#0A0A0B;position:relative}
+.glow{position:absolute;right:-80px;top:60px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(123,92,255,.42),rgba(123,92,255,0) 70%);filter:blur(20px)}
+.ring{position:absolute;right:-56px;top:96px;width:280px;height:280px;background:url(ring.jpg) center/cover;-webkit-mask-image:radial-gradient(circle,#000 54%,transparent 70%);mask-image:radial-gradient(circle,#000 54%,transparent 70%);transform:rotate(-8deg)}
+.sb{position:absolute;top:0;left:0;right:0;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 32px 0 40px;font-size:16px;font-weight:600}
+.sb span:last-child{display:flex;gap:4px;align-items:center}
+.gl{position:absolute;background:linear-gradient(135deg,rgba(255,255,255,.1),rgba(255,255,255,.03) 50%,rgba(255,255,255,.06));backdrop-filter:blur(28px) saturate(1.6);-webkit-backdrop-filter:blur(28px) saturate(1.6);box-shadow:inset 0 1px 1px rgba(255,255,255,.16),0 16px 40px rgba(0,0,0,.4)}
+.gl::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(135deg,rgba(255,255,255,.36),rgba(255,255,255,.06) 40%,rgba(255,255,255,.04) 64%,rgba(123,92,255,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.top{position:absolute;top:56px;left:16px;right:16px;height:44px;display:flex;align-items:center;justify-content:space-between}
+.who{height:44px;padding:0 16px 0 4px;border-radius:22px;display:flex;align-items:center;gap:8px;position:relative}
+.who img{width:36px;height:36px;border-radius:18px;object-fit:cover}
+.who small{display:block;font-size:11px;line-height:14px;color:#A1A1AA}.who b{font-size:14px;line-height:18px;font-weight:600}
+.bell{width:44px;height:44px;border-radius:22px;display:grid;place-items:center;position:relative}
+.bell em{position:absolute;top:12px;right:13px;width:6px;height:6px;border-radius:3px;background:#7B5CFF}
+.score{position:absolute;left:24px;top:124px}
+.score small{font-size:12px;line-height:16px;letter-spacing:.12em;color:#A1A1AA}
+.score .n{display:flex;align-items:baseline;gap:8px;margin-top:4px}
+.score .n b{font-family:'Doto';font-weight:800;font-size:112px;line-height:104px;letter-spacing:-4px;color:#F4F4F5;text-shadow:0 0 24px rgba(123,92,255,.6)}
+.score .n span{font-size:16px;color:#6B6B73}
+.score p{font-size:20px;line-height:24px;margin-top:8px}
+.score p i{font-family:'Instrument Serif';font-size:24px;color:#C9BBFF}
+.bat{position:absolute;right:24px;top:300px;height:28px;padding:0 10px;border-radius:14px;display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600}
+.contrib{top:340px;left:16px;right:16px;height:96px;border-radius:24px;padding:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.contrib div small{font-size:12px;line-height:16px;color:#A1A1AA;display:flex;justify-content:space-between}
+.contrib div small b{color:#F4F4F5;font-weight:600}
+.contrib .seg{display:flex;gap:2px;margin-top:12px}
+.contrib .seg i{flex:1;height:20px;border-radius:2px;background:rgba(255,255,255,.08)}
+.contrib .seg i.f{background:#7B5CFF}.contrib .seg i.l{background:#C9BBFF;box-shadow:0 0 8px #7B5CFF}
+.contrib p{font-size:11px;line-height:16px;color:#6B6B73;margin-top:8px}
+.hr{top:448px;left:16px;right:16px;height:176px;border-radius:24px;padding:16px}
+.hr .h{display:flex;justify-content:space-between;align-items:flex-start}
+.hr .h small{font-size:12px;line-height:16px;color:#A1A1AA}
+.hr .h b{display:block;font-weight:200;font-size:40px;line-height:44px;letter-spacing:-1.6px;margin-top:2px}
+.hr .h b em{font-style:normal;font-size:14px;color:#6B6B73;letter-spacing:0;margin-left:4px}
+.tg{display:flex;gap:2px;background:rgba(255,255,255,.06);border-radius:16px;padding:2px}
+.tg a{height:28px;padding:0 12px;border-radius:14px;font-size:12px;line-height:28px;color:#A1A1AA}
+.tg a.on{background:#F4F4F5;color:#0A0A0B;font-weight:600}
+.hr svg{position:absolute;left:16px;bottom:12px}
+.tiles{position:absolute;top:636px;left:16px;right:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{position:relative;height:112px;border-radius:20px;padding:14px;display:flex;flex-direction:column;justify-content:space-between}
+.tile small{display:flex;align-items:center;gap:6px;font-size:12px;line-height:16px;color:#A1A1AA}
+.tile b{font-weight:300;font-size:28px;line-height:32px;letter-spacing:-1px}
+.tile b em{font-style:normal;font-size:12px;color:#6B6B73;letter-spacing:0}
+.tile.v{background:linear-gradient(150deg,#8E73FF,#5A3FE0);box-shadow:0 12px 32px rgba(123,92,255,.4)}
+.tile.v small{color:rgba(255,255,255,.8)}.tile.v b em{color:rgba(255,255,255,.7)}
+.nav{left:16px;right:16px;bottom:24px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:space-between;padding:0 10px}
+.nav .o{width:48px;height:44px;display:grid;place-items:center}
+.nav .a{height:44px;padding:0 16px;border-radius:22px;background:#F4F4F5;display:flex;align-items:center;gap:8px;color:#0A0A0B;font-size:14px;font-weight:600}
+.home{position:absolute;bottom:8px;left:50%;width:136px;height:4px;margin-left:-68px;border-radius:2px;background:#F4F4F5}
+</style></head><body>
+<div class="glow"></div><div class="ring"></div>
+<div class="sb"><span>9:41</span><span>{{icon:signal:16:#F4F4F5:2.4}}{{icon:wifi:16:#F4F4F5:2.4}}{{icon:battery-full:20:#F4F4F5:2}}</span></div>
+<div class="top">
+ <div class="who gl"><img src="mei.jpg"><div><small>Sat, 5 Dec · 07:12</small><b>Morning, Mei</b></div></div>
+ <div class="bell gl">{{icon:bell:18:#F4F4F5:1.8}}<em></em></div>
+</div>
+
+<div class="score"><small>READINESS</small><div class="n"><b>92</b><span>/100</span></div><p>Primed to <i>push.</i></p></div>
+<div class="bat gl">{{icon:battery-medium:14:#C9BBFF:2}}64% · 5 days</div>
+
+<div class="contrib gl">
+ <div><small>Sleep <b>88</b></small><div class="seg"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="l"></i><i></i><i></i></div><p>Deep 1h 52m</p></div>
+ <div><small>HRV <b>94</b></small><div class="seg"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="l"></i><i></i></div><p>68 ms</p></div>
+ <div><small>Rest HR <b>96</b></small><div class="seg"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="l"></i><i></i></div><p>30-day low</p></div>
+</div>
+
+<div class="hr gl">
+ <div class="h"><div><small>Heart rate · last night</small><b>52<em>bpm avg</em></b></div><div class="tg"><a class="on">Night</a><a>Week</a></div></div>
+ <svg width="329" height="84" viewBox="0 0 329 84"><defs><linearGradient id="va" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7B5CFF" stop-opacity=".5"/><stop offset="1" stop-color="#7B5CFF" stop-opacity="0"/></linearGradient></defs>
+  <line x1="0" y1="20" x2="329" y2="20" stroke="rgba(255,255,255,.06)" stroke-dasharray="2 4"/><line x1="0" y1="48" x2="329" y2="48" stroke="rgba(255,255,255,.06)" stroke-dasharray="2 4"/>
+  <path d="M0,22 C30,24 50,30 80,36 C110,42 130,50 160,56 C180,60 196,62 212,60 C236,56 260,44 290,34 C306,28 318,22 329,18 L329,72 L0,72 Z" fill="url(#va)"/>
+  <path d="M0,22 C30,24 50,30 80,36 C110,42 130,50 160,56 C180,60 196,62 212,60 C236,56 260,44 290,34 C306,28 318,22 329,18" fill="none" stroke="#C9BBFF" stroke-width="2"/>
+  <line x1="200" y1="0" x2="200" y2="72" stroke="rgba(201,187,255,.5)" stroke-dasharray="2 3"/>
+  <circle cx="200" cy="61" r="5" fill="#7B5CFF" stroke="#F4F4F5" stroke-width="2"/>
+  <g transform="translate(132,-2)"><rect width="104" height="20" rx="10" fill="#F4F4F5"/><text x="52" y="14" text-anchor="middle" font-family="Geist" font-size="11" font-weight="600" fill="#0A0A0B">48 bpm · 03:40</text></g>
+  <g font-family="Geist" font-size="10" fill="#6B6B73"><text x="0" y="84">23:00</text><text x="150" y="84">03:00</text><text x="296" y="84">07:00</text></g>
+ </svg>
+</div>
+
+<div class="tiles">
+ <div class="tile v"><small>{{icon:moon:14:#FFFFFF:2}}Sleep</small><b>7h<em> </em>48<em>m</em></b></div>
+ <div class="tile gl"><small>{{icon:thermometer:14:#A1A1AA:2}}Skin temp</small><b>+0.2<em>°C</em></b></div>
+ <div class="tile gl"><small>{{icon:footprints:14:#A1A1AA:2}}Steps</small><b>1,204</b></div>
+</div>
+
+<div class="nav gl" data-nav>
+ <div class="a">{{icon:activity:20:#0A0A0B:2}}Today</div>
+ <div class="o">{{icon:moon:22:#A1A1AA:1.6}}</div>
+ <div class="o">{{icon:heart:22:#A1A1AA:1.6}}</div>
+ <div class="o">{{icon:user-round:22:#A1A1AA:1.6}}</div>
+</div>
+<div class="home"></div>
+</body></html>

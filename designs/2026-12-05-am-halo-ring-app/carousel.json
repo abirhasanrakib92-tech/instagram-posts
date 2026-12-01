@@ -1,0 +1,180 @@
+{
+ "v4": {
+  "screen": "auto",
+  "flat": true,
+  "name": "Halo",
+  "category": "Smart ring health app",
+  "tagline": "One night of sleep becomes one readiness score, with the three signals behind it and your heart plotted in violet light.",
+  "font": "Geist",
+  "font_note": "Calm and readable for every signal, paired with the Doto dot-matrix face for the one number that matters.",
+  "gradient": [
+   "#C9BBFF",
+   "#7B5CFF",
+   "#121214",
+   "#0A0A0B"
+  ],
+  "paper": "#EEEEEE",
+  "palette": [
+   [
+    "#F4F4F5",
+    "Frost"
+   ],
+   [
+    "#C9BBFF",
+    "Lilac"
+   ],
+   [
+    "#7B5CFF",
+    "Halo violet"
+   ],
+   [
+    "#3A2B8C",
+    "Deep violet"
+   ],
+   [
+    "#121214",
+    "Onyx"
+   ],
+   [
+    "#0A0A0B",
+    "Night"
+   ]
+  ],
+  "zoom": [
+   0,
+   100,
+   393,
+   340
+  ],
+  "zoom_title": "One number<br>for the whole night.",
+  "components_title": "Onyx glass<br>and a violet pulse.",
+  "elements": {
+   "contrib": {
+    "box": [
+     16,
+     340,
+     361,
+     96
+    ],
+    "r": 24
+   },
+   "hr": {
+    "box": [
+     16,
+     448,
+     361,
+     176
+    ],
+    "r": 24
+   },
+   "tiles": {
+    "box": [
+     16,
+     636,
+     361,
+     112
+    ],
+    "r": 20
+   },
+   "top": {
+    "box": [
+     16,
+     56,
+     361,
+     44
+    ],
+    "r": 22
+   },
+   "nav": {
+    "box": [
+     16,
+     764,
+     361,
+     64
+    ],
+    "r": 32
+   },
+   "score": {
+    "box": [
+     16,
+     116,
+     240,
+     176
+    ],
+    "r": 24
+   }
+  },
+  "s2_floats": [
+   [
+    "hr",
+    360,
+    40,
+    600,
+    -3,
+    3
+   ],
+   [
+    "contrib",
+    300,
+    60,
+    860,
+    3,
+    3
+   ],
+   [
+    "nav",
+    580,
+    60,
+    1140,
+    -2,
+    3
+   ]
+  ],
+  "s4_floats": [
+   [
+    "score",
+    420,
+    600,
+    40,
+    3,
+    2
+   ],
+   [
+    "hr",
+    560,
+    40,
+    330,
+    -2,
+    1
+   ],
+   [
+    "contrib",
+    560,
+    40,
+    640,
+    2,
+    1
+   ],
+   [
+    "tiles",
+    560,
+    500,
+    830,
+    -2,
+    2
+   ],
+   [
+    "nav",
+    760,
+    160,
+    1130,
+    0,
+    3
+   ]
+  ],
+  "bg2": "#EEEEEE",
+  "bg4": "#EEEEEE",
+  "s2_ink": "#16161A",
+  "s4_ink": "#16161A"
+ }
+}
