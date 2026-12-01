@@ -1663,8 +1663,8 @@
    "niche": "Energy: solar portfolio monitoring",
    "brand": "Sunfield",
    "palette_hint": "photo-led + amber",
-   "status": "planned",
-   "design_dir": null,
+   "status": "ready-pending-approval",
+   "design_dir": "designs/2026-12-05-pm-sunfield-solar-dashboard",
    "image": null,
    "caption": null,
    "media_id": null,
@@ -1673,7 +1673,14 @@
    "originally": "2026-12-03-pm",
    "theme": "dark",
    "previous_plan": "Lineworks (Manufacturing OEE)",
-   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening",
+   "slug": "sunfield-solar-dashboard",
+   "images": [
+    "posts/2026-12/2026-12-05-pm-sunfield-solar-dashboard-1.jpg",
+    "posts/2026-12/2026-12-05-pm-sunfield-solar-dashboard-2.jpg",
+    "posts/2026-12/2026-12-05-pm-sunfield-solar-dashboard-3.jpg",
+    "posts/2026-12/2026-12-05-pm-sunfield-solar-dashboard-4.jpg"
+   ]
   },
   {
    "id": "2026-12-06-am",

@@ -1,0 +1,150 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="mock-url" content="ops.sunfield.energy/portfolio">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+:root{--bg:#0E0C0A;--s1:#171411;--s2:#211C18;--t1:#F6F1EA;--t2:rgba(246,241,234,.7);--t3:rgba(246,241,234,.46);--am:#F5A524;--am2:#FFD08A;--line:rgba(255,255,255,.08)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1440px;height:960px;overflow:hidden;font-family:'Sora';color:var(--t1);-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1;background:var(--bg)}
+.page{display:grid;grid-template-columns:688px 688px;column-gap:16px;padding:20px 24px;height:960px;grid-template-rows:56px 1fr;row-gap:16px}
+.card{background:var(--s1);border-radius:24px;padding:24px;position:relative;overflow:hidden;border:1px solid var(--line)}
+.glass{background:rgba(20,16,12,.42);backdrop-filter:blur(24px) saturate(150%);-webkit-backdrop-filter:blur(24px) saturate(150%);border:1px solid rgba(255,255,255,.2);box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+.ph{background-size:cover;background-position:center 28%;border-radius:50%;flex:none}
+.t{font-size:16px;font-weight:600;letter-spacing:-.2px}
+.s{font-size:13px;color:var(--t3);margin-top:4px}
+.ch{display:flex;align-items:center;justify-content:space-between}
+.pill{display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 12px;border-radius:999px;font-size:13px;white-space:nowrap;background:var(--s2);border:1px solid var(--line);color:var(--t2)}
+.ax{font-family:'Sora';font-size:11px;fill:rgba(246,241,234,.44)}
+.top{display:flex;align-items:center;gap:8px}
+.logo{display:flex;align-items:center;gap:12px;font-size:22px;font-weight:600;letter-spacing:-.8px;margin-right:16px}
+.logo i{width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFE2A8,#F5A524 55%,#C96F0A);display:grid;place-items:center;box-shadow:0 0 24px rgba(245,165,36,.5)}
+.tabs{display:flex;gap:4px;background:var(--s1);border:1px solid var(--line);border-radius:999px;padding:4px;height:56px}
+.tabs a{height:46px;padding:0 18px;border-radius:999px;display:flex;align-items:center;gap:8px;font-size:14px;color:var(--t2)}
+.tabs a.on{background:var(--t1);color:#0E0C0A;font-weight:600}
+.rgt{justify-content:flex-end}
+.wx{height:56px;border-radius:999px;background:var(--s1);border:1px solid var(--line);display:flex;align-items:center;gap:10px;padding:0 20px;font-size:14px;color:var(--t2);margin-right:auto}
+.wx b{color:var(--t1);font-weight:600}
+.rb{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--s1);border:1px solid var(--line);position:relative}
+.rb b{position:absolute;top:16px;right:16px;width:8px;height:8px;border-radius:50%;background:var(--am)}
+.user{display:flex;align-items:center;gap:12px;border-radius:999px;padding:4px 20px 4px 4px;height:56px;background:var(--s1);border:1px solid var(--line)}
+.user b{display:block;font-size:14px;font-weight:600}.user span{font-size:12px;color:var(--t3)}
+.half{display:flex;flex-direction:column;gap:16px;min-height:0}
+/* photo hero */
+.site{flex:1;border-radius:28px;position:relative;overflow:hidden;background:url(farm.jpg) center 60%/cover}
+.site:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,12,10,.4) 0%,rgba(14,12,10,0) 30%,rgba(14,12,10,0) 55%,rgba(14,12,10,.6) 100%)}
+.site>*{position:absolute;z-index:2}
+.sel{left:20px;top:20px;width:208px;border-radius:24px;padding:8px;display:flex;flex-direction:column;gap:4px}
+.sel a{height:56px;border-radius:16px;padding:0 12px;display:flex;align-items:center;justify-content:space-between;font-size:14px}
+.sel a small{display:block;font-size:11px;color:var(--t2);margin-top:2px}
+.sel a.on{background:var(--t1);color:#0E0C0A}
+.sel a.on small{color:rgba(14,12,10,.6)}
+.sel a em{font-style:normal;font-size:12px;font-weight:600}
+.wchip{right:20px;top:20px;height:44px;border-radius:22px;padding:0 16px;display:flex;align-items:center;gap:8px;font-size:13px}
+.pin{display:flex;align-items:center;gap:8px;height:36px;padding:0 12px 0 6px;border-radius:18px;font-size:12px;font-weight:600;white-space:nowrap}
+.pin i{width:24px;height:24px;border-radius:12px;display:grid;place-items:center;background:var(--am)}
+.pin.w i{background:#FF6B4A}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--am);box-shadow:0 0 0 6px rgba(245,165,36,.3),0 0 20px var(--am)}
+.dot.w{background:#FF6B4A;box-shadow:0 0 0 6px rgba(255,107,74,.3),0 0 20px #FF6B4A}
+.now{left:20px;right:20px;bottom:20px;border-radius:24px;padding:20px 24px;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center}
+.now small{font-size:13px;color:var(--t2);display:flex;align-items:center;gap:8px}
+.now small i{width:8px;height:8px;border-radius:50%;background:#4ADE80;box-shadow:0 0 8px #4ADE80}
+.now b{display:block;font-size:56px;font-weight:300;letter-spacing:-2.4px;line-height:60px;margin-top:4px}
+.now b em{font-style:normal;font-size:20px;color:var(--t2);letter-spacing:0;margin-left:4px}
+.cap{display:flex;flex-direction:column;gap:8px}
+.cap .bar{display:flex;gap:3px;height:28px}
+.cap .bar i{flex:1;border-radius:3px;background:rgba(255,255,255,.14)}
+.cap .bar i.f{background:linear-gradient(180deg,#FFD08A,#F5A524)}
+.cap span{display:flex;justify-content:space-between;font-size:12px;color:var(--t2)}
+.now .btn{height:48px;padding:0 20px;border-radius:999px;background:var(--am);color:#1A1004;font-size:14px;font-weight:700;display:flex;align-items:center;gap:8px}
+/* right */
+.kpis{display:grid;grid-template-columns:1.15fr 1fr 1fr 1fr;gap:12px;height:120px;flex:none}
+.kpi{border-radius:20px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;background:var(--s1);border:1px solid var(--line)}
+.kpi .k{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--t3)}
+.kpi .v{font-size:28px;font-weight:300;letter-spacing:-1.2px;line-height:32px}
+.kpi .v small{font-size:14px;color:var(--t3);letter-spacing:0;margin-left:2px}
+.kpi .d{font-size:12px;color:var(--t3)}.kpi .d b{color:#4ADE80;font-weight:600}
+.kpi.am{background:linear-gradient(150deg,#FFC25C,#F5A524 60%,#E08A10);border:0;color:#1A1004;box-shadow:0 12px 32px rgba(245,165,36,.28)}
+.kpi.am .k,.kpi.am .d,.kpi.am .v small{color:rgba(26,16,4,.62)}
+.prod{height:316px;flex:none}
+.bot{flex:1;display:grid;grid-template-columns:1.1fr .9fr;gap:16px;min-height:0}
+.inv{display:grid;grid-template-columns:1fr 120px 64px;column-gap:12px;align-items:center;height:48px;border-top:1px solid var(--line);font-size:13px}
+.ch+.inv{margin-top:16px}
+.inv b{font-weight:600;display:block}.inv span{font-size:11px;color:var(--t3)}
+.hb{height:6px;border-radius:3px;background:rgba(255,255,255,.1)}.hb i{display:block;height:100%;border-radius:3px;background:var(--am)}
+.stt{justify-self:end;height:24px;padding:0 10px;border-radius:999px;font-size:11px;font-weight:700;display:inline-flex;align-items:center}
+.stt.ok{background:rgba(74,222,128,.14);color:#4ADE80}.stt.w{background:rgba(255,107,74,.16);color:#FF8A6E}
+.crew{display:flex;align-items:center;gap:12px;margin-top:16px;padding:12px;border-radius:16px;background:var(--s2)}
+.crew b{display:block;font-size:13px;font-weight:600}.crew span{font-size:11px;color:var(--t3)}
+</style></head>
+<body>
+<div class="page">
+ <div class="top">
+  <div class="logo"><i></i>sunfield</div>
+  <div class="tabs"><a class="on">{{icon:layers:16:#0E0C0A:2}}Portfolio</a><a>Sites</a><a>Market</a><a>Maintenance</a></div>
+ </div>
+ <div class="top rgt">
+  <div class="wx">{{icon:sun:18:#F5A524:2}}<b>27°</b> clear · <b>892</b> W/m²</div>
+  <div class="rb">{{icon:bell:20:#F6F1EA}}<b></b></div>
+  <div class="user"><div class="ph" style="width:48px;height:48px;background-image:url(kenji.jpg)"></div><div><b>Kenji Sato</b><span>Asset manager</span></div></div>
+ </div>
+
+ <!-- LEFT: photo -->
+ <div class="half">
+  <div class="site">
+   <div class="sel glass">
+    <a class="on"><div>Valle Alto<small>48 MW · Andalusia</small></div><em>87%</em></a>
+    <a><div>Ridge Park<small>32 MW · Alentejo</small></div><em>81%</em></a>
+    <a><div>Coastline<small>20 MW · Murcia</small></div><em>76%</em></a>
+   </div>
+   <div class="wchip glass">{{icon:cloud-sun:16:#FFD08A:2}}Clear until 17:40</div>
+   <div class="dot" style="left:300px;top:470px"></div>
+   <div class="pin glass" style="left:324px;top:456px"><i>{{icon:zap:14:#1A1004:2.4}}</i>Array B · 98.4%</div>
+   <div class="dot w" style="left:500px;top:330px"></div>
+   <div class="pin glass w" style="left:440px;top:280px"><i>{{icon:triangle-alert:14:#FFFFFF:2.4}}</i>Inverter 7 · 82%</div>
+   <div class="dot" style="left:190px;top:600px"></div>
+   <div class="pin glass" style="left:214px;top:586px"><i>{{icon:zap:14:#1A1004:2.4}}</i>Array D · 97.1%</div>
+   <div class="now glass">
+    <div><small><i></i>Generating now</small><b>41.6<em>MW</em></b></div>
+    <div class="cap"><div class="bar"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i></div><span><span>87% of 48 MW</span><span>Peak 44.2 at 13:10</span></span></div>
+    <div class="btn">Site view{{icon:arrow-up-right:16:#1A1004:2.4}}</div>
+   </div>
+  </div>
+ </div>
+
+ <!-- RIGHT -->
+ <div class="half">
+  <div class="kpis">
+   <div class="kpi am"><div class="k">Output today{{icon:sun-medium:16:#1A1004:2}}</div><div class="v">412<small>MWh</small></div><div class="d">100 MW · 3 sites</div></div>
+   <div class="kpi"><div class="k">Revenue</div><div class="v">€35,020</div><div class="d">at €85 / MWh</div></div>
+   <div class="kpi"><div class="k">CO₂ avoided</div><div class="v">170<small>t</small></div><div class="d"><b>+6%</b> vs Nov avg</div></div>
+   <div class="kpi"><div class="k">Availability</div><div class="v">99.2<small>%</small></div><div class="d">1 inverter flagged</div></div>
+  </div>
+
+  <div class="card prod">
+   <div class="ch"><div><div class="t">Portfolio output · today</div><div class="s">Measured until 14:00, forecast after</div></div><div style="display:flex;gap:8px"><span class="pill">MW</span><span class="pill" style="background:var(--t1);color:#0E0C0A;font-weight:600">Today</span></div></div>
+   <svg width="640" height="220" viewBox="0 0 640 220" style="margin-top:12px"><defs><linearGradient id="aa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A524" stop-opacity=".45"/><stop offset="1" stop-color="#F5A524" stop-opacity="0"/></linearGradient></defs><line x1="40" y1="186.0" x2="640" y2="186.0" stroke="rgba(255,255,255,.06)" stroke-dasharray="2 4"/><text x="0" y="190.0" class="ax">0</text><line x1="40" y1="130.0" x2="640" y2="130.0" stroke="rgba(255,255,255,.06)" stroke-dasharray="2 4"/><text x="0" y="134.0" class="ax">20</text><line x1="40" y1="74.0" x2="640" y2="74.0" stroke="rgba(255,255,255,.06)" stroke-dasharray="2 4"/><text x="0" y="78.0" class="ax">40</text><line x1="40" y1="18.0" x2="640" y2="18.0" stroke="rgba(255,255,255,.06)" stroke-dasharray="2 4"/><text x="0" y="22.0" class="ax">60</text>
+<path d="M40.0,180.4 L82.3,166.4 L124.6,138.4 L166.9,110.4 L209.1,82.4 L251.4,62.8 L293.7,48.8 L336.0,43.2 L378.3,46.0 L378.3,186 L40.0,186 Z" fill="url(#aa)"/><path d="M40.0,180.4 L82.3,166.4 L124.6,138.4 L166.9,110.4 L209.1,82.4 L251.4,62.8 L293.7,48.8 L336.0,43.2 L378.3,46.0" fill="none" stroke="#FFC25C" stroke-width="2.4" stroke-linejoin="round"/><path d="M378.3,46.0 L420.6,60.0 L462.9,82.4 L505.1,113.2 L547.4,146.8 L589.7,172.0 L632.0,183.2" fill="none" stroke="rgba(255,194,92,.6)" stroke-width="2" stroke-dasharray="4 5"/>
+<line x1="378.3" y1="46.0" x2="378.3" y2="186" stroke="rgba(255,208,138,.5)" stroke-dasharray="2 4"/><circle cx="378.3" cy="46.0" r="12" fill="rgba(245,165,36,.25)"/><circle cx="378.3" cy="46.0" r="5" fill="#F5A524" stroke="#0E0C0A" stroke-width="2"/>
+<g transform="translate(394.3,32.0)"><rect width="120" height="28" rx="14" fill="#F6F1EA"/><text x="60" y="18" text-anchor="middle" font-family="Sora" font-size="12" font-weight="700" fill="#0E0C0A">14:00 · 50 MW</text></g><text x="40.0" y="210" text-anchor="middle" class="ax">06</text><text x="124.6" y="210" text-anchor="middle" class="ax">08</text><text x="209.1" y="210" text-anchor="middle" class="ax">10</text><text x="293.7" y="210" text-anchor="middle" class="ax">12</text><text x="378.3" y="210" text-anchor="middle" class="ax" style="fill:#FFD08A">14</text><text x="462.9" y="210" text-anchor="middle" class="ax">16</text><text x="547.4" y="210" text-anchor="middle" class="ax">18</text><text x="632.0" y="210" text-anchor="middle" class="ax">20</text></svg>
+  </div>
+
+  <div class="bot">
+   <div class="card">
+    <div class="ch"><div><div class="t">Inverter health</div><div class="s">Valle Alto · 12 units</div></div><span class="pill">11 ok</span></div>
+    <div class="inv"><div><b>Inverter 3</b><span>Array A</span></div><div class="hb"><i style="width:98%"></i></div><span class="stt ok">98%</span></div>
+    <div class="inv"><div><b>Inverter 5</b><span>Array B</span></div><div class="hb"><i style="width:97%"></i></div><span class="stt ok">97%</span></div>
+    <div class="inv"><div><b>Inverter 7</b><span>Array C</span></div><div class="hb"><i style="width:82%;background:#FF6B4A"></i></div><span class="stt w">82%</span></div>
+    <div class="inv"><div><b>Inverter 9</b><span>Array D</span></div><div class="hb"><i style="width:96%"></i></div><span class="stt ok">96%</span></div>
+    <div class="inv"><div><b>Inverter 11</b><span>Array E</span></div><div class="hb"><i style="width:99%"></i></div><span class="stt ok">99%</span></div>
+   </div>
+   <div class="card">
+    <div class="ch"><div><div class="t">Next fix</div><div class="s">Inverter 7 · fan fault</div></div>{{icon:triangle-alert:18:#FF8A6E:2}}</div>
+    <div style="margin-top:16px;font-size:32px;font-weight:300;letter-spacing:-1.2px">−€410<span style="font-size:14px;color:var(--t3);letter-spacing:0"> / day</span></div>
+    <div class="s">lost if it waits until Monday</div>
+    <div class="crew"><div class="ph" style="width:40px;height:40px;background-image:url(marcus.jpg)"></div><div><b>Marcus Lee</b><span>On site 16:30 · 2.1 km away</span></div></div>
+    <div style="margin-top:12px;height:48px;border-radius:999px;background:var(--am);color:#1A1004;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px">Dispatch now{{icon:arrow-up-right:16:#1A1004:2.4}}</div>
+   </div>
+  </div>
+ </div>
+</div>
+</body></html>
