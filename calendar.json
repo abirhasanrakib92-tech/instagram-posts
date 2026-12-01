@@ -1837,9 +1837,9 @@
    "type": "dashboard",
    "niche": "Fintech: treasury & cash forecasting for CFOs",
    "brand": "Runway",
-   "palette_hint": "graphite + mint",
-   "status": "planned",
-   "design_dir": null,
+   "palette_hint": "near-black glass over indigo/ice aurora",
+   "status": "ready-pending-approval",
+   "design_dir": "designs/2026-12-08-pm-runway-cash-dashboard",
    "image": null,
    "caption": null,
    "media_id": null,
@@ -1848,7 +1848,14 @@
    "originally": "2026-12-06-pm",
    "theme": "dark",
    "previous_plan": "Forecastr (AI sales forecasting for retail)",
-   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening",
+   "slug": "runway-cash-dashboard",
+   "images": [
+    "posts/2026-12/2026-12-08-pm-runway-cash-dashboard-1.jpg",
+    "posts/2026-12/2026-12-08-pm-runway-cash-dashboard-2.jpg",
+    "posts/2026-12/2026-12-08-pm-runway-cash-dashboard-3.jpg",
+    "posts/2026-12/2026-12-08-pm-runway-cash-dashboard-4.jpg"
+   ]
   },
   {
    "id": "2026-12-09-am",

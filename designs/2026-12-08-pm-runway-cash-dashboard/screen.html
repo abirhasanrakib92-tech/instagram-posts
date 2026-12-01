@@ -1,0 +1,143 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="mock-url" content="app.runway.finance/cash">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+:root{--t1:#F2F6FA;--t2:rgba(242,246,250,.7);--t3:rgba(242,246,250,.46);--ice:#7DD3FC;--ice2:#BAE6FD;--ind:#6366F1;--line:rgba(255,255,255,.08)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1440px;height:960px;overflow:hidden;font-family:'Urbanist';color:var(--t1);-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1;background:#07090D}
+.bg{position:absolute;inset:0;overflow:hidden;background:#07090D}
+.bg b{position:absolute;border-radius:50%;filter:blur(90px)}
+.page{position:relative;display:grid;grid-template-columns:688px 688px;column-gap:16px;padding:20px 24px;height:960px;grid-template-rows:56px 1fr;row-gap:16px}
+.glass{background:linear-gradient(155deg,rgba(255,255,255,.1),rgba(255,255,255,.03) 60%);backdrop-filter:blur(36px) saturate(160%);-webkit-backdrop-filter:blur(36px) saturate(160%);border:1px solid rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 16px 40px rgba(0,0,0,.3)}
+.card{border-radius:24px;padding:24px;position:relative;overflow:hidden}
+.ph{background-size:cover;background-position:center 28%;border-radius:50%;flex:none}
+.t{font-size:17px;font-weight:600;letter-spacing:-.2px}
+.s{font-size:13px;color:var(--t3);margin-top:4px}
+.ch{display:flex;align-items:center;justify-content:space-between}
+.pill{display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 12px;border-radius:999px;font-size:13px;white-space:nowrap;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:var(--t2)}
+.ax{font-family:'Urbanist';font-size:12px;fill:rgba(242,246,250,.44)}
+.top{display:flex;align-items:center;gap:8px}
+.logo{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:700;letter-spacing:-.8px;margin-right:16px}
+.logo i{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#BAE6FD,#7DD3FC 40%,#6366F1);display:grid;place-items:center}
+.tabs{display:flex;gap:4px;border-radius:999px;padding:4px;height:56px}
+.tabs a{height:46px;padding:0 20px;border-radius:999px;display:flex;align-items:center;gap:8px;font-size:15px;color:var(--t2);font-weight:500}
+.tabs a.on{background:var(--t1);color:#07090D;font-weight:700}
+.rgt{justify-content:flex-end}
+.as{height:56px;border-radius:999px;display:flex;align-items:center;gap:10px;padding:0 20px;font-size:14px;color:var(--t2);margin-right:auto}
+.as b{color:var(--t1)}
+.rb{width:56px;height:56px;border-radius:50%;display:grid;place-items:center}
+.user{display:flex;align-items:center;gap:12px;border-radius:999px;padding:4px 20px 4px 4px;height:56px}
+.user b{display:block;font-size:14px;font-weight:700}.user span{font-size:12px;color:var(--t3)}
+.half{display:flex;flex-direction:column;gap:16px;min-height:0}
+/* runway hero */
+.hero{height:500px;flex:none}
+.rw{display:flex;align-items:flex-end;gap:16px;margin-top:12px}
+.rw b{font-size:96px;font-weight:300;letter-spacing:-5px;line-height:88px}
+.rw span{font-size:20px;color:var(--t2);padding-bottom:12px}
+.rw .chip{margin-left:auto;align-self:center;height:32px;padding:0 12px;border-radius:999px;background:rgba(125,211,252,.16);color:var(--ice);font-size:13px;font-weight:700;display:flex;align-items:center;gap:6px}
+.leg{display:flex;gap:20px;font-size:13px;color:var(--t2);margin-top:12px}
+.leg span{display:flex;align-items:center;gap:8px}.leg i{width:16px;height:3px;border-radius:2px}
+/* sliders */
+.scn{flex:1;min-height:0}
+.sl{margin-top:20px}
+.sl+.sl{margin-top:20px}
+.sl .h{display:flex;justify-content:space-between;font-size:14px;color:var(--t2)}
+.sl .h b{color:var(--t1);font-weight:700}
+.trk{position:relative;height:8px;border-radius:4px;background:rgba(255,255,255,.1);margin-top:12px}
+.trk i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:linear-gradient(90deg,#6366F1,#7DD3FC)}
+.trk em{position:absolute;top:-8px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(125,211,252,.24),0 4px 12px rgba(0,0,0,.4)}
+.res{display:flex;justify-content:space-between;align-items:center;margin-top:24px;padding:16px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);font-size:14px;color:var(--t2)}
+.res b{font-size:20px;color:var(--ice);font-weight:700}
+/* right */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;height:120px;flex:none}
+.kpi{border-radius:20px;padding:16px;display:flex;flex-direction:column;justify-content:space-between}
+.kpi .k{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--t2)}
+.kpi .v{font-size:32px;font-weight:300;letter-spacing:-1.4px;line-height:36px}
+.kpi .v em{font-style:normal;font-size:18px;color:var(--t3);letter-spacing:0}
+.kpi .d{font-size:12px;color:var(--t3)}.kpi .d b{color:#4ADE80;font-weight:700}.kpi .d b.r{color:#FF8A8A}
+.kpi.hi{background:linear-gradient(150deg,#BAE6FD,#7DD3FC 50%,#818CF8);color:#07090D;border:0}
+.kpi.hi .k,.kpi.hi .d,.kpi.hi .v em{color:rgba(7,9,13,.62)}
+.acc{height:336px;flex:none}
+.ac{display:grid;grid-template-columns:40px 1fr 200px 120px;align-items:center;column-gap:12px;height:64px;border-top:1px solid var(--line)}
+.ch+.ac{margin-top:16px}
+.ac .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.08)}
+.ac b{display:block;font-size:15px;font-weight:700}.ac span{font-size:12px;color:var(--t3)}
+.ac .bar{height:8px;border-radius:4px;background:rgba(255,255,255,.08)}.ac .bar i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#6366F1,#7DD3FC)}
+.ac .v{text-align:right;font-size:17px;font-weight:600}.ac .v small{display:block;font-size:12px;color:var(--t3);font-weight:500}
+.out{flex:1;min-height:0}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+.ev{border-radius:16px;padding:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column;gap:12px;height:176px}
+.ev .d{font-size:12px;color:var(--t3);display:flex;justify-content:space-between;align-items:center}
+.ev .d em{font-style:normal;font-size:28px;color:var(--t1);font-weight:300;letter-spacing:-1px}
+.ev b{font-size:15px;font-weight:700;display:flex;align-items:center;gap:8px}
+.ev .a{font-size:22px;font-weight:600;letter-spacing:-.6px;margin-top:auto}
+.ev.hi{background:rgba(125,211,252,.12);border-color:rgba(125,211,252,.4)}
+.ev.hi .a{color:var(--ice2)}
+</style></head>
+<body>
+<div class="bg"><b style="left:40px;top:200px;width:560px;height:360px;background:rgba(99,102,241,.32)"></b><b style="left:360px;top:120px;width:360px;height:280px;background:rgba(125,211,252,.22)"></b><b style="left:1020px;top:520px;width:420px;height:320px;background:rgba(99,102,241,.2)"></b></div>
+<div class="page">
+ <div class="top">
+  <div class="logo"><i>{{icon:plane-takeoff:20:#07090D:2.2}}</i>runway</div>
+  <div class="tabs glass"><a class="on">Cash</a><a>Forecast</a><a>Spend</a><a>Board pack</a></div>
+ </div>
+ <div class="top rgt">
+  <div class="as glass">{{icon:calendar-clock:16:#BAE6FD:2}}Synced <b>3 min ago</b> · 3 accounts</div>
+  <div class="rb glass">{{icon:bell:20:#F2F6FA}}</div>
+  <div class="user glass"><div class="ph" style="width:48px;height:48px;background-image:url(daniel.jpg)"></div><div><b>Daniel Reyes</b><span>CFO · Halcyon AI</span></div></div>
+ </div>
+
+ <!-- LEFT -->
+ <div class="half">
+  <div class="card glass hero">
+   <div class="ch"><div><div class="t">Cash runway</div><div class="s">At today's €564k monthly net burn</div></div><div style="display:flex;gap:8px"><span class="pill">24 months</span><span class="pill" style="background:var(--t1);color:#07090D;font-weight:700">Scenarios</span></div></div>
+   <div class="rw"><b>22</b><span>months · to Oct 2028</span><span class="chip">{{icon:trending-up:14:#7DD3FC:2.4}}+3 since hiring freeze</span></div>
+   <svg width="640" height="252" viewBox="0 0 640 252" style="margin-top:8px"><defs><linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7DD3FC" stop-opacity=".22"/><stop offset="1" stop-color="#6366F1" stop-opacity=".04"/></linearGradient></defs><line x1="40" y1="220.0" x2="640" y2="220.0" stroke="rgba(255,255,255,.06)" stroke-dasharray="2 4"/><text x="0" y="224.0" class="ax">€0M</text><line x1="40" y1="170.0" x2="640" y2="170.0" stroke="rgba(255,255,255,.06)" stroke-dasharray="2 4"/><text x="0" y="174.0" class="ax">€5M</text><line x1="40" y1="120.0" x2="640" y2="120.0" stroke="rgba(255,255,255,.06)" stroke-dasharray="2 4"/><text x="0" y="124.0" class="ax">€10M</text><line x1="40" y1="70.0" x2="640" y2="70.0" stroke="rgba(255,255,255,.06)" stroke-dasharray="2 4"/><text x="0" y="74.0" class="ax">€15M</text><line x1="40" y1="20.0" x2="640" y2="20.0" stroke="rgba(255,255,255,.06)" stroke-dasharray="2 4"/><text x="0" y="24.0" class="ax">€20M</text>
+<path d="M40.0,96.0 L64.7,101.6 L89.3,107.3 L114.0,112.9 L138.7,118.6 L163.3,124.2 L188.0,129.8 L212.7,135.5 L237.3,141.1 L262.0,66.8 L286.7,72.4 L311.3,78.0 L336.0,83.7 L360.7,89.3 L385.3,95.0 L410.0,100.6 L434.7,106.2 L459.3,111.9 L484.0,117.5 L508.7,123.2 L533.3,128.8 L558.0,134.4 L582.7,140.1 L607.3,145.7 L632.0,151.4 L632.0,220.0 L607.3,220.0 L582.7,220.0 L558.0,220.0 L533.3,220.0 L508.7,220.0 L484.0,220.0 L459.3,220.0 L434.7,216.0 L410.0,208.5 L385.3,201.0 L360.7,193.5 L336.0,186.0 L311.3,178.5 L286.7,171.0 L262.0,163.5 L237.3,156.0 L212.7,148.5 L188.0,141.0 L163.3,133.5 L138.7,126.0 L114.0,118.5 L89.3,111.0 L64.7,103.5 L40.0,96.0 Z" fill="url(#bd)"/>
+<path d="M40.0,96.0 L64.7,101.6 L89.3,107.3 L114.0,112.9 L138.7,118.6 L163.3,124.2 L188.0,129.8 L212.7,135.5 L237.3,141.1 L262.0,66.8 L286.7,72.4 L311.3,78.0 L336.0,83.7 L360.7,89.3 L385.3,95.0 L410.0,100.6 L434.7,106.2 L459.3,111.9 L484.0,117.5 L508.7,123.2 L533.3,128.8 L558.0,134.4 L582.7,140.1 L607.3,145.7 L632.0,151.4" fill="none" stroke="rgba(242,246,250,.6)" stroke-width="2" stroke-dasharray="4 5"/>
+<path d="M40.0,96.0 L64.7,103.5 L89.3,111.0 L114.0,118.5 L138.7,126.0 L163.3,133.5 L188.0,141.0 L212.7,148.5 L237.3,156.0 L262.0,163.5 L286.7,171.0 L311.3,178.5 L336.0,186.0 L360.7,193.5 L385.3,201.0 L410.0,208.5 L434.7,216.0 L459.3,220.0" fill="none" stroke="#FF8A8A" stroke-width="2" stroke-dasharray="4 5"/>
+<path d="M40.0,96.0 L64.7,101.6 L89.3,107.3 L114.0,112.9 L138.7,118.6 L163.3,124.2 L188.0,129.8 L212.7,135.5 L237.3,141.1 L262.0,146.8 L286.7,152.4 L311.3,158.0 L336.0,163.7 L360.7,169.3 L385.3,175.0 L410.0,180.6 L434.7,186.2 L459.3,191.9 L484.0,197.5 L508.7,203.2 L533.3,208.8 L558.0,214.4 L582.7,220.0 L607.3,220.0" fill="none" stroke="#7DD3FC" stroke-width="3"/>
+<circle cx="40.0" cy="96.0" r="6" fill="#7DD3FC" stroke="#07090D" stroke-width="2"/>
+<line x1="582.7" y1="40" x2="582.7" y2="220" stroke="rgba(125,211,252,.5)" stroke-dasharray="2 4"/><circle cx="582.7" cy="220" r="6" fill="#07090D" stroke="#7DD3FC" stroke-width="2"/>
+<g transform="translate(432.7,150)"><rect width="140" height="28" rx="14" fill="#F2F6FA"/><text x="70" y="19" text-anchor="middle" font-family="Urbanist" font-size="12" font-weight="700" fill="#07090D">Cash out · Oct 2028</text></g><text x="40.0" y="244" text-anchor="middle" class="ax">Dec 26</text><text x="188.0" y="244" text-anchor="middle" class="ax">Jun 27</text><text x="336.0" y="244" text-anchor="middle" class="ax">Dec 27</text><text x="484.0" y="244" text-anchor="middle" class="ax">Jun 28</text><text x="632.0" y="244" text-anchor="end" class="ax">Dec 28</text></svg>
+   <div class="leg"><span><i style="background:#7DD3FC"></i>Base</span><span><i style="background:#F2F6FA;opacity:.6"></i>Raise €8M in Q3</span><span><i style="background:#FF8A8A"></i>Revenue flat</span></div>
+  </div>
+  <div class="card glass scn">
+   <div class="ch"><div><div class="t">Try a scenario</div><div class="s">Drag to see runway change</div></div>{{icon:sliders-horizontal:18:#BAE6FD:2}}</div>
+   <div class="sl"><div class="h"><span>New hires in 2027</span><b>6 people</b></div><div class="trk"><i style="width:30%"></i><em style="left:calc(30% - 12px)"></em></div></div>
+   <div class="sl"><div class="h"><span>Revenue growth</span><b>+4% / month</b></div><div class="trk"><i style="width:56%"></i><em style="left:calc(56% - 12px)"></em></div></div>
+   <div class="res"><span>Runway with this plan</span><b>19 months · Jul 2028</b></div>
+   <div class="res" style="margin-top:12px"><span>Raise needed by</span><b style="color:var(--t1)">Oct 2027</b></div>
+  </div>
+ </div>
+
+ <!-- RIGHT -->
+ <div class="half">
+  <div class="kpis">
+   <div class="kpi hi"><div class="k">Cash today{{icon:wallet-cards:16:#07090D:2}}</div><div class="v">€12.4<em>M</em></div><div class="d">across 3 accounts</div></div>
+   <div class="kpi glass"><div class="k">Net burn</div><div class="v">€564<em>k</em></div><div class="d"><b>−€38k</b> vs Nov</div></div>
+   <div class="kpi glass"><div class="k">MRR</div><div class="v">€1.1<em>M</em></div><div class="d"><b>+4.2%</b> month on month</div></div>
+   <div class="kpi glass"><div class="k">Next raise</div><div class="v">Q3<em> 27</em></div><div class="d">at 9 months left</div></div>
+  </div>
+
+  <div class="card glass acc">
+   <div class="ch"><div class="t">Where the cash sits</div><span class="pill">€12,400,000</span></div>
+   <div class="ac"><span class="ic">{{icon:landmark:18:#BAE6FD:2}}</span><div><b>Northbank · EUR</b><span>Operating account</span></div><div class="bar"><i style="width:50%"></i></div><div class="v">€6.20M<small>50%</small></div></div>
+   <div class="ac"><span class="ic">{{icon:landmark:18:#BAE6FD:2}}</span><div><b>Meridian · USD</b><span>$3.90M at 0.9442</span></div><div class="bar"><i style="width:30%"></i></div><div class="v">€3.68M<small>30%</small></div></div>
+   <div class="ac"><span class="ic">{{icon:receipt-euro:18:#BAE6FD:2}}</span><div><b>Treasury bills</b><span>3.1% yield · matures Mar</span></div><div class="bar"><i style="width:20%"></i></div><div class="v">€2.52M<small>20%</small></div></div>
+   <div class="ac"><span class="ic">{{icon:building-2:18:#BAE6FD:2}}</span><div><b>Interest this year</b><span>Paid monthly</span></div><div></div><div class="v" style="color:#4ADE80">+€71.6k<small>to Dec 8</small></div></div>
+  </div>
+
+  <div class="card glass out">
+   <div class="ch"><div><div class="t">Big payments, next 14 days</div><div class="s">€614,000 going out</div></div><span class="pill">Dec 8 – 22</span></div>
+   <div class="tl">
+    <div class="ev hi"><div class="d">Thu<em>10</em></div><b>{{icon:users-round:16:#BAE6FD:2}}Payroll</b><div class="a">€412k</div></div>
+    <div class="ev"><div class="d">Sat<em>12</em></div><b>{{icon:server:16:#BAE6FD:2}}Cloud</b><div class="a">€48k</div></div>
+    <div class="ev"><div class="d">Tue<em>15</em></div><b>{{icon:building-2:16:#BAE6FD:2}}Office</b><div class="a">€36k</div></div>
+    <div class="ev"><div class="d">Sun<em>20</em></div><b>{{icon:landmark:16:#BAE6FD:2}}VAT</b><div class="a">€118k</div></div>
+   </div>
+  </div>
+ </div>
+</div>
+</body></html>
