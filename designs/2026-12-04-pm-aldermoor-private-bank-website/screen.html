@@ -1,0 +1,167 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+:root{--bg:#120708;--bur:#3A1414;--bur2:#5A1E1E;--cream:#F3E8D8;--c2:rgba(243,232,216,.72);--c3:rgba(243,232,216,.46);--gold:#D9B47A;--line:rgba(243,232,216,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1440px;background:var(--bg);color:var(--cream);font-family:'Manrope';-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
+.frame{width:1360px;margin:0 auto}
+.f{font-family:'Fraunces';font-weight:300;letter-spacing:-.03em}
+.it{font-family:'Fraunces';font-style:italic;font-weight:300;color:var(--gold)}
+.eb{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:inline-flex;align-items:center;gap:12px}
+.eb i{width:32px;height:1px;background:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:8px;height:56px;padding:0 28px;border-radius:999px;font-size:16px;font-weight:600}
+.btn.c{background:var(--cream);color:#2A0E0E}.btn.o{border:1px solid rgba(243,232,216,.3);color:var(--cream)}
+nav{height:104px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+nav ul{display:flex;gap:32px;list-style:none;font-size:15px;color:var(--c2)}
+.wmk{font-family:'Fraunces';font-size:32px;font-weight:400;letter-spacing:-.02em;display:flex;align-items:center;gap:12px}
+.wmk i{width:36px;height:36px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-family:'Fraunces';font-style:italic;font-size:20px;color:var(--gold)}
+nav .r{display:flex;justify-content:flex-end;align-items:center;gap:20px;font-size:15px;color:var(--c2)}
+nav .btn{height:48px;font-size:14px;padding:0 22px}
+/* hero */
+.hero{height:880px;border-radius:32px;overflow:hidden;position:relative;background:radial-gradient(ellipse 760px 620px at 78% 50%,#6A2222 0%,rgba(58,20,20,.6) 45%,rgba(18,7,8,0) 80%),linear-gradient(160deg,#3A1414,#160809 70%);display:grid;grid-template-columns:1fr 520px;gap:40px;padding:72px 64px}
+.hero h1{font-size:112px;line-height:104px;margin-top:32px}
+.hero p{font-size:20px;line-height:32px;color:var(--c2);max-width:500px;margin-top:32px}
+.hero .cta{display:flex;gap:12px;margin-top:40px}
+.hl{display:flex;flex-direction:column;justify-content:space-between}
+.since{display:flex;gap:40px;font-size:14px;color:var(--c3)}
+.since b{display:block;font-family:'Fraunces';font-weight:300;font-size:40px;color:var(--cream);letter-spacing:-1px;margin-bottom:4px}
+.arch{position:relative;border-radius:260px 260px 28px 28px;background:url(card.jpg) center 40%/cover;box-shadow:0 40px 80px rgba(0,0,0,.5)}
+.chipg{position:absolute;border-radius:20px;padding:16px 20px;background:rgba(40,12,12,.44);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(243,232,216,.24)}
+.chipg small{font-size:12px;color:var(--c2);display:block}
+.chipg b{font-family:'Fraunces';font-weight:300;font-size:32px;letter-spacing:-1px}
+/* strip */
+.strip{display:flex;justify-content:space-between;align-items:center;height:112px;border-bottom:1px solid var(--line);font-family:'Fraunces';font-style:italic;font-size:24px;color:var(--c3)}
+.strip span{display:flex;align-items:center;gap:24px}
+.strip span:not(:last-child)::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+/* statement */
+.stm{display:grid;grid-template-columns:280px 1fr;gap:40px;padding-top:144px}
+.stm p{font-family:'Fraunces';font-weight:300;font-size:52px;line-height:64px;letter-spacing:-.02em}
+.stm p span{color:rgba(243,232,216,.34)}
+/* services */
+.sec{margin-top:144px}
+.sh{display:flex;justify-content:space-between;align-items:flex-end}
+.sh h2{font-size:80px;line-height:80px;margin-top:20px}
+.sh p{max-width:380px;font-size:16px;line-height:26px;color:var(--c2)}
+.svc{margin-top:56px;border-top:1px solid var(--line)}
+.sr{display:grid;grid-template-columns:120px 1fr 40px;align-items:center;height:112px;border-bottom:1px solid var(--line);font-family:'Fraunces';font-size:40px;font-weight:300;letter-spacing:-1px}
+.sr span{font-family:'Manrope';font-size:14px;color:var(--gold);letter-spacing:.1em}
+.sr i{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}
+.sr.open{height:auto;padding:40px 0;align-items:start;grid-template-columns:120px 1fr 560px}
+.sr.open .ph{height:360px;border-radius:24px;background:url(villa.jpg) 40% center/cover;position:relative}
+.sr.open .ph .chipg{left:20px;bottom:20px}
+.sr.open .tx p{font-family:'Manrope';font-size:17px;line-height:28px;color:var(--c2);letter-spacing:0;max-width:440px;margin-top:20px}
+.sr.open ul{list-style:none;margin-top:28px;font-family:'Manrope';font-size:15px;letter-spacing:0;color:var(--cream)}
+.sr.open li{display:flex;align-items:center;gap:12px;height:44px;border-top:1px solid var(--line);max-width:440px}
+/* perf + advisor */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:144px;height:640px}
+.perf{border-radius:32px;background:var(--cream);color:#2A0E0E;padding:48px;display:flex;flex-direction:column}
+.perf .eb{color:#8A4A2E}.perf .eb i{background:#8A4A2E}
+.perf h3{font-family:'Fraunces';font-weight:300;font-size:48px;line-height:52px;letter-spacing:-1.4px;margin-top:20px}
+.perf .n{display:flex;align-items:baseline;gap:12px;margin-top:24px}
+.perf .n b{font-family:'Fraunces';font-weight:300;font-size:88px;letter-spacing:-4px;line-height:88px}
+.perf .n span{font-size:15px;color:rgba(42,14,14,.6)}
+.perf svg{margin-top:auto}
+.adv{border-radius:32px;background:url(banker.jpg) center 20%/cover;position:relative;overflow:hidden}
+.adv .q{position:absolute;left:24px;right:24px;bottom:24px;border-radius:24px;padding:28px;background:rgba(30,10,10,.5);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid rgba(243,232,216,.2)}
+.adv .q blockquote{font-family:'Fraunces';font-weight:300;font-size:28px;line-height:36px;letter-spacing:-.6px}
+.adv .q .who{display:flex;justify-content:space-between;align-items:center;margin-top:20px;font-size:14px;color:var(--c2)}
+.adv .q .who b{color:var(--cream);font-weight:600;display:block;font-size:16px}
+.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+.pk{border-radius:28px;border:1px solid var(--line);padding:32px;height:360px;display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(90,30,30,.4),rgba(18,7,8,0))}
+.pk i.ic{width:56px;height:56px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center}
+.pk h4{font-family:'Fraunces';font-weight:300;font-size:36px;line-height:40px;letter-spacing:-1px;margin-top:auto}
+.pk p{font-size:15px;line-height:24px;color:var(--c2);margin-top:12px}
+.pk .n{display:flex;justify-content:space-between;margin-top:24px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--c3)}
+.pk .n b{color:var(--gold);font-weight:600}
+/* footer */
+.foot{margin-top:144px;margin-bottom:40px;border-radius:32px;overflow:hidden;background:linear-gradient(180deg,#3A1414,#1A0909);border:1px solid var(--line)}
+.fc{display:flex;justify-content:space-between;align-items:flex-end;padding:96px 64px 72px;border-bottom:1px solid var(--line)}
+.fc h2{font-size:88px;line-height:88px;max-width:820px}
+.fl{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;padding:56px 64px 0;font-size:15px;color:var(--c2)}
+.fl h6{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:16px}
+.fl li{list-style:none;line-height:36px}
+.wm{font-family:'Fraunces';font-weight:300;font-size:248px;letter-spacing:-.05em;line-height:.85;text-align:center;padding:56px 0 24px;color:var(--cream)}
+.wm .it{color:var(--gold)}
+.fb{display:flex;justify-content:space-between;padding:0 64px 32px;font-size:12px;color:var(--c3)}
+</style></head>
+<body>
+<div class="frame">
+ <nav>
+  <ul><li>Private banking</li><li>Wealth</li><li>Lending</li><li>Family office</li></ul>
+  <div class="wmk"><i>A</i>Aldermoor</div>
+  <div class="r"><span>Client login</span><a class="btn c">Speak to a banker</a></div>
+ </nav>
+
+ <section class="hero">
+  <div class="hl">
+   <div>
+    <span class="eb"><i></i>Private bank · since 1891</span>
+    <h1 class="f">Wealth that <span class="it">outlives</span> the market.</h1>
+    <p>One banker, one plan and a metal card that opens every door, for families with £2M and more.</p>
+    <div class="cta"><a class="btn c">Book a private meeting{{icon:arrow-right:18:#2A0E0E:2}}</a><a class="btn o">Our approach</a></div>
+   </div>
+   <div class="since"><div><b>£8.4B</b>assets under care</div><div><b>135</b>years, three generations</div><div><b>1:40</b>bankers to clients</div></div>
+  </div>
+  <div class="arch">
+   <div class="chipg" style="left:-40px;top:220px"><small>Balanced mandate · 2026</small><b>+9.4%</b></div>
+   <div class="chipg" style="right:24px;bottom:32px"><small>Your banker</small><b style="font-size:20px">Sofia Alvarez</b></div>
+  </div>
+ </section>
+
+ <div class="strip"><span>London</span><span>Geneva</span><span>Singapore</span><span>Dubai</span><span>Monaco</span></div>
+
+ <section class="stm">
+  <span class="eb"><i></i>Why Aldermoor</span>
+  <p>Most banks give you an app and a hotline. We give you one person who knows your family, your plans and your worries, <span>and a team behind them that has been doing this since before the telephone.</span></p>
+ </section>
+
+ <section class="sec">
+  <div class="sh"><div><span class="eb"><i></i>What we do</span><h2 class="f">Four services, <span class="it">one banker.</span></h2></div><p>Every client gets a named banker with no more than 40 families to look after.</p></div>
+  <div class="svc">
+   <div class="sr"><span>01</span>Private banking{{icon:plus:16:#F3E8D8}}</div>
+   <div class="sr open"><span>02</span>
+    <div class="tx">Wealth planning<p>A plan for the next forty years, not the next quarter. Tax, property, education and how it all passes on.</p>
+     <ul><li>{{icon:check:18:#D9B47A:2}}Inheritance and trust structures</li><li>{{icon:check:18:#D9B47A:2}}Second homes and relocation</li><li>{{icon:check:18:#D9B47A:2}}Reviewed with you every quarter</li></ul></div>
+    <div class="ph"><div class="chipg"><small>The Hartleys · clients since 1998</small><b style="font-size:24px">Retired at 58</b></div></div>
+   </div>
+   <div class="sr"><span>03</span>Lending against assets{{icon:plus:16:#F3E8D8}}</div>
+   <div class="sr"><span>04</span>Family office{{icon:plus:16:#F3E8D8}}</div>
+  </div>
+ </section>
+
+ <section class="duo">
+  <div class="perf">
+   <span class="eb"><i></i>Performance</span>
+   <h3>Steady beats spectacular.</h3>
+   <div class="n"><b>+9.4%</b><span>Balanced mandate, 2026 to date<br>after fees</span></div>
+   <svg width="560" height="200" viewBox="0 0 560 200"><defs><linearGradient id="pa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A4A2E" stop-opacity=".28"/><stop offset="1" stop-color="#8A4A2E" stop-opacity="0"/></linearGradient></defs><line x1="0" y1="154.4" x2="560" y2="154.4" stroke="rgba(42,14,14,.1)" stroke-dasharray="2 4"/><line x1="0" y1="86.2" x2="560" y2="86.2" stroke="rgba(42,14,14,.1)" stroke-dasharray="2 4"/><line x1="0" y1="18.0" x2="560" y2="18.0" stroke="rgba(42,14,14,.1)" stroke-dasharray="2 4"/><path d="M8.0,168 L8.0,154.4 L56.7,138.0 L105.5,146.2 L154.2,121.6 L202.9,112.1 L251.6,124.4 L300.4,99.8 L349.1,78.0 L397.8,84.8 L446.5,56.2 L495.3,45.3 L544.0,26.2 L544.0,168 Z" fill="url(#pa)"/><polyline points="8.0,154.4 56.7,138.0 105.5,146.2 154.2,121.6 202.9,112.1 251.6,124.4 300.4,99.8 349.1,78.0 397.8,84.8 446.5,56.2 495.3,45.3 544.0,26.2" fill="none" stroke="#5A1E1E" stroke-width="2.4"/><circle cx="544.0" cy="26.2" r="6" fill="#5A1E1E" stroke="#F3E8D8" stroke-width="2"/><text x="8.0" y="192" text-anchor="middle" font-family="Manrope" font-size="12" fill="rgba(42,14,14,.5)">J</text><text x="56.7" y="192" text-anchor="middle" font-family="Manrope" font-size="12" fill="rgba(42,14,14,.5)">F</text><text x="105.5" y="192" text-anchor="middle" font-family="Manrope" font-size="12" fill="rgba(42,14,14,.5)">M</text><text x="154.2" y="192" text-anchor="middle" font-family="Manrope" font-size="12" fill="rgba(42,14,14,.5)">A</text><text x="202.9" y="192" text-anchor="middle" font-family="Manrope" font-size="12" fill="rgba(42,14,14,.5)">M</text><text x="251.6" y="192" text-anchor="middle" font-family="Manrope" font-size="12" fill="rgba(42,14,14,.5)">J</text><text x="300.4" y="192" text-anchor="middle" font-family="Manrope" font-size="12" fill="rgba(42,14,14,.5)">J</text><text x="349.1" y="192" text-anchor="middle" font-family="Manrope" font-size="12" fill="rgba(42,14,14,.5)">A</text><text x="397.8" y="192" text-anchor="middle" font-family="Manrope" font-size="12" fill="rgba(42,14,14,.5)">S</text><text x="446.5" y="192" text-anchor="middle" font-family="Manrope" font-size="12" fill="rgba(42,14,14,.5)">O</text><text x="495.3" y="192" text-anchor="middle" font-family="Manrope" font-size="12" fill="rgba(42,14,14,.5)">N</text><text x="544.0" y="192" text-anchor="middle" font-family="Manrope" font-size="12" fill="rgba(42,14,14,.5)">D</text></svg>
+  </div>
+  <div class="adv">
+   <div class="q"><blockquote>“I learn your family before I touch your money. The rest follows.”</blockquote>
+    <div class="who"><div><b>Sofia Alvarez</b>Senior private banker · London</div><span>22 years at Aldermoor</span></div></div>
+  </div>
+ </section>
+
+ <section class="sec">
+  <div class="sh"><div><span class="eb"><i></i>Membership</span><h2 class="f">Quiet <span class="it">privileges.</span></h2></div><p>Small things that add up when your banker already knows how you like them.</p></div>
+  <div class="perks">
+   <div class="pk"><i class="ic">{{icon:credit-card:24:#D9B47A:1.6}}</i><h4>The champagne-gold card</h4><p>Solid metal, no foreign fees, no spending limit set by a computer.</p><div class="n"><span>FX fee</span><b>0%</b></div></div>
+   <div class="pk"><i class="ic">{{icon:plane-takeoff:24:#D9B47A:1.6}}</i><h4>Lounges, worldwide</h4><p>1,400 airport lounges for you and two guests, booked by your banker.</p><div class="n"><span>Lounges</span><b>1,400</b></div></div>
+   <div class="pk"><i class="ic">{{icon:phone:24:#D9B47A:1.6}}</i><h4>A human at 3am</h4><p>A banker answers your call in under a minute, any time, any time zone.</p><div class="n"><span>Average answer</span><b>38 sec</b></div></div>
+  </div>
+ </section>
+
+ <footer class="foot">
+  <div class="fc"><h2 class="f">Let's talk about the <span class="it">next forty years.</span></h2><a class="btn c">Book a private meeting{{icon:arrow-right:18:#2A0E0E:2}}</a></div>
+  <div class="fl">
+   <div><div style="max-width:340px;line-height:24px">Aldermoor &amp; Co. is authorised by the Prudential Regulation Authority. Your capital is at risk when investing.</div></div>
+   <div><h6>Services</h6><ul><li>Private banking</li><li>Wealth planning</li><li>Lending</li><li>Family office</li></ul></div>
+   <div><h6>House</h6><ul><li>Our history</li><li>Bankers</li><li>Offices</li><li>Careers</li></ul></div>
+   <div><h6>Clients</h6><ul><li>Client login</li><li>Security</li><li>Documents</li><li>Contact</li></ul></div>
+  </div>
+  <div class="wm">Alder<span class="it">moor</span></div>
+  <div class="fb"><span>© 2026 Aldermoor &amp; Co.</span><span>Privacy · Terms · Complaints</span></div>
+ </footer>
+</div>
+</body></html>
