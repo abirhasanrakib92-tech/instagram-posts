@@ -1,0 +1,191 @@
+{
+ "v4": {
+  "screen": "auto",
+  "flat": true,
+  "name": "Cinder",
+  "category": "Round-up savings app",
+  "tagline": "Every card payment rounds up, the jar fills as you spend, and one hold sweeps the week into your trip.",
+  "font": "Outfit",
+  "font_note": "Geometric and very thin at 200, so the balance floats inside the glass jar like a reading on an instrument.",
+  "gradient": [
+   "#A98DE0",
+   "#E3A0C0",
+   "#3CC46A",
+   "#0E0D14"
+  ],
+  "paper": "#EEEEEE",
+  "palette": [
+   [
+    "#3CC46A",
+    "Leaf green"
+   ],
+   [
+    "#A98DE0",
+    "Lilac"
+   ],
+   [
+    "#E3A0C0",
+    "Blush"
+   ],
+   [
+    "#E9B67E",
+    "Apricot"
+   ],
+   [
+    "#F3F1F7",
+    "Mist"
+   ],
+   [
+    "#0E0D14",
+    "Night ink"
+   ]
+  ],
+  "zoom": [
+   0,
+   112,
+   393,
+   476
+  ],
+  "zoom_title": "A jar that fills<br>as you spend.",
+  "components_title": "Glass jar, dot weeks<br>and a hold ring.",
+  "elements": {
+   "jar": {
+    "box": [
+     16,
+     120,
+     361,
+     304
+    ],
+    "r": 32,
+    "shape": "arch"
+   },
+   "wk": {
+    "box": [
+     16,
+     436,
+     361,
+     136
+    ],
+    "r": 28
+   },
+   "sw": {
+    "box": [
+     16,
+     588,
+     361,
+     80
+    ],
+    "r": 40
+   },
+   "row": {
+    "box": [
+     16,
+     712,
+     361,
+     64
+    ],
+    "r": 20
+   },
+   "hi": {
+    "box": [
+     16,
+     64,
+     200,
+     40
+    ],
+    "r": 20
+   },
+   "nav": {
+    "box": [
+     16,
+     764,
+     361,
+     64
+    ],
+    "r": 32
+   },
+   "ring": {
+    "box": [
+     305,
+     596,
+     64,
+     64
+    ],
+    "r": 32,
+    "shape": "circle"
+   }
+  },
+  "s2_floats": [
+   [
+    "wk",
+    420,
+    40,
+    700,
+    -4,
+    3
+   ],
+   [
+    "sw",
+    580,
+    40,
+    1100,
+    -3,
+    3
+   ]
+  ],
+  "s4_floats": [
+   [
+    "jar",
+    440,
+    600,
+    40,
+    3,
+    1
+   ],
+   [
+    "hi",
+    400,
+    40,
+    320,
+    -3,
+    2
+   ],
+   [
+    "wk",
+    560,
+    40,
+    440,
+    -2,
+    1
+   ],
+   [
+    "ring",
+    200,
+    820,
+    560,
+    0,
+    3
+   ],
+   [
+    "sw",
+    760,
+    100,
+    800,
+    2,
+    1
+   ],
+   [
+    "nav",
+    760,
+    160,
+    1150,
+    0,
+    3
+   ]
+  ],
+  "bg2": "#EEEEEE",
+  "bg4": "#EEEEEE",
+  "s2_ink": "#16161A",
+  "s4_ink": "#16161A"
+ }
+}

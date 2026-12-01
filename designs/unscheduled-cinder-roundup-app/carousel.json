@@ -4,175 +4,198 @@
   "flat": true,
   "name": "Cinder",
   "category": "Round-up savings app",
-  "tagline": "Every card payment rounds up, the jar fills as you spend, and one hold sweeps the week into your trip.",
-  "font": "Outfit",
-  "font_note": "Geometric and very thin at 200, so the balance floats inside the glass jar like a reading on an instrument.",
+  "tagline": "Your trip goal sits on a live map of the trip, and one hold sweeps the week's round-ups into it.",
+  "font": "Geist",
+  "font_note": "Precise and neutral, very thin at 200 for balances that feel calm, with tight medium labels that stay readable on glass.",
   "gradient": [
-   "#A98DE0",
-   "#E3A0C0",
-   "#3CC46A",
-   "#0E0D14"
+   "#C8F051",
+   "#7FA84A",
+   "#2B3520",
+   "#10140C"
   ],
   "paper": "#EEEEEE",
   "palette": [
    [
-    "#3CC46A",
-    "Leaf green"
+    "#C8F051",
+    "Lime"
    ],
    [
-    "#A98DE0",
-    "Lilac"
+    "#7FA84A",
+    "Fern"
    ],
    [
-    "#E3A0C0",
-    "Blush"
+    "#2B3520",
+    "Olive glass"
    ],
    [
-    "#E9B67E",
-    "Apricot"
+    "#A9B49A",
+    "Sage"
    ],
    [
-    "#F3F1F7",
+    "#EEF2E8",
     "Mist"
    ],
    [
-    "#0E0D14",
-    "Night ink"
+    "#10140C",
+    "Moss black"
    ]
   ],
   "zoom": [
    0,
-   112,
+   210,
    393,
-   476
+   340
   ],
-  "zoom_title": "A jar that fills<br>as you spend.",
-  "components_title": "Glass jar, dot weeks<br>and a hold ring.",
+  "zoom_title": "Every cost pinned<br>on the trip itself.",
+  "components_title": "Olive glass<br>and one lime action.",
   "elements": {
-   "jar": {
+   "goal": {
     "box": [
      16,
-     120,
+     336,
      361,
-     304
-    ],
-    "r": 32,
-    "shape": "arch"
-   },
-   "wk": {
-    "box": [
-     16,
-     436,
-     361,
-     136
+     208
     ],
     "r": 28
+   },
+   "rnd": {
+    "box": [
+     16,
+     556,
+     174,
+     128
+    ],
+    "r": 24
+   },
+   "gau": {
+    "box": [
+     203,
+     556,
+     174,
+     128
+    ],
+    "r": 24
    },
    "sw": {
     "box": [
      16,
-     588,
-     361,
-     80
-    ],
-    "r": 40
-   },
-   "row": {
-    "box": [
-     16,
-     712,
-     361,
-     64
-    ],
-    "r": 20
-   },
-   "hi": {
-    "box": [
-     16,
-     64,
-     200,
-     40
-    ],
-    "r": 20
-   },
-   "nav": {
-    "box": [
-     16,
-     764,
+     696,
      361,
      64
     ],
     "r": 32
    },
-   "ring": {
+   "pin": {
     "box": [
-     305,
-     596,
-     64,
-     64
+     200,
+     220,
+     164,
+     32
     ],
-    "r": 32,
-    "shape": "circle"
+    "r": 16
+   },
+   "pin2": {
+    "box": [
+     208,
+     124,
+     136,
+     32
+    ],
+    "r": 16
+   },
+   "top": {
+    "box": [
+     16,
+     60,
+     361,
+     44
+    ],
+    "r": 22
+   },
+   "nav": {
+    "box": [
+     16,
+     768,
+     361,
+     60
+    ],
+    "r": 30
    }
   },
   "s2_floats": [
    [
-    "wk",
-    420,
-    40,
-    700,
+    "pin",
+    360,
+    60,
+    560,
     -4,
+    3
+   ],
+   [
+    "rnd",
+    300,
+    60,
+    800,
+    3,
     3
    ],
    [
     "sw",
     580,
     40,
-    1100,
+    1120,
     -3,
     3
    ]
   ],
   "s4_floats": [
    [
-    "jar",
-    440,
-    600,
-    40,
-    3,
-    1
+    "pin",
+    360,
+    660,
+    60,
+    4,
+    2
    ],
    [
-    "hi",
-    400,
-    40,
-    320,
+    "pin2",
+    300,
+    700,
+    180,
     -3,
     2
    ],
    [
-    "wk",
+    "goal",
     560,
     40,
-    440,
+    300,
     -2,
     1
    ],
    [
-    "ring",
-    200,
-    820,
-    560,
-    0,
-    3
+    "rnd",
+    320,
+    640,
+    320,
+    3,
+    1
+   ],
+   [
+    "gau",
+    320,
+    680,
+    640,
+    -3,
+    1
    ],
    [
     "sw",
-    760,
-    100,
-    800,
+    720,
+    60,
+    900,
     2,
-    1
+    2
    ],
    [
     "nav",

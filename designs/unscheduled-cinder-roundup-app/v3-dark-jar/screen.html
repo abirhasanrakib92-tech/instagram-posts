@@ -1,0 +1,132 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="app-name" content="Cinder">
+<meta name="app-desc" content="A savings app that turns **spare change into trips**: every card payment rounds up, the jar fills as you spend, and one **hold on the ring sweeps the week's change** into your goal.">
+<meta name="fonts" content="Outfit|Geometric and very thin at 200, so the balance floats inside the glass jar like a reading on an instrument.">
+<meta name="palette" content="#3CC46A:Leaf green|#A98DE0:Lilac|#E3A0C0:Blush|#E9B67E:Apricot|#F3F1F7:Mist|#0E0D14:Night ink">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:393px;height:852px;overflow:hidden;font-family:'Outfit';color:#F3F1F7;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1;background:#0E0D14;position:relative}
+.bg{position:absolute;inset:-60px;filter:blur(56px)}
+.bg i{position:absolute;border-radius:50%}
+.sb{position:absolute;top:0;left:0;right:0;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 32px 0 40px;font-size:16px;font-weight:600}
+.sb span:last-child{display:flex;gap:4px;align-items:center}
+.gl{background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.03));backdrop-filter:blur(24px) saturate(1.4);-webkit-backdrop-filter:blur(24px) saturate(1.4);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),inset 0 1px 0 rgba(255,255,255,.2)}
+.top{position:absolute;top:64px;left:16px;right:16px;display:flex;align-items:center;justify-content:space-between}
+.hi{display:flex;align-items:center;gap:12px}
+.hi img{width:40px;height:40px;border-radius:20px;object-fit:cover;box-shadow:0 0 0 2px rgba(255,255,255,.16)}
+.hi b{display:block;font-size:16px;line-height:20px;font-weight:500}.hi small{display:flex;align-items:center;gap:4px;font-size:12px;line-height:16px;color:rgba(243,241,247,.56)}
+.hi small i{width:6px;height:6px;border-radius:3px;background:#3CC46A;box-shadow:0 0 6px #3CC46A}
+.rb{width:40px;height:40px;border-radius:20px;display:grid;place-items:center}
+/* arch jar */
+.jar{position:absolute;top:120px;left:16px;right:16px;height:304px;border-radius:180px 180px 32px 32px;overflow:hidden}
+.fill{position:absolute;left:0;right:0;bottom:0;height:76%;background:linear-gradient(180deg,rgba(169,141,224,.32) 0%,rgba(227,160,192,.28) 40%,rgba(233,182,126,.24) 70%,rgba(60,196,106,.36) 100%)}
+.wave{position:absolute;left:0;top:-8px}
+.ticks{position:absolute;right:20px;top:96px;bottom:24px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;font-size:12px;line-height:16px;color:rgba(243,241,247,.4)}
+.ticks span{display:flex;align-items:center;gap:4px}.ticks span:after{content:'';width:8px;height:1px;background:rgba(243,241,247,.32)}
+.jar .ey{position:absolute;top:40px;left:0;right:0;text-align:center}
+.jar .ey span{display:inline-block;height:28px;padding:0 12px;border-radius:14px;font-size:12px;line-height:28px;font-weight:500;letter-spacing:1.2px;text-transform:uppercase;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.jar .bal{position:absolute;top:156px;left:0;right:0;text-align:center;font-weight:200;font-size:72px;line-height:80px;letter-spacing:-3px}
+.jar .bal small{font-size:32px;letter-spacing:-1px;color:rgba(243,241,247,.56)}
+.jar .of{position:absolute;top:240px;left:0;right:0;text-align:center;font-size:14px;line-height:20px;color:rgba(243,241,247,.72)}
+.jar .of b{color:#F3F1F7;font-weight:600}
+/* week dots */
+.wk{position:absolute;top:436px;left:16px;right:16px;height:136px;border-radius:28px;padding:16px 20px}
+.wk .r{display:flex;justify-content:space-between;align-items:baseline}
+.wk .r b{font-size:16px;line-height:20px;font-weight:500}.wk .r span{font-size:12px;line-height:16px;color:rgba(243,241,247,.56)}
+.wk .r em{font-style:normal;font-weight:200;font-size:28px;line-height:32px;letter-spacing:-1px}
+.cols{display:flex;justify-content:space-between;margin-top:8px}
+.col{display:flex;flex-direction:column;align-items:center;gap:4px;width:32px}
+.st{height:40px;display:flex;flex-direction:column-reverse;gap:2px}
+.st i{width:8px;height:4px;border-radius:2px;background:rgba(243,241,247,.32)}
+.col.on .st i{background:#3CC46A;box-shadow:0 0 6px rgba(60,196,106,.8)}
+.col small{font-size:12px;line-height:12px;color:rgba(243,241,247,.48)}
+.col.on small{color:#F3F1F7;font-weight:600}
+/* sweep ring */
+.sw{position:absolute;top:588px;left:16px;right:16px;height:80px;border-radius:40px;display:flex;align-items:center;padding:0 8px 0 24px}
+.sw .tx{flex:1}
+.sw b{display:block;font-size:16px;line-height:20px;font-weight:500}
+.sw small{display:block;font-size:12px;line-height:16px;color:rgba(243,241,247,.56);margin-top:4px}
+.ring{width:64px;height:64px;position:relative;display:grid;place-items:center}
+.ring svg.rg{position:absolute;inset:0}
+.ring .c{width:48px;height:48px;border-radius:24px;display:grid;place-items:center;background:radial-gradient(circle at 35% 28%,#7BE39A,#3CC46A 60%,#23944B);box-shadow:0 0 24px rgba(60,196,106,.55)}
+/* pots */
+.ph{position:absolute;top:684px;left:24px;right:24px;display:flex;justify-content:space-between;font-size:14px;line-height:20px;font-weight:500}
+.ph span{color:rgba(243,241,247,.56);font-weight:400}
+.rows{position:absolute;top:712px;left:16px;right:16px;display:flex;flex-direction:column;gap:8px}
+.row{height:64px;border-radius:20px;display:flex;align-items:center;gap:12px;padding:0 16px 0 12px}
+.row .pg{width:40px;height:40px;position:relative;display:grid;place-items:center}
+.row .pg svg.rg{position:absolute;inset:0}
+.row .nm{flex:1}.row .nm b{display:block;font-size:16px;line-height:20px;font-weight:500}.row .nm small{font-size:12px;line-height:16px;color:rgba(243,241,247,.56)}
+.row .am{text-align:right;font-size:16px;line-height:20px}.row .am small{display:block;font-size:12px;line-height:16px;color:#7BE39A}
+.fade{position:absolute;left:0;right:0;bottom:0;height:136px;background:linear-gradient(180deg,rgba(14,13,20,0),rgba(14,13,20,.88) 60%)}
+.nav{position:absolute;left:16px;right:16px;bottom:24px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:space-between;padding:0 8px}
+.nav .o{width:56px;height:48px;display:grid;place-items:center}
+.nav .act{height:48px;padding:0 20px 0 16px;border-radius:24px;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;background:linear-gradient(160deg,rgba(255,255,255,.24),rgba(255,255,255,.08));box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.home{position:absolute;bottom:8px;left:50%;width:136px;height:4px;margin-left:-68px;border-radius:2px;background:#F3F1F7}
+</style></head><body>
+<div class="bg">
+ <i style="left:-40px;top:160px;width:280px;height:280px;background:#A98DE0;opacity:.55"></i>
+ <i style="left:240px;top:220px;width:260px;height:260px;background:#E3A0C0;opacity:.45"></i>
+ <i style="left:120px;top:380px;width:240px;height:200px;background:#E9B67E;opacity:.35"></i>
+ <i style="left:200px;top:600px;width:280px;height:220px;background:#3CC46A;opacity:.35"></i>
+ <i style="left:-80px;top:700px;width:260px;height:200px;background:#A98DE0;opacity:.3"></i>
+</div>
+<div class="sb"><span>9:41</span><span>{{icon:signal:16:#F3F1F7:2.4}}{{icon:wifi:16:#F3F1F7:2.4}}{{icon:battery-full:20:#F3F1F7:2}}</span></div>
+
+<div class="top">
+ <div class="hi"><img src="mei.jpg"><div><b>Morning, Mei</b><small><i></i>Round-ups on · 4 pots</small></div></div>
+ <div class="rb gl">{{icon:bell:20:#F3F1F7:1.6}}</div>
+</div>
+
+<div class="jar gl">
+ <div class="fill">
+  <svg class="wave" width="361" height="16" viewBox="0 0 361 16"><path d="M0 8 C40 0 80 16 120 8 S200 0 240 8 S320 16 361 6" fill="none" stroke="#C9F2D6" stroke-width="1.5" opacity=".9"/></svg>
+ </div>
+ <div class="ey"><span>Lisbon · June</span></div>
+ <div class="bal">€2,418<small>.60</small></div>
+ <div class="of"><b>76%</b> of €3,200 · 193 days left</div>
+</div>
+
+<div class="wk gl">
+ <div class="r"><div><b>Spare change</b><br><span>31 round-ups · last 7 days</span></div><em>€46.80</em></div>
+ <div class="cols">
+  <div class="col"><div class="st"><i></i><i></i><i></i><i></i></div><small>W</small></div>
+  <div class="col"><div class="st"><i></i><i></i><i></i><i></i><i></i><i></i></div><small>T</small></div>
+  <div class="col"><div class="st"><i></i><i></i><i></i></div><small>F</small></div>
+  <div class="col"><div class="st"><i></i><i></i><i></i><i></i><i></i></div><small>S</small></div>
+  <div class="col"><div class="st"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>S</small></div>
+  <div class="col"><div class="st"><i></i><i></i></div><small>M</small></div>
+  <div class="col on"><div class="st"><i></i><i></i><i></i><i></i></div><small>T</small></div>
+ </div>
+</div>
+
+<div class="sw gl">
+ <div class="tx"><b>Sweep €46.80 into Lisbon</b><small>Hold the ring for one second</small></div>
+ <div class="ring">
+  <svg class="rg" width="64" height="64" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="2"/><circle cx="32" cy="32" r="30" fill="none" stroke="#7BE39A" stroke-width="2" stroke-linecap="round" stroke-dasharray="113 189" transform="rotate(-90 32 32)"/></svg>
+  <div class="c">{{icon:arrow-up:24:#0E0D14:2}}</div>
+ </div>
+</div>
+
+<div class="ph">Other pots <span>€10,600 saved</span></div>
+<div class="rows">
+ <div class="row gl">
+  <div class="pg"><svg class="rg" width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="3"/><circle cx="20" cy="20" r="18" fill="none" stroke="#A98DE0" stroke-width="3" stroke-linecap="round" stroke-dasharray="96 113" transform="rotate(-90 20 20)"/></svg>{{icon:umbrella:16:#F3F1F7:1.6}}</div>
+  <div class="nm"><b>Rainy day</b><small>€5,120 of €6,000</small></div><div class="am">85%<small>+€120</small></div>
+ </div>
+ <div class="row gl">
+  <div class="pg"><svg class="rg" width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="3"/><circle cx="20" cy="20" r="18" fill="none" stroke="#E9B67E" stroke-width="3" stroke-linecap="round" stroke-dasharray="87 113" transform="rotate(-90 20 20)"/></svg>{{icon:landmark:16:#F3F1F7:1.6}}</div>
+  <div class="nm"><b>Tax 2027</b><small>€3,860 of €5,000</small></div><div class="am">77%<small>+€300</small></div>
+ </div>
+</div>
+<div class="fade"></div>
+<div class="nav gl" data-nav>
+ <div class="o">{{icon:house:22:#9C9AA3:1.6}}</div>
+ <div class="act">{{icon:piggy-bank:20:#F3F1F7:1.6}}Pots</div>
+ <div class="o">{{icon:credit-card:22:#9C9AA3:1.6}}</div>
+ <div class="o">{{icon:chart-pie:22:#9C9AA3:1.6}}</div>
+</div>
+<div class="home"></div>
+</body></html>
