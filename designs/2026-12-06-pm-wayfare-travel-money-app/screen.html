@@ -1,0 +1,82 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="app-name" content="Wayfare">
+<meta name="app-desc" content="A travel money app where **your card lives in the city you're in**, every yen shows its euro price, and **one slide tops up** at the real rate.">
+<meta name="fonts" content="Plus Jakarta Sans|Friendly and clear, light at 200 for balances that float on glass, with confident 600 labels for prices on the go.">
+<meta name="palette" content="#FFF5FA:Petal white|#FFB3D6:Blossom|#FF5FA8:Sakura pink|#8E6BC8:Dusk lilac|#3B2347:Plum glass|#1B1020:Night plum">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:393px;height:852px;overflow:hidden;font-family:'Plus Jakarta Sans';color:#FFF5FA;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1;background:#1B1020;position:relative}
+.ph{position:absolute;inset:0;background:url(kyoto.jpg) center 30%/cover}
+.tint{position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,16,32,.3) 0%,rgba(27,16,32,0) 22%,rgba(27,16,32,.3) 42%,rgba(27,16,32,.78) 66%,rgba(27,16,32,.92) 100%)}
+.sb{position:absolute;top:0;left:0;right:0;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 32px 0 40px;font-size:16px;font-weight:700}
+.sb span:last-child{display:flex;gap:4px;align-items:center}
+.gl{position:absolute;background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.05) 50%,rgba(255,255,255,.1));backdrop-filter:blur(28px) saturate(1.7);-webkit-backdrop-filter:blur(28px) saturate(1.7);box-shadow:inset 0 1px 1px rgba(255,255,255,.36),0 16px 40px rgba(20,8,24,.32)}
+.gl::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1.2px;background:linear-gradient(135deg,rgba(255,255,255,.8),rgba(255,255,255,.12) 36%,rgba(255,255,255,.06) 64%,rgba(255,179,214,.6));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.top{position:absolute;top:60px;left:16px;right:16px;height:44px}
+.trip{left:0;top:0;height:44px;padding:0 16px 0 6px;border-radius:22px;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700}
+.trip i{width:32px;height:32px;border-radius:16px;background:#FF5FA8;display:grid;place-items:center}
+.trip small{font-weight:500;opacity:.8;margin-left:2px}
+.me{right:0;top:0;width:44px;height:44px;border-radius:22px;display:grid;place-items:center}
+.me img{width:36px;height:36px;border-radius:18px;object-fit:cover}
+.wx{left:16px;top:116px;height:32px;padding:0 12px;border-radius:16px;display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600}
+/* travel card */
+.card{top:300px;left:16px;right:16px;height:208px;border-radius:28px;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
+.card .r1{display:flex;justify-content:space-between;align-items:center}
+.card .brand{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:700}
+.card .brand i{width:24px;height:24px;border-radius:8px;background:conic-gradient(from 200deg,#FFB3D6,#8E6BC8,#FF5FA8,#FFB3D6)}
+.card small{font-size:12px;opacity:.8;font-weight:500}
+.card .bal b{display:block;font-weight:200;font-size:48px;line-height:52px;letter-spacing:-2px}
+.card .bal b em{font-style:normal;font-size:24px;letter-spacing:-.6px;opacity:.6}
+.card .bal span{font-size:13px;font-weight:600;opacity:.85}
+.card .r3{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600}
+.card .r3 .num{font-family:'JetBrains Mono';letter-spacing:1px;font-weight:500}
+.rate{top:520px;left:16px;right:16px;height:56px;border-radius:28px;padding:0 8px 0 16px;display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:600}
+.rate .lk{height:40px;padding:0 14px;border-radius:20px;background:#FFF5FA;color:#3B2347;display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700}
+.spends{top:588px;left:16px;right:16px;height:112px;border-radius:24px;padding:4px 16px}
+.sp{display:flex;align-items:center;gap:12px;height:52px}
+.sp+.sp{border-top:1px solid rgba(255,255,255,.12)}
+.sp i{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.14)}
+.sp .n{flex:1}.sp .n b{display:block;font-size:14px;line-height:18px;font-weight:700}.sp .n small{font-size:12px;opacity:.7}
+.sp .v{text-align:right}.sp .v b{display:block;font-size:14px;line-height:18px;font-weight:700}.sp .v small{font-size:12px;color:#FFB3D6;font-weight:600}
+.sw{top:712px;left:16px;right:16px;height:60px;border-radius:30px;display:flex;align-items:center;padding:0 6px}
+.sw .go{height:48px;padding:0 20px 0 6px;border-radius:24px;background:#FFF5FA;color:#3B2347;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800}
+.sw .go i{width:36px;height:36px;border-radius:18px;background:#FF5FA8;display:grid;place-items:center}
+.sw .tx{flex:1;text-align:right;padding-right:16px;font-size:12px;opacity:.85;font-weight:600}
+.nav{left:72px;right:72px;bottom:20px;height:56px;border-radius:28px;display:flex;align-items:center;justify-content:space-between;padding:0 8px}
+.nav .o{width:44px;height:40px;display:grid;place-items:center}
+.nav .a{width:40px;height:40px;border-radius:20px;background:#FF5FA8;display:grid;place-items:center;box-shadow:0 4px 16px rgba(255,95,168,.5)}
+.home{position:absolute;bottom:8px;left:50%;width:136px;height:4px;margin-left:-68px;border-radius:2px;background:#FFF5FA}
+</style></head><body>
+<div class="ph"></div><div class="tint"></div>
+<div class="sb"><span>9:41</span><span>{{icon:signal:16:#FFF5FA:2.4}}{{icon:wifi:16:#FFF5FA:2.4}}{{icon:battery-full:20:#FFF5FA:2}}</span></div>
+<div class="top">
+ <div class="trip gl"><i>{{icon:plane:16:#FFFFFF:2.2}}</i>Kyoto<small>· day 3 of 9</small></div>
+ <div class="me gl"><img src="sofia.jpg"></div>
+</div>
+<div class="wx gl">{{icon:cloud-sun:14:#FFF5FA:2}}18° · blossom forecast</div>
+
+<div class="card gl">
+ <div class="r1"><span class="brand"><i></i>wayfare</span><span style="display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700">{{icon:nfc:16:#FFF5FA:2}}Travel card</span></div>
+ <div class="bal"><small>Spending money in Japan</small><b>¥184,200<em>JPY</em></b><span>≈ €1,134.24 · no FX fee</span></div>
+ <div class="r3"><span class="num">•••• 7731</span><span>Sofia Alvarez</span></div>
+</div>
+
+<div class="rate gl"><span>1 EUR = <b style="font-size:15px">¥162.40</b> · real rate</span><span class="lk">{{icon:lock:12:#3B2347:2.4}}Locked 24h</span></div>
+
+<div class="spends gl">
+ <div class="sp"><i>{{icon:store:18:#FFF5FA:1.8}}</i><div class="n"><b>Nishiki Market</b><small>Today · 12:40</small></div><div class="v"><b>¥3,400</b><small>€20.94</small></div></div>
+ <div class="sp"><i>{{icon:bed-double:18:#FFF5FA:1.8}}</i><div class="n"><b>Ryokan Kinoya</b><small>2 nights · paid</small></div><div class="v"><b>¥42,000</b><small>€258.62</small></div></div>
+</div>
+
+<div class="sw gl"><div class="go"><i>{{icon:arrow-right:18:#FFFFFF:2.4}}</i>Slide to top up €200</div><div class="tx">= ¥32,480</div></div>
+
+<div class="nav gl" data-nav>
+ <div class="a">{{icon:compass:20:#FFFFFF:2}}</div>
+ <div class="o">{{icon:credit-card:20:#FFF5FA:1.6}}</div>
+ <div class="o">{{icon:map:20:#FFF5FA:1.6}}</div>
+ <div class="o">{{icon:user-round:20:#FFF5FA:1.6}}</div>
+</div>
+<div class="home"></div>
+</body></html>

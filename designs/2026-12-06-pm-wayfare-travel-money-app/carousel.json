@@ -1,0 +1,197 @@
+{
+ "v4": {
+  "screen": "auto",
+  "flat": true,
+  "name": "Wayfare",
+  "category": "Travel money app",
+  "tagline": "Your card lives in the city you are in, every yen shows its euro price, and one slide tops up at the real rate.",
+  "font": "Plus Jakarta Sans",
+  "font_note": "Friendly and clear, light at 200 for balances that float on glass, with confident 600 labels for prices on the go.",
+  "gradient": [
+   "#FFB3D6",
+   "#8E6BC8",
+   "#3B2347",
+   "#1B1020"
+  ],
+  "paper": "#EEEEEE",
+  "palette": [
+   [
+    "#FFF5FA",
+    "Petal white"
+   ],
+   [
+    "#FFB3D6",
+    "Blossom"
+   ],
+   [
+    "#FF5FA8",
+    "Sakura pink"
+   ],
+   [
+    "#8E6BC8",
+    "Dusk lilac"
+   ],
+   [
+    "#3B2347",
+    "Plum glass"
+   ],
+   [
+    "#1B1020",
+    "Night plum"
+   ]
+  ],
+  "zoom": [
+   0,
+   260,
+   393,
+   340
+  ],
+  "zoom_title": "Yen in your pocket,<br>euros in your head.",
+  "components_title": "Petal glass<br>over a Kyoto dusk.",
+  "elements": {
+   "card": {
+    "box": [
+     16,
+     300,
+     361,
+     208
+    ],
+    "r": 28
+   },
+   "rate": {
+    "box": [
+     16,
+     520,
+     361,
+     56
+    ],
+    "r": 28
+   },
+   "spends": {
+    "box": [
+     16,
+     588,
+     361,
+     112
+    ],
+    "r": 24
+   },
+   "sw": {
+    "box": [
+     16,
+     712,
+     361,
+     60
+    ],
+    "r": 30
+   },
+   "top": {
+    "box": [
+     16,
+     60,
+     361,
+     44
+    ],
+    "r": 22
+   },
+   "nav": {
+    "box": [
+     72,
+     776,
+     249,
+     56
+    ],
+    "r": 28
+   },
+   "wx": {
+    "box": [
+     16,
+     116,
+     184,
+     32
+    ],
+    "r": 16
+   }
+  },
+  "s2_floats": [
+   [
+    "card",
+    360,
+    40,
+    560,
+    -3,
+    3
+   ],
+   [
+    "rate",
+    300,
+    60,
+    860,
+    3,
+    3
+   ],
+   [
+    "sw",
+    580,
+    40,
+    1120,
+    -2,
+    3
+   ]
+  ],
+  "s4_floats": [
+   [
+    "wx",
+    300,
+    700,
+    100,
+    4,
+    2
+   ],
+   [
+    "card",
+    560,
+    40,
+    300,
+    -2,
+    1
+   ],
+   [
+    "rate",
+    560,
+    500,
+    580,
+    2,
+    1
+   ],
+   [
+    "spends",
+    560,
+    40,
+    700,
+    -2,
+    1
+   ],
+   [
+    "sw",
+    640,
+    80,
+    900,
+    2,
+    2
+   ],
+   [
+    "nav",
+    560,
+    260,
+    1120,
+    0,
+    3
+   ]
+  ],
+  "bg2": "#EEEEEE",
+  "bg4": "#EEEEEE",
+  "s2_ink": "#16161A",
+  "s4_ink": "#16161A"
+ }
+}
