@@ -1,0 +1,214 @@
+{
+ "v4": {
+  "screen": "auto",
+  "flat": true,
+  "name": "Halves",
+  "category": "Shared home money app",
+  "tagline": "Every bill sits pinned on the flat itself, the split shows who paid what, and one swipe settles up.",
+  "font": "Manrope",
+  "font_note": "Warm and rounded at 200 for the big totals, with firm 600 labels that stay crisp on frosted glass.",
+  "gradient": [
+   "#FFB98A",
+   "#B5614A",
+   "#3A2620",
+   "#160F0D"
+  ],
+  "paper": "#EEEEEE",
+  "palette": [
+   [
+    "#FFF4EA",
+    "Cream"
+   ],
+   [
+    "#FFB98A",
+    "Apricot"
+   ],
+   [
+    "#FF6A3D",
+    "Coral"
+   ],
+   [
+    "#B5614A",
+    "Clay"
+   ],
+   [
+    "#3A2620",
+    "Ember glass"
+   ],
+   [
+    "#160F0D",
+    "Night ink"
+   ]
+  ],
+  "zoom": [
+   0,
+   200,
+   393,
+   370
+  ],
+  "zoom_title": "Who paid what,<br>at a glance.",
+  "components_title": "Ember glass<br>and one coral spark.",
+  "elements": {
+   "split": {
+    "box": [
+     16,
+     336,
+     361,
+     216
+    ],
+    "r": 28
+   },
+   "owe": {
+    "box": [
+     16,
+     564,
+     174,
+     120
+    ],
+    "r": 24
+   },
+   "due": {
+    "box": [
+     203,
+     564,
+     174,
+     120
+    ],
+    "r": 24
+   },
+   "sw": {
+    "box": [
+     16,
+     696,
+     361,
+     64
+    ],
+    "r": 32
+   },
+   "pin": {
+    "box": [
+     196,
+     224,
+     144,
+     32
+    ],
+    "r": 16
+   },
+   "pin2": {
+    "box": [
+     228,
+     140,
+     112,
+     32
+    ],
+    "r": 16
+   },
+   "top": {
+    "box": [
+     16,
+     60,
+     361,
+     44
+    ],
+    "r": 22
+   },
+   "nav": {
+    "box": [
+     16,
+     768,
+     361,
+     60
+    ],
+    "r": 30
+   }
+  },
+  "s2_floats": [
+   [
+    "pin",
+    360,
+    60,
+    560,
+    -4,
+    3
+   ],
+   [
+    "owe",
+    300,
+    60,
+    780,
+    3,
+    3
+   ],
+   [
+    "sw",
+    580,
+    40,
+    1120,
+    -3,
+    3
+   ]
+  ],
+  "s4_floats": [
+   [
+    "pin",
+    360,
+    660,
+    60,
+    4,
+    2
+   ],
+   [
+    "pin2",
+    300,
+    700,
+    180,
+    -3,
+    2
+   ],
+   [
+    "split",
+    560,
+    40,
+    300,
+    -2,
+    1
+   ],
+   [
+    "owe",
+    320,
+    640,
+    320,
+    3,
+    1
+   ],
+   [
+    "due",
+    320,
+    680,
+    640,
+    -3,
+    1
+   ],
+   [
+    "sw",
+    720,
+    60,
+    900,
+    2,
+    2
+   ],
+   [
+    "nav",
+    760,
+    160,
+    1150,
+    0,
+    3
+   ]
+  ],
+  "bg2": "#EEEEEE",
+  "bg4": "#EEEEEE",
+  "s2_ink": "#16161A",
+  "s4_ink": "#16161A"
+ }
+}

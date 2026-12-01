@@ -1420,18 +1420,25 @@
    "slot": "am",
    "time_dhaka": "08:37",
    "type": "app",
-   "brand": "Halo",
-   "niche": "Smart ring health tracking",
-   "palette_hint": "silver blue + graphite + coral",
-   "slug": "halo-ring-app",
+   "brand": "Halves",
+   "niche": "Fintech: shared bills & rent splitting for flatmates",
+   "palette_hint": "ember glass + coral + cream",
+   "slug": "halves-bill-split-app",
    "caption": null,
-   "status": "planned",
+   "status": "ready-pending-approval",
    "approved": "owner asked to schedule all app designs (2026-11-21)",
    "replaces": "Spotly",
    "format": "carousel-app-v4",
    "ai": false,
-   "design_dir": null,
-   "images": null,
+   "design_dir": "designs/2026-12-02-am-halves-bill-split-app",
+   "images": [
+    "posts/2026-12/2026-12-02-am-halves-bill-split-app-1.jpg",
+    "posts/2026-12/2026-12-02-am-halves-bill-split-app-2.jpg",
+    "posts/2026-12/2026-12-02-am-halves-bill-split-app-3.jpg",
+    "posts/2026-12/2026-12-02-am-halves-bill-split-app-4.jpg",
+    "posts/2026-12/2026-12-02-am-halves-bill-split-app-5.jpg",
+    "posts/2026-12/2026-12-02-am-halves-bill-split-app-6.jpg"
+   ],
    "image": null,
    "media_id": null,
    "light_design_dir": "designs/2026-12-02-am-halo-ring-app",
@@ -1444,7 +1451,9 @@
     "posts/2026-12/2026-12-02-am-halo-ring-app-6.jpg"
    ],
    "note_dark": "Owner (2026-11-24): every post from 2026-11-25 am is DARK. The light design is kept in light_design_dir; redesign this slot dark (same niche/brand, may reuse its photos), set ready-pending-approval and wait for the owner.",
-   "theme": "dark"
+   "theme": "dark",
+   "previous_plan": "Halo (Smart ring health tracking)",
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
   },
   {
    "id": "2026-12-02-pm",
@@ -1452,9 +1461,9 @@
    "slot": "pm",
    "time_dhaka": "20:39",
    "type": "dashboard",
-   "niche": "Smart farm monitoring",
-   "brand": "Fieldsense",
-   "palette_hint": "leaf green + earth brown",
+   "niche": "Fintech: VC fund investor reporting",
+   "brand": "Northvale",
+   "palette_hint": "monochrome + acid lime",
    "status": "planned",
    "design_dir": null,
    "image": null,
@@ -1463,7 +1472,9 @@
    "format": "carousel-dashboard",
    "ai": false,
    "originally": "2026-11-30-pm",
-   "theme": "dark"
+   "theme": "dark",
+   "previous_plan": "Fieldsense (Smart farm monitoring)",
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
   },
   {
    "id": "2026-12-03-am",
@@ -1471,9 +1482,9 @@
    "slot": "am",
    "time_dhaka": "08:37",
    "type": "website",
-   "niche": "Law firm",
-   "brand": "Hartwell & Rao",
-   "palette_hint": "navy + ivory, serif",
+   "niche": "Fintech: global payroll for contractors",
+   "brand": "Payloom",
+   "palette_hint": "black + signal orange, warm glow",
    "status": "planned",
    "design_dir": null,
    "image": null,
@@ -1482,7 +1493,9 @@
    "format": "carousel-website",
    "ai": false,
    "originally": "2026-12-01-am",
-   "theme": "dark"
+   "theme": "dark",
+   "previous_plan": "Hartwell & Rao (Law firm)",
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
   },
   {
    "id": "2026-12-03-pm",
@@ -1514,7 +1527,8 @@
     "posts/2026-12/2026-12-03-pm-verdant-wallet-app-6.jpg"
    ],
    "note_dark": "Owner (2026-11-24): every post from 2026-11-25 am is DARK. The light design is kept in light_design_dir; redesign this slot dark (same niche/brand, may reuse its photos), set ready-pending-approval and wait for the owner.",
-   "theme": "dark"
+   "theme": "dark",
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
   },
   {
    "id": "2026-12-04-am",
@@ -1522,9 +1536,9 @@
    "slot": "am",
    "time_dhaka": "08:37",
    "type": "dashboard",
-   "niche": "Hotel revenue management",
-   "brand": "Staywise",
-   "palette_hint": "burgundy + gold",
+   "niche": "Insurtech: AI claims handling",
+   "brand": "Clearclaim",
+   "palette_hint": "navy glass + electric blue",
    "status": "planned",
    "design_dir": null,
    "image": null,
@@ -1533,7 +1547,9 @@
    "format": "carousel-dashboard",
    "ai": false,
    "originally": "2026-12-02-am",
-   "theme": "dark"
+   "theme": "dark",
+   "previous_plan": "Staywise (Hotel revenue management)",
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
   },
   {
    "id": "2026-12-04-pm",
@@ -1541,9 +1557,9 @@
    "slot": "pm",
    "time_dhaka": "20:39",
    "type": "website",
-   "niche": "Climate nonprofit",
-   "brand": "Rootline",
-   "palette_hint": "forest + lime",
+   "niche": "Finance: private banking & wealth",
+   "brand": "Aldermoor",
+   "palette_hint": "burgundy to black + cream, metallic",
    "status": "planned",
    "design_dir": null,
    "image": null,
@@ -1552,7 +1568,9 @@
    "format": "carousel-website",
    "ai": false,
    "originally": "2026-12-02-pm",
-   "theme": "dark"
+   "theme": "dark",
+   "previous_plan": "Rootline (Climate nonprofit)",
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
   },
   {
    "id": "2026-12-05-am",
@@ -1560,8 +1578,8 @@
    "slot": "am",
    "time_dhaka": "08:37",
    "type": "app",
-   "brand": "Rally",
-   "niche": "Padel court booking",
+   "brand": "Halo",
+   "niche": "Smart ring health tracking",
    "palette_hint": "court blue + sunset coral",
    "slug": "rally-padel-app",
    "caption": null,
@@ -1584,7 +1602,9 @@
     "posts/2026-12/2026-12-05-am-rally-padel-app-6.jpg"
    ],
    "note_dark": "Owner (2026-11-24): every post from 2026-11-25 am is DARK. The light design is kept in light_design_dir; redesign this slot dark (same niche/brand, may reuse its photos), set ready-pending-approval and wait for the owner.",
-   "theme": "dark"
+   "theme": "dark",
+   "previous_plan": "Rally (Padel court booking)",
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
   },
   {
    "id": "2026-12-05-pm",
@@ -1592,9 +1612,9 @@
    "slot": "pm",
    "time_dhaka": "20:39",
    "type": "dashboard",
-   "niche": "Manufacturing OEE",
-   "brand": "Lineworks",
-   "palette_hint": "steel blue + yellow",
+   "niche": "Energy: solar portfolio monitoring",
+   "brand": "Sunfield",
+   "palette_hint": "photo-led + amber",
    "status": "planned",
    "design_dir": null,
    "image": null,
@@ -1603,7 +1623,9 @@
    "format": "carousel-dashboard",
    "ai": false,
    "originally": "2026-12-03-pm",
-   "theme": "dark"
+   "theme": "dark",
+   "previous_plan": "Lineworks (Manufacturing OEE)",
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
   },
   {
    "id": "2026-12-06-am",
@@ -1611,9 +1633,9 @@
    "slot": "am",
    "time_dhaka": "08:37",
    "type": "website",
-   "niche": "Artisan bakery & café",
-   "brand": "Crumb & Co",
-   "palette_hint": "butter yellow + chocolate",
+   "niche": "Proptech: fractional real-estate investing",
+   "brand": "Brickyard",
+   "palette_hint": "editorial serif + bright photos",
    "status": "planned",
    "design_dir": null,
    "image": null,
@@ -1622,7 +1644,9 @@
    "format": "carousel-website",
    "ai": false,
    "originally": "2026-12-04-am",
-   "theme": "dark"
+   "theme": "dark",
+   "previous_plan": "Crumb & Co (Artisan bakery & café)",
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
   },
   {
    "id": "2026-12-06-pm",
@@ -1630,14 +1654,16 @@
    "slot": "pm",
    "time_dhaka": "20:39",
    "type": "app",
-   "niche": "Reading tracker / book club",
-   "brand": "Shelf",
-   "palette_hint": "",
+   "niche": "Fintech: travel money card & FX",
+   "brand": "Wayfare",
+   "palette_hint": "violet glass",
    "status": "planned",
    "design_dir": null,
    "image": null,
    "media_id": null,
-   "theme": "dark"
+   "theme": "dark",
+   "previous_plan": "Shelf (Reading tracker / book club)",
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
   },
   {
    "id": "2026-12-07-am",
@@ -1645,9 +1671,9 @@
    "slot": "am",
    "time_dhaka": "08:37",
    "type": "dashboard",
-   "niche": "Event ticketing sales",
-   "brand": "Gatepass",
-   "palette_hint": "hot orange + black",
+   "niche": "Fintech: merchant payments & payouts",
+   "brand": "Tillr",
+   "palette_hint": "dark dot-matrix + orange",
    "status": "planned",
    "design_dir": null,
    "image": null,
@@ -1656,7 +1682,9 @@
    "format": "carousel-dashboard",
    "ai": false,
    "originally": "2026-12-05-am",
-   "theme": "dark"
+   "theme": "dark",
+   "previous_plan": "Gatepass (Event ticketing sales)",
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
   },
   {
    "id": "2026-12-07-pm",
@@ -1664,9 +1692,9 @@
    "slot": "pm",
    "time_dhaka": "20:39",
    "type": "website",
-   "niche": "Online course platform for designers",
-   "brand": "Craftschool",
-   "palette_hint": "violet + peach",
+   "niche": "Fintech: AI bookkeeping for freelancers",
+   "brand": "Countwise",
+   "palette_hint": "light-on-dark mint",
    "status": "planned",
    "design_dir": null,
    "image": null,
@@ -1675,7 +1703,9 @@
    "format": "carousel-website",
    "ai": false,
    "originally": "2026-12-05-pm",
-   "theme": "dark"
+   "theme": "dark",
+   "previous_plan": "Craftschool (Online course platform for designers)",
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
   },
   {
    "id": "2026-12-08-am",
@@ -1683,9 +1713,9 @@
    "slot": "am",
    "time_dhaka": "08:37",
    "type": "app",
-   "niche": "Weather",
-   "brand": "Skyfall",
-   "palette_hint": "sky gradient + white",
+   "niche": "Fintech: kids pocket money & debit card",
+   "brand": "Pip",
+   "palette_hint": "playful dark + yellow",
    "status": "planned",
    "design_dir": null,
    "image": null,
@@ -1694,7 +1724,9 @@
    "format": "carousel-app",
    "ai": false,
    "originally": "2026-12-06-am",
-   "theme": "dark"
+   "theme": "dark",
+   "previous_plan": "Skyfall (Weather)",
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
   },
   {
    "id": "2026-12-08-pm",
@@ -1702,9 +1734,9 @@
    "slot": "pm",
    "time_dhaka": "20:39",
    "type": "dashboard",
-   "niche": "AI sales forecasting for retail",
-   "brand": "Forecastr",
-   "palette_hint": "teal + coral",
+   "niche": "Fintech: treasury & cash forecasting for CFOs",
+   "brand": "Runway",
+   "palette_hint": "graphite + mint",
    "status": "planned",
    "design_dir": null,
    "image": null,
@@ -1713,7 +1745,9 @@
    "format": "carousel-dashboard",
    "ai": true,
    "originally": "2026-12-06-pm",
-   "theme": "dark"
+   "theme": "dark",
+   "previous_plan": "Forecastr (AI sales forecasting for retail)",
+   "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening"
   },
   {
    "id": "2026-12-09-am",

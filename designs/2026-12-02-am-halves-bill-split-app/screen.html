@@ -1,0 +1,122 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="app-name" content="Halves">
+<meta name="app-desc" content="A shared-home money app where **every bill is pinned to the flat** itself, the split shows who paid what at a glance, and **one swipe settles up** between flatmates.">
+<meta name="fonts" content="Manrope|Warm and rounded at 200 for the big totals, with firm 600 labels that stay crisp on frosted glass.">
+<meta name="palette" content="#FFF4EA:Cream|#FFB98A:Apricot|#FF6A3D:Coral|#B5614A:Clay|#3A2620:Ember glass|#160F0D:Night ink">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:393px;height:852px;overflow:hidden;font-family:'Manrope';color:#FFF4EA;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1;background:#160F0D;position:relative}
+.ph{position:absolute;left:0;right:0;top:0;height:852px;background:url(flat.jpg) center 20%/cover;filter:saturate(.9) brightness(.96)}
+.tint{position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,15,13,.36) 0%,rgba(22,15,13,.08) 24%,rgba(22,15,13,.46) 44%,rgba(22,15,13,.78) 70%,rgba(22,15,13,.9) 100%)}
+.sb{position:absolute;top:0;left:0;right:0;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 32px 0 40px;font-size:16px;font-weight:700}
+.sb span:last-child{display:flex;gap:4px;align-items:center}
+.gl{position:absolute;background:linear-gradient(135deg,rgba(255,240,228,.18),rgba(255,240,228,.05) 50%,rgba(255,240,228,.1));backdrop-filter:blur(28px) saturate(1.6);-webkit-backdrop-filter:blur(28px) saturate(1.6);box-shadow:inset 0 1px 1px rgba(255,255,255,.3),inset 0 0 24px rgba(255,200,160,.06),0 16px 40px rgba(10,6,4,.32)}
+.gl::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1.2px;background:linear-gradient(135deg,rgba(255,236,220,.7),rgba(255,236,220,.12) 36%,rgba(255,236,220,.06) 64%,rgba(255,185,138,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.top{position:absolute;top:60px;left:16px;right:16px;height:44px}
+.logo{left:0;top:0;height:44px;padding:0 16px 0 6px;border-radius:22px;display:flex;align-items:center;gap:8px;font-size:18px;font-weight:700;letter-spacing:-.4px}
+.logo i{width:32px;height:32px;border-radius:12px;background:#FF6A3D;display:grid;place-items:center}
+.usr{right:0;top:0;height:44px;padding:0 4px;border-radius:22px;display:flex;align-items:center;gap:8px}
+.usr .bl{width:36px;height:36px;border-radius:18px;display:grid;place-items:center;position:relative;background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)}
+.usr .bl em{position:absolute;top:8px;right:9px;width:6px;height:6px;border-radius:3px;background:#FF6A3D}
+.usr img{width:36px;height:36px;border-radius:18px;object-fit:cover;box-shadow:0 0 0 2px rgba(255,244,234,.7)}
+/* bill pins */
+.pin{position:absolute;height:32px;padding:0 12px 0 8px;border-radius:16px;display:flex;align-items:center;gap:8px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap}
+.pin i{width:20px;height:20px;border-radius:10px;display:grid;place-items:center;background:rgba(255,244,234,.16)}
+.pin b{font-weight:800}
+.pin.on{background:#FFF4EA;color:#160F0D;box-shadow:0 8px 24px rgba(10,6,4,.3)}
+.pin.on i{background:#FF6A3D}
+.line{position:absolute;width:1px;background:linear-gradient(180deg,rgba(255,244,234,.7),rgba(255,244,234,0))}
+.knot{position:absolute;width:12px;height:12px;border-radius:6px;background:#FF6A3D;box-shadow:0 0 0 6px rgba(255,106,61,.24),0 0 16px rgba(255,106,61,.8)}
+/* split card */
+.split{top:336px;left:16px;right:16px;height:216px;border-radius:28px;padding:20px}
+.hd{display:flex;justify-content:space-between;align-items:center}
+.hd b{display:block;font-size:16px;line-height:20px;font-weight:700}
+.hd small{display:block;font-size:12px;line-height:16px;color:#D8B9A6;margin-top:2px}
+.ar{width:40px;height:40px;border-radius:20px;display:grid;place-items:center;background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)}
+.bal{margin-top:8px;display:flex;align-items:baseline;gap:4px;font-weight:200;font-size:56px;line-height:60px;letter-spacing:-2.4px}
+.bal small{font-size:28px;letter-spacing:-1px;color:#D8B9A6}
+.bal span{margin-left:auto;align-self:center;height:28px;padding:0 10px;border-radius:14px;background:#FF6A3D;color:#160F0D;font-size:12px;line-height:28px;font-weight:800;letter-spacing:0}
+.seg{display:flex;gap:4px;margin-top:16px}
+.seg div{display:flex;flex-direction:column;gap:8px}
+.seg div i{height:12px;border-radius:6px;display:block}
+.seg div span{display:flex;align-items:center;gap:6px;font-size:12px;line-height:16px;font-weight:700}
+.seg div span img{width:20px;height:20px;border-radius:10px;object-fit:cover}
+.seg div span em{font-style:normal;font-weight:500;color:#D8B9A6}
+/* tiles */
+.tile{top:564px;height:120px;border-radius:24px;padding:16px;width:174px}
+.tile .t{font-size:12px;line-height:16px;color:#D8B9A6;display:flex;justify-content:space-between;align-items:center}
+.tile .v{font-weight:300;font-size:28px;line-height:32px;letter-spacing:-1px;margin-top:4px}
+.tile .v small{font-size:12px;letter-spacing:0;color:#FFB98A;font-weight:700;margin-left:4px}
+.owe{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.owe div{display:flex;align-items:center;gap:8px;font-size:12px;line-height:16px;font-weight:600}
+.owe img{width:24px;height:24px;border-radius:12px;object-fit:cover}
+.owe b{margin-left:auto;font-weight:800}
+.dots{position:absolute;left:16px;right:16px;bottom:16px;display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.dots i{height:8px;border-radius:4px;background:rgba(255,244,234,.14)}
+.dots i.f{background:#FFB98A}.dots i.n{background:#FF6A3D;box-shadow:0 0 8px rgba(255,106,61,.9)}
+/* settle */
+.sw{top:696px;left:16px;right:16px;height:64px;border-radius:32px;display:flex;align-items:center;padding:0 6px}
+.sw .go{height:52px;padding:0 20px 0 6px;border-radius:26px;background:#FFF4EA;color:#160F0D;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;box-shadow:0 8px 24px rgba(10,6,4,.3)}
+.sw .go i{width:40px;height:40px;border-radius:20px;background:#FF6A3D;display:grid;place-items:center}
+.sw .tx{flex:1;text-align:right;padding-right:16px}.sw .tx b{display:block;font-size:14px;line-height:20px;font-weight:700}.sw .tx small{font-size:12px;line-height:16px;color:#D8B9A6}
+.sw .chev{display:flex;gap:0;margin-left:8px;opacity:.5}
+.nav{left:16px;right:16px;bottom:24px;height:60px;border-radius:30px;display:flex;align-items:center;justify-content:space-between;padding:0 10px}
+.nav .o{width:48px;height:44px;display:grid;place-items:center}
+.nav .a{width:44px;height:44px;border-radius:22px;background:#FFF4EA;display:grid;place-items:center;box-shadow:0 4px 16px rgba(10,6,4,.3)}
+.home{position:absolute;bottom:8px;left:50%;width:136px;height:4px;margin-left:-68px;border-radius:2px;background:#FFF4EA}
+</style></head><body>
+<div class="ph"></div><div class="tint"></div>
+<div class="sb"><span>9:41</span><span>{{icon:signal:16:#FFF4EA:2.4}}{{icon:wifi:16:#FFF4EA:2.4}}{{icon:battery-full:20:#FFF4EA:2}}</span></div>
+
+<div class="top">
+ <div class="logo gl"><i>{{icon:split:18:#160F0D:2.2}}</i>Halves</div>
+ <div class="usr gl"><div class="bl">{{icon:bell:18:#FFF4EA:1.6}}<em></em></div><img src="mei.jpg"></div>
+</div>
+
+<div class="line" style="left:96px;top:152px;height:56px"></div>
+<div class="pin gl" style="left:24px;top:124px"><i>{{icon:wifi-high:12:#FFF4EA:2}}</i>Wi-fi <b>€36</b></div>
+<div class="pin gl" style="left:228px;top:140px"><i>{{icon:zap:12:#FFF4EA:2}}</i>Power <b>€164</b></div>
+<div class="knot" style="left:176px;top:236px"></div>
+<div class="pin on" style="left:196px;top:224px"><i>{{icon:house:12:#160F0D:2.2}}</i>Rent <b>€1,480</b></div>
+<div class="pin gl" style="left:32px;top:276px"><i>{{icon:shopping-basket:12:#FFF4EA:2}}</i>Groceries <b>€180</b></div>
+
+<div class="split gl">
+ <div class="hd"><div><b>Flat 3B · December</b><small>4 flatmates · fair share €465 each</small></div><div class="ar">{{icon:arrow-up-right:18:#FFF4EA:1.6}}</div></div>
+ <div class="bal">€1,860<small>.00</small><span>You're +€147</span></div>
+ <div class="seg">
+  <div style="width:33%"><i style="background:#FF6A3D;box-shadow:0 0 12px rgba(255,106,61,.6)"></i><span><img src="mei.jpg">€612</span></div>
+  <div style="width:25%"><i style="background:#FFB98A"></i><span><img src="kenji.jpg">€465</span></div>
+  <div style="width:22.6%"><i style="background:#D88E6E"></i><span><img src="amara.jpg">€420</span></div>
+  <div style="width:19.4%"><i style="background:#8C5644"></i><span><img src="rohan.jpg">€363</span></div>
+ </div>
+</div>
+
+<div class="tile gl" style="left:16px">
+ <div class="t">Owes you {{icon:hand-coins:14:#D8B9A6:1.6}}</div>
+ <div class="owe">
+  <div><img src="rohan.jpg">Rohan<b>€102</b></div>
+  <div><img src="amara.jpg">Amara<b>€45</b></div>
+ </div>
+</div>
+<div class="tile gl" style="left:203px">
+ <div class="t">Rent due {{icon:calendar:14:#D8B9A6:1.6}}</div>
+ <div class="v">4<small>days · Dec 5</small></div>
+ <div class="dots"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="n"></i><i></i><i></i><i></i></div>
+</div>
+
+<div class="sw gl">
+ <div class="go"><i>{{icon:arrow-right:20:#160F0D:2.2}}</i>Swipe to settle</div>
+ <div class="tx"><b>Rohan → you · €102</b><small>Instant, no fees</small></div>
+</div>
+
+<div class="nav gl" data-nav>
+ <div class="a">{{icon:house:22:#160F0D:1.8}}</div>
+ <div class="o">{{icon:receipt-text:22:#D8B9A6:1.6}}</div>
+ <div class="o">{{icon:plus:24:#D8B9A6:1.8}}</div>
+ <div class="o">{{icon:users:22:#D8B9A6:1.6}}</div>
+ <div class="o">{{icon:message-circle:22:#D8B9A6:1.6}}</div>
+</div>
+<div class="home"></div>
+</body></html>
