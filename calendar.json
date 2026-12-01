@@ -1388,11 +1388,11 @@
    "slot": "pm",
    "time_dhaka": "20:39",
    "type": "website",
-   "niche": "Finance: multi-currency neobank for freelancers",
-   "brand": "Nuvia",
-   "palette_hint": "navy + sky blue + cobalt, bright sky-blue photos",
+   "niche": "Fintech: fractional investing in luxury watches",
+   "brand": "Caliber",
+   "palette_hint": "black + ivory + dial blue",
    "status": "ready-pending-approval",
-   "design_dir": "designs/2026-12-01-pm-nuvia-neobank-website",
+   "design_dir": "designs/2026-12-01-pm-caliber-watch-invest-website",
    "image": null,
    "caption": null,
    "media_id": null,
@@ -1400,18 +1400,19 @@
    "ai": false,
    "originally": "2026-11-29-pm",
    "theme": "dark",
-   "slug": "nuvia-neobank-website",
+   "slug": "caliber-watch-invest-website",
    "images": [
-    "posts/2026-12/2026-12-01-pm-nuvia-neobank-website-1.jpg",
-    "posts/2026-12/2026-12-01-pm-nuvia-neobank-website-2.jpg",
-    "posts/2026-12/2026-12-01-pm-nuvia-neobank-website-3.jpg",
-    "posts/2026-12/2026-12-01-pm-nuvia-neobank-website-4.jpg",
-    "posts/2026-12/2026-12-01-pm-nuvia-neobank-website-5.jpg",
-    "posts/2026-12/2026-12-01-pm-nuvia-neobank-website-6.jpg",
-    "posts/2026-12/2026-12-01-pm-nuvia-neobank-website-7.jpg"
+    "posts/2026-12/2026-12-01-pm-caliber-watch-invest-website-1.jpg",
+    "posts/2026-12/2026-12-01-pm-caliber-watch-invest-website-2.jpg",
+    "posts/2026-12/2026-12-01-pm-caliber-watch-invest-website-3.jpg",
+    "posts/2026-12/2026-12-01-pm-caliber-watch-invest-website-4.jpg",
+    "posts/2026-12/2026-12-01-pm-caliber-watch-invest-website-5.jpg",
+    "posts/2026-12/2026-12-01-pm-caliber-watch-invest-website-6.jpg",
+    "posts/2026-12/2026-12-01-pm-caliber-watch-invest-website-7.jpg"
    ],
    "rejected_designs": [
-    "designs/2026-12-01-pm-stillwater-yoga-website (owner: niche rejected, 2026-12-01)"
+    "designs/2026-12-01-pm-stillwater-yoga-website (owner: niche rejected, 2026-12-01)",
+    "designs/2026-12-01-pm-nuvia-neobank-website (owner rejected niche + design, 2026-12-01 19:20)"
    ]
   },
   {
