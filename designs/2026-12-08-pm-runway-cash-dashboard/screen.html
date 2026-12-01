@@ -74,6 +74,20 @@ html,body{width:1440px;height:960px;overflow:hidden;font-family:'Urbanist';color
 .ev .a{font-size:22px;font-weight:600;letter-spacing:-.6px;margin-top:auto}
 .ev.hi{background:rgba(125,211,252,.12);border-color:rgba(125,211,252,.4)}
 .ev.hi .a{color:var(--ice2)}
+.tm{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px;height:224px}
+.col2{display:grid;grid-template-rows:3fr 2fr;gap:8px}
+.tb{border-radius:16px;padding:16px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.tb span{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600}
+.tb b{font-size:32px;font-weight:300;letter-spacing:-1.2px;margin-top:auto;line-height:36px}
+.tb small{font-size:12px;opacity:.7;margin-top:2px}
+.tb.a{background:linear-gradient(150deg,#BAE6FD,#7DD3FC 50%,#818CF8);color:#07090D}
+.tb.a b{font-size:48px;letter-spacing:-2px;line-height:52px}
+.tb.b{background:rgba(125,211,252,.14);border:1px solid rgba(125,211,252,.3)}
+.tb.c{background:rgba(99,102,241,.16);border:1px solid rgba(129,140,248,.3)}
+.tb.c b{font-size:24px;line-height:28px}
+.ln{position:absolute;right:16px;top:16px;display:flex;gap:4px;align-items:flex-end;height:40px}
+.ln i{width:6px;border-radius:2px;background:rgba(7,9,13,.35)}.ln i:last-child{background:#07090D}
+.int{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:13px;color:var(--t2)}.int b{color:#4ADE80}
 </style></head>
 <body>
 <div class="bg"><b style="left:40px;top:200px;width:560px;height:360px;background:rgba(99,102,241,.32)"></b><b style="left:360px;top:120px;width:360px;height:280px;background:rgba(125,211,252,.22)"></b><b style="left:1020px;top:520px;width:420px;height:320px;background:rgba(99,102,241,.2)"></b></div>
@@ -123,10 +137,13 @@ html,body{width:1440px;height:960px;overflow:hidden;font-family:'Urbanist';color
 
   <div class="card glass acc">
    <div class="ch"><div class="t">Where the cash sits</div><span class="pill">€12,400,000</span></div>
-   <div class="ac"><span class="ic">{{icon:landmark:18:#BAE6FD:2}}</span><div><b>Northbank · EUR</b><span>Operating account</span></div><div class="bar"><i style="width:50%"></i></div><div class="v">€6.20M<small>50%</small></div></div>
-   <div class="ac"><span class="ic">{{icon:landmark:18:#BAE6FD:2}}</span><div><b>Meridian · USD</b><span>$3.90M at 0.9442</span></div><div class="bar"><i style="width:30%"></i></div><div class="v">€3.68M<small>30%</small></div></div>
-   <div class="ac"><span class="ic">{{icon:receipt-euro:18:#BAE6FD:2}}</span><div><b>Treasury bills</b><span>3.1% yield · matures Mar</span></div><div class="bar"><i style="width:20%"></i></div><div class="v">€2.52M<small>20%</small></div></div>
-   <div class="ac"><span class="ic">{{icon:building-2:18:#BAE6FD:2}}</span><div><b>Interest this year</b><span>Paid monthly</span></div><div></div><div class="v" style="color:#4ADE80">+€71.6k<small>to Dec 8</small></div></div>
+   <div class="tm">
+    <div class="tb a"><span>{{icon:landmark:16:#07090D:2}}Northbank · EUR</span><b>€6.20M</b><small>50% · operating</small><div class="ln"><i style="height:62%"></i><i style="height:70%"></i><i style="height:58%"></i><i style="height:76%"></i><i style="height:66%"></i><i style="height:80%"></i><i style="height:72%"></i><i style="height:86%"></i></div></div>
+    <div class="col2">
+     <div class="tb b"><span>{{icon:landmark:16:#BAE6FD:2}}Meridian · USD</span><b>€3.68M</b><small>30% · $3.90M at 0.9442</small></div>
+     <div class="tb c"><span>{{icon:receipt-euro:16:#BAE6FD:2}}T-bills</span><b>€2.52M</b><small>20% · 3.1% · +€71.6k interest</small></div>
+    </div>
+   </div>
   </div>
 
   <div class="card glass out">
