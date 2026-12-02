@@ -1428,8 +1428,8 @@
    "niche": "Fintech: global payroll for contractors",
    "palette_hint": "black + signal orange, warm glow",
    "slug": "payloom-payroll-website",
-   "caption": null,
-   "status": "ready",
+   "caption": "Your contractor in Lagos shouldn't wait two weeks to find out what landed.\nFintech website UI design: global payroll landing page for remote contractors\n\nPayloom puts a live December payroll run right in the hero, so the product sells itself before the first scroll. Black and signal orange, the FX rate shown before you pay, and a giant wordmark to close.\n\nSave this for your next fintech landing page\nWhat would make you trust a payroll tool on first visit?\n\n#uidesign #webdesign #landingpage #fintech #payroll",
+   "status": "posted",
    "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)",
    "replaces": "Spotly",
    "format": "carousel-website",
@@ -1445,7 +1445,7 @@
     "posts/2026-12/2026-12-03-am-payloom-payroll-website-7.jpg"
    ],
    "image": null,
-   "media_id": null,
+   "media_id": "17995424237862493",
    "light_images": [
     "posts/2026-12/2026-12-02-am-halo-ring-app-1.jpg",
     "posts/2026-12/2026-12-02-am-halo-ring-app-2.jpg",
@@ -1458,7 +1458,8 @@
    "theme": "dark",
    "previous_plan": "Hartwell & Rao (Law firm)",
    "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening",
-   "moved_from": "2026-12-03-am"
+   "moved_from": "2026-12-03-am",
+   "posted_at": "2026-12-02T08:4x+06:00"
   },
   {
    "id": "2026-12-02-pm",
