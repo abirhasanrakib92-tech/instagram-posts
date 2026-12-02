@@ -1547,7 +1547,7 @@
    "palette_hint": "burgundy to black + cream, metallic",
    "slug": "aldermoor-private-bank-website",
    "caption": null,
-   "status": "ready",
+   "status": "skip",
    "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)",
    "replaces": "Closet",
    "format": "carousel-website",
@@ -1576,7 +1576,8 @@
    "theme": "dark",
    "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening",
    "previous_plan": "Rootline (Climate nonprofit)",
-   "moved_from": "2026-12-04-pm"
+   "moved_from": "2026-12-04-pm",
+   "skip_note": "Owner (2026-12-02 night): do not upload the Aldermoor website. Leave the 2026-12-03 pm slot empty. Scheduled runs must NOT post, redesign or replace this slot."
   },
   {
    "id": "2026-12-04-am",
