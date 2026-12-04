@@ -1685,7 +1685,7 @@
    "palette_hint": "charcoal green + sand + brick terracotta",
    "slug": "brickyard-property-website",
    "caption": null,
-   "status": "ready",
+   "status": "skip",
    "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)",
    "replaces": "Fade",
    "format": "carousel-website",
@@ -1714,7 +1714,8 @@
    "theme": "dark",
    "previous_plan": "Crumb & Co (Artisan bakery & café)",
    "plan_note": "7-day fintech plan from owner refs (Halo Lab, Nexux Lab, Korsa), 2026-12-01 evening",
-   "moved_from": "2026-12-06-am"
+   "moved_from": "2026-12-06-am",
+   "skip_note": "Owner (2026-12-05 ~01:40 Dhaka): do not upload the Brickyard website. Leave the 2026-12-05 am slot empty. Scheduled runs must NOT post, redesign or replace this slot."
   },
   {
    "id": "2026-12-05-pm",
