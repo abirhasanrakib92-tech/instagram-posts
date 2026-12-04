@@ -1,0 +1,380 @@
+{
+ "grades": {
+  "file": "layers/00-grades.png",
+  "bbox": [
+   0.0,
+   0.0,
+   1440.0,
+   960.0
+  ],
+  "glass": false
+ },
+ "nav": {
+  "file": "layers/01-nav.png",
+  "bbox": [
+   24.0,
+   24.0,
+   541.0,
+   82.0
+  ],
+  "glass": true,
+  "box": [
+   8,
+   8,
+   549,
+   90
+  ]
+ },
+ "topright": {
+  "file": "layers/02-topright.png",
+  "bbox": [
+   819.0,
+   24.0,
+   1416.0,
+   80.0
+  ],
+  "glass": true,
+  "box": [
+   803,
+   8,
+   629,
+   88
+  ]
+ },
+ "live": {
+  "file": "layers/03-live.png",
+  "bbox": [
+   24.0,
+   128.0,
+   299.0,
+   160.0
+  ],
+  "glass": true,
+  "box": [
+   8,
+   112,
+   307,
+   64
+  ]
+ },
+ "title": {
+  "file": "layers/04-title.png",
+  "bbox": [
+   28.0,
+   187.0,
+   491.0,
+   301.5
+  ],
+  "glass": false,
+  "box": [
+   12,
+   171,
+   495,
+   147
+  ]
+ },
+ "subtitle": {
+  "file": "layers/05-subtitle.png",
+  "bbox": [
+   24.5,
+   326.0,
+   478.0,
+   365.0
+  ],
+  "glass": false,
+  "box": [
+   8,
+   310,
+   486,
+   71
+  ]
+ },
+ "pass": {
+  "file": "layers/06-pass.png",
+  "bbox": [
+   24.0,
+   392.0,
+   424.0,
+   600.0
+  ],
+  "glass": true,
+  "box": [
+   8,
+   376,
+   432,
+   240
+  ]
+ },
+ "passfill": {
+  "file": "layers/07-passfill.png",
+  "bbox": [
+   39.0,
+   569.5,
+   256.0,
+   586.5
+  ],
+  "glass": false,
+  "box": [
+   23,
+   553,
+   249,
+   50
+  ]
+ },
+ "crane": {
+  "file": "layers/08-crane.png",
+  "bbox": [
+   24.0,
+   616.0,
+   440.0,
+   936.0
+  ],
+  "glass": true,
+  "box": [
+   8,
+   600,
+   448,
+   352
+  ]
+ },
+ "cranebars": {
+  "file": "layers/09-cranebars.png",
+  "bbox": [
+   66.0,
+   794.0,
+   399.0,
+   903.5
+  ],
+  "glass": false,
+  "box": [
+   50,
+   778,
+   365,
+   142
+  ]
+ },
+ "bubble": {
+  "file": "layers/10-bubble.png",
+  "bbox": [
+   330.0,
+   765.0,
+   370.0,
+   789.0
+  ],
+  "glass": false,
+  "box": [
+   314,
+   749,
+   72,
+   56
+  ]
+ },
+ "n334": {
+  "file": "layers/11-n334.png",
+  "bbox": [
+   46.5,
+   694.0,
+   134.5,
+   730.0
+  ],
+  "glass": false,
+  "box": [
+   30,
+   678,
+   121,
+   68
+  ]
+ },
+ "yard": {
+  "file": "layers/12-yard.png",
+  "bbox": [
+   456.0,
+   616.0,
+   712.0,
+   936.0
+  ],
+  "glass": true,
+  "box": [
+   440,
+   600,
+   288,
+   352
+  ]
+ },
+ "tiles": {
+  "file": "layers/13-tiles.png",
+  "bbox": [
+   496.0,
+   756.0,
+   688.0,
+   896.0
+  ],
+  "glass": false,
+  "box": [
+   480,
+   740,
+   224,
+   172
+  ]
+ },
+ "n78": {
+  "file": "layers/14-n78.png",
+  "bbox": [
+   476.5,
+   678.0,
+   560.5,
+   714.0
+  ],
+  "glass": false,
+  "box": [
+   460,
+   662,
+   117,
+   68
+  ]
+ },
+ "feed": {
+  "file": "layers/15-feed.png",
+  "bbox": [
+   1128.0,
+   104.0,
+   1416.0,
+   384.0
+  ],
+  "glass": true,
+  "box": [
+   1112,
+   88,
+   320,
+   312
+  ]
+ },
+ "pinpill": {
+  "file": "layers/16-pinpill.png",
+  "bbox": [
+   786.0,
+   296.0,
+   1028.0,
+   336.0
+  ],
+  "glass": true,
+  "box": [
+   770,
+   280,
+   274,
+   72
+  ]
+ },
+ "pinmark": {
+  "file": "layers/17-pinmark.png",
+  "bbox": [
+   1000.0,
+   336.0,
+   1024.0,
+   400.0
+  ],
+  "glass": false,
+  "box": [
+   984,
+   320,
+   56,
+   96
+  ]
+ },
+ "berth": {
+  "file": "layers/18-berth.png",
+  "bbox": [
+   728.0,
+   616.0,
+   1416.0,
+   792.0
+  ],
+  "glass": true,
+  "box": [
+   712,
+   600,
+   720,
+   208
+  ]
+ },
+ "ribbons": {
+  "file": "layers/19-ribbons.png",
+  "bbox": [
+   808.0,
+   692.0,
+   1396.0,
+   780.0
+  ],
+  "glass": false,
+  "box": [
+   792,
+   676,
+   620,
+   120
+  ]
+ },
+ "now": {
+  "file": "layers/20-now.png",
+  "bbox": [
+   914.0,
+   664.0,
+   962.0,
+   788.5
+  ],
+  "glass": false,
+  "box": [
+   898,
+   648,
+   80,
+   157
+  ]
+ },
+ "kpis": {
+  "file": "layers/21-kpis.png",
+  "bbox": [
+   728.0,
+   808.0,
+   1416.0,
+   936.0
+  ],
+  "glass": true,
+  "box": [
+   712,
+   792,
+   720,
+   160
+  ]
+ },
+ "segs": {
+  "file": "layers/22-segs.png",
+  "bbox": [
+   980.0,
+   900.0,
+   1104.0,
+   916.0
+  ],
+  "glass": false,
+  "box": [
+   964,
+   884,
+   156,
+   48
+  ]
+ },
+ "nkpi": {
+  "file": "layers/23-nkpi.png",
+  "bbox": [
+   749.0,
+   851.5,
+   1296.0,
+   880.5
+  ],
+  "glass": false,
+  "box": [
+   733,
+   835,
+   579,
+   62
+  ]
+ }
+}
