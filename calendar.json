@@ -1605,11 +1605,11 @@
    "niche": "Smart ring health tracking",
    "brand": "Halo",
    "palette_hint": "black + electric violet",
-   "status": "ready",
+   "status": "posted",
    "design_dir": "designs/2026-12-05-am-halo-ring-app",
    "image": null,
-   "caption": null,
-   "media_id": null,
+   "caption": "Your ring tracks a hundred signals. You only need one number at 7am.\nSmart ring app UI design: dark sleep and readiness tracker with a sleep-stage hypnogram\n\nHalo turns a whole night into one readiness score in dot-matrix type, then shows the three signals behind it (sleep, HRV, resting heart rate) and a hypnogram of every stage. Onyx glass, one electric violet, and nothing else competing for attention.\n\nSave this for your next health app project.\n\nWould you trust one score to tell you how hard to train today?\n\n#uxdesign #mobileappdesign #healthappdesign #wearabletech #smartring",
+   "media_id": "18117597958869007",
    "format": "carousel-app-v4",
    "ai": false,
    "originally": "2026-12-02-am",
@@ -1627,7 +1627,8 @@
    ],
    "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)",
    "light_design_dir": "posts/2026-12/2026-12-02-am-halo-ring-app-*.jpg (old light version)",
-   "moved_from": "2026-12-05-am"
+   "moved_from": "2026-12-05-am",
+   "posted_at": "2026-12-04T08:45+06:00"
   },
   {
    "id": "2026-12-04-pm",
