@@ -1629,7 +1629,12 @@
    "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)",
    "light_design_dir": "posts/2026-12/2026-12-02-am-halo-ring-app-*.jpg (old light version)",
    "moved_from": "2026-12-05-am",
-   "posted_at": "2026-12-04T08:45+06:00"
+   "posted_at": "2026-12-04T08:45+06:00",
+   "replied_comment_ids": [
+    "18081192665755315",
+    "18195957055406912",
+    "18655104838034958"
+   ]
   },
   {
    "id": "2026-12-04-pm",
