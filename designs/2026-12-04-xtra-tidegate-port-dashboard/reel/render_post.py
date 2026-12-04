@@ -6,7 +6,8 @@ import asyncio, json, sys, os, subprocess, threading, functools, http.server, so
 from playwright.async_api import async_playwright
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 W,H,FPS,DUR=1080,1350,30,16.5
-PX,PY,PW,PH=64,376,952,635  # screen area of the dashboard window in slide 1 (measured from carousel.py output)
+PX,PY,PW,PH=60,367,960,640  # dashboard screen inside the simple light frame (owner ref, 2026-12-04): 1440x960 at 2/3
+PAD=12
 meta=json.load(open('layers.json')); A=json.load(open('anim/anim.json'))
 
 def html():
@@ -21,8 +22,9 @@ def html():
   cx,cy,cw,ch=A['container']; px,py,pw,ph=A['plate']
   return f"""<!doctype html><html><head><meta charset=utf-8><link rel="stylesheet" href="fonts.css"><style>
 *{{margin:0;padding:0;box-sizing:border-box}}
-html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#EEEEEE url(post-frame.jpg) 0 0/{W}px {H}px no-repeat}}
-#port{{position:absolute;left:{PX}px;top:{PY}px;width:{PW}px;height:{PH}px;overflow:hidden;border-radius:0 0 18px 18px}}
+html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#EEEEEE url(post-frame-simple.png) 0 0/{W}px {H}px no-repeat}}
+#bezel{{position:absolute;left:{PX-PAD}px;top:{PY-PAD}px;width:{PW+2*PAD}px;height:{PH+2*PAD}px;border-radius:30px;background:linear-gradient(180deg,#FBFBFC,#F1F2F4);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.95),0 0 0 1px rgba(20,24,40,.07),0 30px 60px -30px rgba(20,24,40,.28),0 10px 24px -14px rgba(20,24,40,.12)}}
+#port{{position:absolute;left:{PX}px;top:{PY}px;width:{PW}px;height:{PH}px;overflow:hidden;border-radius:18px;box-shadow:0 0 0 1px rgba(20,24,40,.08)}}
 #cam{{position:absolute;left:0;top:0;width:1440px;height:960px;transform-origin:0 0}}
 #shadow{{position:absolute;inset:0;border-radius:24px;box-shadow:0 0 0 1px rgba(10,13,36,.06),0 40px 80px -24px rgba(10,13,36,.28),0 12px 24px -12px rgba(10,13,36,.16)}}
 #dash{{position:absolute;inset:0;overflow:hidden;background:#0A0D24}}
@@ -39,7 +41,7 @@ html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#EEEEEE url(post-
 #rip{{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:2px solid #62E6FF;opacity:0}}
 #veil{{position:absolute;inset:0;background:#FAFAFA}}
 </style></head><body>
-<div id="port"><div id="cam"><div id="dash">
+<div id="bezel"></div><div id="port"><div id="cam"><div id="dash">
  <img src="photo@2x.jpg"><img id="plate" src="anim/plate.png"><img id="box" src="anim/container.png">
  <div id="water">{water}</div>{lights}
  <img src="{meta['grades']['file']}">
