@@ -1788,6 +1788,7 @@
    "image": null,
    "caption": "A café owner doesn't need 40 charts. She needs to know when the money lands.\nPayments dashboard UI design: merchant sales, payouts and payment methods in dark mode\n\nTillr gives a three-store coffee shop one screen for the day: gross volume in dot-matrix type, a dot-column chart where only the lunch rush lights up, a waffle grid for card vs phone wallet, and a live countdown to the next payout. One orange, everything else grey.\n\nSave this for your next fintech dashboard.\n\nWhat would you want to see first when you open your payments app in the morning?\n\n#uidesign #dashboarddesign #darkui #fintechdesign #payments",
    "media_id": "18128831972487715",
+   "replied_comment_ids": ["17933173953182760", "18437442223151400"],
    "format": "carousel-dashboard",
    "ai": false,
    "originally": "2026-12-04-am",
