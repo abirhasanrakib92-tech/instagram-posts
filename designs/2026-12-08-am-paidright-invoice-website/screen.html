@@ -1,0 +1,280 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+:root{--bg:#07080B;--s1:#0F1116;--s2:#171A21;--t1:#F2F4FA;--t2:rgba(242,244,250,.7);--t3:rgba(242,244,250,.44);--ac:#5B8CFF;--ac2:#B9CCFF;--line:rgba(242,244,250,.1);--red:#FF6B6B}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1440px;background:var(--bg);color:var(--t1);font-family:'Inter Tight';-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
+.frame{width:1360px;margin:0 auto}
+.it{font-family:'Instrument Serif';font-style:italic;font-weight:400;color:var(--ac2);letter-spacing:-.01em}
+.mono{font-family:'JetBrains Mono';letter-spacing:0}
+.lab{font-family:'JetBrains Mono';font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--t3);display:flex;align-items:center;gap:12px}
+.lab i{width:8px;height:8px;background:var(--ac);border-radius:2px;box-shadow:0 0 12px var(--ac)}
+.btn{display:inline-flex;align-items:center;gap:8px;height:56px;padding:0 28px;border-radius:16px;font-size:16px;font-weight:600}
+.btn.a{background:var(--ac);color:#050814}.btn.w{background:var(--t1);color:var(--bg)}.btn.o{border:1px solid rgba(242,244,250,.24);color:var(--t1)}
+.av{border-radius:50%;background-size:cover;background-position:center 30%;flex:none}
+nav{height:96px;display:flex;align-items:center;gap:48px}
+.logo{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:600;letter-spacing:-.8px}
+.logo i{width:36px;height:36px;border-radius:12px 12px 12px 4px;background:var(--ac);display:grid;place-items:center}
+nav ul{display:flex;gap:32px;list-style:none;font-size:15px;color:var(--t2)}
+nav ul li:first-child{color:var(--t1)}
+nav .r{margin-left:auto;display:flex;gap:8px;align-items:center}nav .btn{height:44px;font-size:14px;padding:0 20px;border-radius:12px}
+nav .st{font-size:13px;color:var(--t2);display:flex;align-items:center;gap:8px;margin-right:16px}
+nav .st b{width:8px;height:8px;border-radius:50%;background:#4ADE80;box-shadow:0 0 8px #4ADE80}
+/* hero */
+.hh{display:grid;grid-template-columns:1fr 400px;gap:56px;align-items:end;padding-top:64px}
+.hh h1{font-size:120px;line-height:112px;font-weight:500;letter-spacing:-6px}
+.hh h1 .it{font-size:128px;letter-spacing:-2px}
+.hh p{font-size:20px;line-height:32px;color:var(--t2)}
+.hh .cta{display:flex;gap:12px;margin-top:32px}
+.ph{position:relative;height:720px;border-radius:32px;margin-top:56px;background:url(studio.jpg) center 42%/cover;overflow:hidden}
+.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,8,11,.28),rgba(7,8,11,0) 50%)}
+.tk{position:absolute;left:48px;top:48px;width:440px;border-radius:28px;background:rgba(10,12,18,.62);backdrop-filter:blur(28px) saturate(140%);-webkit-backdrop-filter:blur(28px) saturate(140%);border:1px solid rgba(255,255,255,.18);padding:28px;z-index:2;
+ -webkit-mask:radial-gradient(circle 14px at 0 196px,#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 196px,#0000 97%,#000) right/51% 100% no-repeat}
+.tk .top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--t2)}
+.tk .top b{font-family:'JetBrains Mono';font-weight:500;color:var(--t1)}
+.tk .rt{display:flex;align-items:center;gap:12px;margin-top:20px}
+.tk .rt div{flex:1}.tk .rt small{display:block;font-size:12px;color:var(--t3);font-family:'JetBrains Mono';text-transform:uppercase;letter-spacing:.06em}
+.tk .rt span{font-size:18px;font-weight:600;display:block;margin-top:4px}
+.tk .rt .ar{flex:none;width:40px;height:40px;border-radius:50%;border:1px dashed rgba(255,255,255,.3);display:grid;place-items:center}
+.tk .amt{font-size:56px;font-weight:300;letter-spacing:-2.4px;line-height:56px;margin-top:20px}
+.tk .amt small{font-size:20px;letter-spacing:0;color:var(--t3);margin-left:8px}
+.tk .cut{border-top:2px dashed rgba(255,255,255,.2);margin:24px -28px 0}
+.tk .rw{display:flex;justify-content:space-between;align-items:center;height:44px;font-size:14px;color:var(--t2)}
+.tk .rw:first-of-type{margin-top:12px}
+.tk .rw b{color:var(--t1);font-weight:600}
+.tk .rw b.ac{color:var(--ac2);font-size:20px}
+.pill{height:28px;padding:0 12px;border-radius:999px;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:6px}
+.tk .go{display:flex;align-items:center;justify-content:space-between;height:56px;border-radius:16px;background:var(--ac);color:#050814;padding:0 8px 0 20px;font-weight:600;font-size:15px;margin-top:16px}
+.tk .go i{width:40px;height:40px;border-radius:12px;background:#050814;display:grid;place-items:center}
+.paid{position:absolute;right:48px;top:48px;z-index:2;display:flex;align-items:center;gap:12px;height:64px;padding:0 24px 0 8px;border-radius:32px;background:rgba(255,255,255,.86);backdrop-filter:blur(20px);color:#07080B;font-size:15px;font-weight:600;box-shadow:0 16px 40px rgba(0,0,0,.18)}
+.paid i{width:48px;height:48px;border-radius:50%;background:#16A34A;display:grid;place-items:center}
+.paid small{display:block;font-size:12px;font-weight:500;color:rgba(7,8,11,.56)}
+.scr{position:absolute;right:48px;bottom:48px;z-index:2;width:400px;border-radius:24px;padding:24px;background:rgba(10,12,18,.62);backdrop-filter:blur(28px);-webkit-backdrop-filter:blur(28px);border:1px solid rgba(255,255,255,.18)}
+.scr .h{display:flex;justify-content:space-between;font-size:13px;color:var(--t2)}
+.scr .h b{color:var(--t1)}
+.bars{display:flex;gap:4px;margin-top:16px;height:12px}
+.bars span{flex:1;border-radius:3px;background:rgba(255,255,255,.14)}
+.bars span.on{background:var(--ac);box-shadow:0 0 12px rgba(91,140,255,.7)}
+.scr .ft{display:flex;justify-content:space-between;margin-top:12px;font-size:12px;color:var(--t3);font-family:'JetBrains Mono'}
+/* strip */
+.strip{display:flex;align-items:center;gap:48px;height:120px;border-bottom:1px solid var(--line)}
+.strip .lab{flex:none}
+.strip .ls{flex:1;display:flex;justify-content:space-between;font-size:22px;font-weight:600;letter-spacing:-.6px;color:var(--t3)}
+.strip .ls span:nth-child(2n){font-family:'Instrument Serif';font-style:italic;font-weight:400;font-size:26px;letter-spacing:0}
+/* gap */
+.sec{margin-top:144px}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:56px}
+.sh h2{font-size:80px;line-height:80px;font-weight:500;letter-spacing:-4px;margin-top:24px}
+.sh p{max-width:400px;font-size:17px;line-height:28px;color:var(--t2)}
+.chart{margin-top:56px;border-radius:32px;background:var(--s1);border:1px solid var(--line);padding:32px 32px 24px}
+.lg{display:flex;gap:32px;align-items:center;font-size:14px;color:var(--t2)}
+.lg span{display:flex;align-items:center;gap:8px}
+.lg i{width:24px;height:3px;border-radius:2px}
+.lg .r{margin-left:auto;display:flex;gap:16px}
+.lg .r div{border-radius:16px;background:var(--s2);padding:12px 20px}
+.lg .r small{display:block;font-size:12px;color:var(--t3)}
+.lg .r b{font-size:24px;font-weight:500;letter-spacing:-.8px}
+svg text{font-family:'JetBrains Mono';font-size:12px;fill:rgba(242,244,250,.44)}
+/* calc + steps */
+.cs{display:grid;grid-template-columns:560px 1fr;gap:16px;margin-top:56px}
+.calc{border-radius:32px;background:var(--ac);color:#050814;padding:40px;position:relative;overflow:hidden}
+.calc:before{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:rgba(255,255,255,.24);filter:blur(40px)}
+.calc>*{position:relative}
+.calc h3{font-size:28px;font-weight:600;letter-spacing:-1px}
+.calc .q{font-size:15px;color:rgba(5,8,20,.64);margin-top:8px}
+.calc .inp{margin-top:32px;height:80px;border-radius:20px;background:rgba(5,8,20,.9);color:var(--t1);display:flex;align-items:center;justify-content:space-between;padding:0 24px;font-size:40px;font-weight:300;letter-spacing:-1.6px}
+.calc .inp small{font-size:14px;letter-spacing:0;color:var(--t3);font-family:'JetBrains Mono'}
+.sl{position:relative;height:40px;margin-top:20px}
+.sl:before{content:"";position:absolute;left:0;right:0;top:18px;height:4px;border-radius:2px;background:rgba(5,8,20,.2)}
+.sl:after{content:"";position:absolute;left:0;width:44%;top:18px;height:4px;border-radius:2px;background:#050814}
+.sl i{position:absolute;left:calc(44% - 16px);top:4px;width:32px;height:32px;border-radius:50%;background:#fff;border:6px solid #050814}
+.sl+.tk2{display:flex;justify-content:space-between;font-size:12px;font-family:'JetBrains Mono';color:rgba(5,8,20,.56)}
+.calc .out{margin-top:28px;border-top:1px solid rgba(5,8,20,.16)}
+.calc .out div{display:flex;justify-content:space-between;align-items:center;height:52px;border-bottom:1px solid rgba(5,8,20,.16);font-size:16px}
+.calc .out b{font-weight:600}
+.calc .big{display:flex;justify-content:space-between;align-items:flex-end;margin-top:24px}
+.calc .big span{font-size:14px;font-weight:500;max-width:200px;line-height:20px}
+.calc .big b{font-size:72px;font-weight:300;letter-spacing:-3.6px;line-height:72px}
+.steps{display:grid;grid-template-rows:repeat(3,1fr);gap:16px}
+.stp{border-radius:28px;background:var(--s1);border:1px solid var(--line);padding:28px 32px;display:grid;grid-template-columns:96px 1fr 280px;gap:24px;align-items:center}
+.stp .n{font-family:'JetBrains Mono';font-size:48px;font-weight:300;color:var(--t3);letter-spacing:-2px}
+.stp.on{background:var(--s2);border-color:rgba(91,140,255,.4)}
+.stp.on .n{color:var(--ac)}
+.stp h4{font-size:24px;font-weight:600;letter-spacing:-.8px}
+.stp p{font-size:15px;line-height:24px;color:var(--t2);margin-top:8px}
+.mini{height:96px;border-radius:16px;background:var(--bg);border:1px solid var(--line);padding:16px;display:flex;flex-direction:column;justify-content:space-between;font-size:13px}
+.mini .r1{display:flex;justify-content:space-between;align-items:center;color:var(--t2)}
+.mini .r1 b{color:var(--t1);font-weight:600}
+/* story */
+.story{display:grid;grid-template-columns:520px 1fr;gap:72px;align-items:center}
+.arch{height:680px;border-radius:260px 260px 32px 32px;background:url(founder.jpg) center 24%/cover;position:relative}
+.arch .tag{position:absolute;left:24px;bottom:24px;right:24px;border-radius:20px;padding:20px 24px;background:rgba(10,12,18,.6);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid rgba(255,255,255,.18);display:flex;justify-content:space-between;align-items:center}
+.arch .tag b{display:block;font-size:18px}.arch .tag span{font-size:14px;color:var(--t2)}
+.story blockquote{font-size:56px;line-height:64px;font-weight:400;letter-spacing:-2.4px;margin-top:24px}
+.story blockquote em{font-style:normal;color:var(--t3)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:1px solid var(--line)}
+.nums div{padding:28px 24px 0 0}
+.nums div+div{padding-left:24px;border-left:1px solid var(--line)}
+.nums b{display:block;font-size:56px;font-weight:300;letter-spacing:-2.4px;line-height:56px}
+.nums span{display:block;font-size:14px;color:var(--t3);margin-top:8px;line-height:20px}
+/* compare */
+.tbl{margin-top:56px;border-radius:32px;border:1px solid var(--line);overflow:hidden}
+.tr{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;align-items:center;min-height:80px;border-top:1px solid var(--line)}
+.tr:first-child{border-top:0}
+.tr>div{padding:0 32px;font-size:17px;color:var(--t2);height:100%;display:flex;align-items:center;gap:12px}
+.tr>div:first-child{color:var(--t1);font-weight:500}
+.tr>div.pr{background:rgba(91,140,255,.08);color:var(--t1);font-weight:600;border-left:1px solid rgba(91,140,255,.32);border-right:1px solid rgba(91,140,255,.32)}
+.tr.hd{min-height:120px;background:var(--s1)}
+.tr.hd>div{font-size:22px;font-weight:600;color:var(--t1);letter-spacing:-.6px;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px}
+.tr.hd>div small{font-size:13px;font-weight:400;color:var(--t3);letter-spacing:0}
+.tr.hd>div.pr{background:var(--ac);color:#050814;border:0}
+.tr.hd>div.pr small{color:rgba(5,8,20,.64)}
+.tr:last-child>div.pr{background:rgba(91,140,255,.08)}
+.ok{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;flex:none}
+.fine{font-size:13px;color:var(--t3);margin-top:16px}
+/* footer */
+.cband{margin-top:144px;border-radius:32px;background:var(--ac);color:#050814;display:grid;grid-template-columns:1fr auto;align-items:center;gap:48px;padding:64px}
+.cband h2{font-size:80px;line-height:80px;font-weight:500;letter-spacing:-4px}
+.cband h2 .it{color:#050814}
+.cband p{font-size:17px;line-height:28px;color:rgba(5,8,20,.68);margin-top:20px;max-width:560px}
+.cband .btn{height:64px;font-size:17px;padding:0 32px}
+.foot{margin-top:16px;margin-bottom:40px;border-radius:32px;overflow:hidden;background:var(--s1);border:1px solid var(--line);position:relative}
+.fl{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;padding:64px 56px 0;font-size:15px;color:var(--t2)}
+.fl h6{font-family:'JetBrains Mono';font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--t3);margin-bottom:16px}
+.fl li{list-style:none;line-height:36px}
+.nl{display:flex;height:56px;border-radius:16px;background:var(--s2);border:1px solid var(--line);align-items:center;padding:0 6px 0 20px;margin-top:24px;max-width:400px;color:var(--t3);font-size:15px}
+.nl b{margin-left:auto;height:44px;padding:0 20px;border-radius:12px;background:var(--t1);color:var(--bg);display:flex;align-items:center;font-size:14px}
+.wmb{position:relative;margin-top:56px;padding:0 24px}
+.wm{position:absolute;left:0;right:0;bottom:-8px;text-align:center;font-size:288px;font-weight:600;letter-spacing:-.07em;line-height:.8;color:#fff;mix-blend-mode:overlay;opacity:.96}
+.wm2{text-align:center;font-size:316px;font-weight:600;letter-spacing:-.07em;line-height:280px;padding-bottom:16px;color:transparent;background:url(founder.jpg) center 40%/100% auto;-webkit-background-clip:text;background-clip:text}
+.fb{display:flex;justify-content:space-between;padding:24px 56px;font-size:12px;color:var(--t3);font-family:'JetBrains Mono'}
+</style></head>
+<body>
+<div class="frame">
+ <nav>
+  <div class="logo"><i>{{icon:zap:18:#050814:2.4}}</i>paidright</div>
+  <ul><li>How it works</li><li>Pricing</li><li>For agencies</li><li>Security</li></ul>
+  <div class="r"><span class="st"><b></b>€4.2M advanced this week</span><a class="btn o">Log in</a><a class="btn w">Get an offer</a></div>
+ </nav>
+
+ <section class="hh">
+  <h1>Invoice today.<br><span class="it">Get paid today.</span></h1>
+  <div><p>Paidright advances up to 90% of any client invoice in minutes. Your client still pays on day 60. You stop waiting for it.</p>
+   <div class="cta"><a class="btn a">See what you'd get{{icon:arrow-right:18:#050814:2.2}}</a><a class="btn o">How it works</a></div></div>
+ </section>
+
+ <section class="ph">
+  <div class="tk">
+   <div class="top"><b>INV-2291</b><span class="pill" style="background:rgba(91,140,255,.18);color:var(--ac2)">{{icon:sparkles:12:#B9CCFF:2.4}}Approved by AI</span></div>
+   <div class="rt"><div><small>From</small><span>Northbeam Studio</span></div><div class="ar">{{icon:arrow-right:16:#F2F4FA:2}}</div><div style="text-align:right"><small>Billed to</small><span>Halden Foods</span></div></div>
+   <div class="amt">€18,400<small>Net 60 · due Feb 6</small></div>
+   <div class="cut"></div>
+   <div class="rw"><span>Advance (90%)</span><b class="ac">€16,560.00</b></div>
+   <div class="rw"><span>Flat fee (1.6%)</span><b>€294.40</b></div>
+   <div class="rw"><span>Rest, when Halden pays</span><b>€1,545.60</b></div>
+   <div class="go">Send €16,560 to my account<i>{{icon:arrow-up-right:18:#5B8CFF:2.4}}</i></div>
+  </div>
+  <div class="paid"><i>{{icon:check:24:#fff:3}}</i><div>Money in your account<small>4 min after upload · Dec 8, 09:14</small></div></div>
+  <div class="scr"><div class="h"><span>Halden Foods pays on time</span><b>96%</b></div>
+   <div class="bars"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span></div>
+   <div class="ft"><span>Last 12 invoices</span><span>avg 3 days early</span></div></div>
+ </section>
+
+ <section class="strip">
+  <div class="lab"><i></i>Trusted by 2,140 small agencies</div>
+  <div class="ls"><span>Northbeam</span><span>Field &amp; Fold</span><span>Studio Oro</span><span>Lowtide</span><span>Kettlehaus</span><span>Arcwise</span></div>
+ </section>
+
+ <section class="sec">
+  <div class="sh"><div><div class="lab"><i></i>The cash gap</div><h2>Your client takes 60 days.<br><span class="it">Payroll doesn't wait.</span></h2></div><p>One €18,400 invoice, one payroll run on day 25. The same agency with and without Paidright.</p></div>
+  <div class="chart">
+   <div class="lg"><span><i style="background:var(--ac);box-shadow:0 0 8px var(--ac)"></i>With Paidright</span><span><i style="background:rgba(242,244,250,.4)"></i>Waiting for the client</span>
+    <div class="r"><div><small>Days overdrawn</small><b style="color:var(--red)">33 → 0</b></div><div><small>Lowest balance</small><b>€12,160</b></div></div></div>
+   <svg width="1296" height="368" viewBox="0 0 1296 368" style="display:block;margin-top:24px">
+    <defs><filter id="gl" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+     <linearGradient id="fa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B8CFF" stop-opacity=".28"/><stop offset="1" stop-color="#5B8CFF" stop-opacity="0"/></linearGradient></defs>
+    <g stroke="rgba(242,244,250,.08)"><line x1="56" x2="1280" y1="97" y2="97"/><line x1="56" x2="1280" y1="189" y2="189"/></g>
+    <line x1="56" x2="1280" y1="281" y2="281" stroke="rgba(242,244,250,.24)"/>
+    <text x="0" y="101">€20k</text><text x="0" y="193">€10k</text><text x="0" y="285">€0</text>
+    <rect x="566" y="281" width="673" height="40" fill="rgba(255,107,107,.14)"/>
+    <text x="902" y="306" text-anchor="middle" style="fill:#FF8A8A">33 days overdrawn · −€4,400</text>
+    <line x1="566" x2="566" y1="24" y2="336" stroke="rgba(242,244,250,.24)" stroke-dasharray="4 4"/>
+    <line x1="1239" x2="1239" y1="24" y2="336" stroke="rgba(242,244,250,.24)" stroke-dasharray="4 4"/>
+    <text x="576" y="236">Payroll · −€14,200</text><text x="1229" y="236" text-anchor="end">Halden pays · day 58</text>
+    <path d="M56,191 L566,191 L566,321 L1239,321 L1239,153 L1280,153" fill="none" stroke="rgba(242,244,250,.4)" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M56,191 L56,39 L566,39 L566,169 L1239,169 L1239,155 L1280,155 L1280,281 L56,281Z" fill="url(#fa)"/>
+    <path d="M56,191 L56,39 L566,39 L566,169 L1239,169 L1239,155 L1280,155" fill="none" stroke="#5B8CFF" stroke-width="6" filter="url(#gl)" opacity=".7"/>
+    <path d="M56,191 L56,39 L566,39 L566,169 L1239,169 L1239,155 L1280,155" fill="none" stroke="#8DB0FF" stroke-width="3"/>
+    <circle cx="56" cy="39" r="8" fill="#fff" stroke="#5B8CFF" stroke-width="4"/>
+    <g transform="translate(80,4)"><rect width="200" height="36" rx="18" fill="#F2F4FA"/><text x="100" y="23" text-anchor="middle" style="fill:#07080B;font-weight:600;font-family:'Inter Tight';font-size:14px">+€16,560 in 4 minutes</text></g>
+    <g style="font-size:12px"><text x="56" y="360" text-anchor="middle">Day 0</text><text x="362" y="360" text-anchor="middle">Day 15</text><text x="668" y="360" text-anchor="middle">Day 30</text><text x="974" y="360" text-anchor="middle">Day 45</text><text x="1280" y="360" text-anchor="end">Day 60</text></g>
+   </svg>
+  </div>
+ </section>
+
+ <section class="sec">
+  <div class="sh"><div><div class="lab"><i></i>How it works</div><h2>Three steps.<br><span class="it">About four minutes.</span></h2></div><p>No calls, no paperwork, no personal guarantee. We look at your client, not your credit score.</p></div>
+  <div class="cs">
+   <div class="calc">
+    <h3>What would you get?</h3><div class="q">Drag to your invoice amount.</div>
+    <div class="inp">€18,400<small>NET 60</small></div>
+    <div class="sl"><i></i></div>
+    <div class="tk2"><span>€2,000</span><span>€40,000</span></div>
+    <div class="out"><div><span>Advance today (90%)</span><b>€16,560.00</b></div><div><span>Flat fee, all in</span><b>€294.40</b></div><div><span>Paid to you on day 58</span><b>€1,545.60</b></div></div>
+    <div class="big"><span>In your account<br>by 09:20 today</span><b>€16,560</b></div>
+   </div>
+   <div class="steps">
+    <div class="stp"><div class="n">01</div><div><h4>Upload the invoice</h4><p>Drop the PDF or connect Xero or QuickBooks. We read client, amount and terms.</p></div>
+     <div class="mini"><div class="r1"><span>{{icon:file-text:16:#B9CCFF:2}}&nbsp; INV-2291.pdf</span><b>€18,400</b></div><div class="r1"><span>Read in 0.6s</span><span class="pill" style="background:rgba(74,222,128,.16);color:#4ADE80;height:24px">Matched</span></div></div></div>
+    <div class="stp on"><div class="n">02</div><div><h4>Get an offer in seconds</h4><p>Our model checks 4 years of your client's payments. One flat fee, shown upfront.</p></div>
+     <div class="mini"><div class="r1"><span>Client risk</span><b style="color:var(--ac2)">Low · A2</b></div><div class="bars" style="margin:0;height:8px"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span><span></span></div></div></div>
+    <div class="stp"><div class="n">03</div><div><h4>Get paid, keep the client</h4><p>Money lands the same day. Your client pays you as usual, nothing changes on their side.</p></div>
+     <div class="mini"><div class="r1"><span>{{icon:landmark:16:#B9CCFF:2}}&nbsp; Arc Bank ···· 4410</span></div><div class="r1"><span>Received</span><b>+€16,560.00</b></div></div></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec story">
+  <div class="arch"><div class="tag"><div><b>Lena Okafor</b><span>Founder, Northbeam Studio · 14 people</span></div><div class="av" style="width:48px;height:48px;background:var(--ac);display:grid;place-items:center">{{icon:quote:20:#050814:2.4}}</div></div></div>
+  <div>
+   <div class="lab"><i></i>From an agency like yours</div>
+   <blockquote>“We won our biggest client and nearly missed payroll because of it. <em>Now a 60-day invoice is just</em> <span class="it">a Tuesday.</span>”</blockquote>
+   <div class="nums">
+    <div><b>€212k</b><span>advanced to Northbeam in 2026</span></div>
+    <div><b>1.6%</b><span>average fee per invoice</span></div>
+    <div><b>0</b><span>clients who noticed</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec">
+  <div class="sh"><div><div class="lab"><i></i>Compare</div><h2>Cheaper than waiting.<br><span class="it">Faster than a bank.</span></h2></div><p>The same €18,400 invoice, paid 60 days later. What each option really costs you.</p></div>
+  <div class="tbl">
+   <div class="tr hd"><div>On one €18,400 invoice</div><div class="pr">Paidright<small>Invoice advance</small></div><div>Bank overdraft<small>12% APR</small></div><div>Factoring<small>Traditional, 4%</small></div></div>
+   <div class="tr"><div>Money in your account</div><div class="pr">{{icon:zap:18:#5B8CFF:2.2}}4 minutes</div><div>2–3 weeks to set up</div><div>5–10 days</div></div>
+   <div class="tr"><div>Cost for 60 days</div><div class="pr">€294.40</div><div>€363.00</div><div>€736.00</div></div>
+   <div class="tr"><div>Your client is contacted</div><div class="pr"><span class="ok" style="background:rgba(74,222,128,.16)">{{icon:check:14:#4ADE80:3}}</span>Never</div><div>No</div><div><span class="ok" style="background:rgba(255,107,107,.16)">{{icon:x:14:#FF6B6B:3}}</span>Yes, they pay the factor</div></div>
+   <div class="tr"><div>Personal guarantee</div><div class="pr"><span class="ok" style="background:rgba(74,222,128,.16)">{{icon:check:14:#4ADE80:3}}</span>Not needed</div><div><span class="ok" style="background:rgba(255,107,107,.16)">{{icon:x:14:#FF6B6B:3}}</span>Required</div><div>Often</div></div>
+   <div class="tr"><div>Minimum contract</div><div class="pr">None, per invoice</div><div>12 months</div><div>12 months</div></div>
+  </div>
+  <div class="fine">Overdraft cost: €18,400 × 12% × 60/365. Factoring at a 4% discount. Paidright fee depends on your client's payment record, from 0.9% to 2.4%.</div>
+ </section>
+
+ <section class="cband">
+  <div><h2>Stop financing <span class="it">your clients.</span></h2><p>Upload one invoice and see your offer. It takes a minute and doesn't touch your credit score.</p></div>
+  <a class="btn w">Get an offer{{icon:arrow-right:20:#07080B:2.2}}</a>
+ </section>
+
+ <footer class="foot">
+  <div class="fl">
+   <div><div class="logo"><i>{{icon:zap:18:#050814:2.4}}</i>paidright</div><div class="nl">Your work email<b>Subscribe</b></div></div>
+   <div><h6>Product</h6><ul><li>Invoice advance</li><li>Offer calculator</li><li>Integrations</li><li>Pricing</li></ul></div>
+   <div><h6>Company</h6><ul><li>About</li><li>Careers</li><li>Security</li><li>Press</li></ul></div>
+   <div><h6>Help</h6><ul><li>Guides</li><li>FAQ</li><li>Status</li><li>Contact</li></ul></div>
+  </div>
+  <div class="wmb"><div class="wm2">paidright</div></div>
+  <div class="fb"><span>© 2026 Paidright Finance Ltd. Advances are subject to approval.</span><span>Privacy · Terms · Cookies</span></div>
+ </footer>
+</div>
+</body></html>

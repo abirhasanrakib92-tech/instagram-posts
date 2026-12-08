@@ -1912,15 +1912,27 @@
    "niche": "Fintech: AI invoice financing for small agencies",
    "brand": "Paidright",
    "palette_hint": "black + one bright accent, bright photos",
-   "status": "planned",
-   "design_dir": null,
+   "status": "ready-pending-approval",
+   "design_dir": "designs/2026-12-08-am-paidright-invoice-website",
    "image": null,
-   "images": null,
-   "caption": null,
+   "images": [
+    "posts/2026-12/2026-12-08-am-paidright-invoice-website-1.jpg",
+    "posts/2026-12/2026-12-08-am-paidright-invoice-website-2.jpg",
+    "posts/2026-12/2026-12-08-am-paidright-invoice-website-3.jpg",
+    "posts/2026-12/2026-12-08-am-paidright-invoice-website-4.jpg",
+    "posts/2026-12/2026-12-08-am-paidright-invoice-website-5.jpg",
+    "posts/2026-12/2026-12-08-am-paidright-invoice-website-6.jpg",
+    "posts/2026-12/2026-12-08-am-paidright-invoice-website-7.jpg",
+    "posts/2026-12/2026-12-08-am-paidright-invoice-website-8.jpg"
+   ],
+   "caption": "Your client pays in 60 days. Your payroll runs in 25.\nFintech website UI design: AI invoice financing for small agencies\n\nDark landing page for Paidright, an invoice advance product. The hero is a notched invoice ticket over a bright studio photo, and the cash-gap chart shows the same agency with and without the advance, down to the 33 days it would sit overdrawn.\n\nSave this for your next fintech landing page.\nWould you trust a site like this with a €18,400 invoice?\n\n#uidesign #webdesign #landingpage #fintechdesign #fintech",
    "media_id": null,
    "format": "carousel-website",
    "theme": "dark",
-   "plan_note": "added 2026-12-01 to keep app/dashboard/website rotation after Caliber was skipped; needs owner approval"
+   "plan_note": "added 2026-12-01 to keep app/dashboard/website rotation after Caliber was skipped; needs owner approval",
+   "slug": "paidright-invoice-website",
+   "palette_used": "near-black #07080B + electric blue #5B8CFF + ice #B9CCFF, bright studio photos",
+   "approval_note": "Designed 2026-12-08 am run. New dark website: needs owner \"final\" before posting (PLAYBOOK). Windsor Instagram account was inactive (password_changed) at 08:40 Dhaka, so nothing could be published anyway."
   },
   {
    "id": "2026-12-08-pm",
