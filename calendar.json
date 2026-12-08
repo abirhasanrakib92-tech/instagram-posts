@@ -1977,16 +1977,23 @@
    "niche": "Water utility network monitoring",
    "brand": "Aquanet",
    "palette_hint": "deep cyan + coral",
-   "status": "planned",
-   "design_dir": null,
+   "status": "ready-pending-approval",
+   "design_dir": "designs/2026-12-09-am-aquanet-water-network-dashboard",
    "image": null,
-   "caption": null,
+   "caption": "17.5% of the water a city pumps never reaches a bill.\nWater utility dashboard UI design: network monitoring, leak detection and non-revenue water\nThe water balance is a waterfall from system input down to real losses, so the one lit bar is the leak budget. District metered areas sit on a tile map ranked by night flow, and the crew list ends in a single dispatch button.\nSave this for your next utility or IoT dashboard project.\nWhich number would you want first at 6am: reservoir levels or night flow?\n\n#uiux #dashboarddesign #dashboardui #smartwater #iotdashboard",
    "media_id": null,
    "format": "carousel-dashboard",
    "ai": true,
    "originally": "2026-12-07-am",
    "theme": "dark",
-   "moved_from": "2026-12-10-am"
+   "moved_from": "2026-12-10-am",
+   "slug": "aquanet-water-network-dashboard",
+   "images": [
+    "posts/2026-12/2026-12-09-am-aquanet-water-network-dashboard-1.jpg",
+    "posts/2026-12/2026-12-09-am-aquanet-water-network-dashboard-2.jpg",
+    "posts/2026-12/2026-12-09-am-aquanet-water-network-dashboard-3.jpg",
+    "posts/2026-12/2026-12-09-am-aquanet-water-network-dashboard-4.jpg"
+   ]
   },
   {
    "id": "2026-12-09-pm",

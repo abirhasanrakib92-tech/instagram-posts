@@ -1,0 +1,164 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="mock-url" content="ops.aquanet.water/network">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+:root{--bg:#061418;--c1:#0B2127;--c2:#112B32;--t1:#ECFBFD;--t2:rgba(236,251,253,.72);--t3:rgba(236,251,253,.48);--cy:#67E8F9;--coral:#FF6B4A;--line:rgba(255,255,255,.06)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1440px;height:960px;overflow:hidden;font-family:'Space Grotesk';color:var(--t1);background:var(--bg);-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
+.page{display:grid;grid-template-columns:688px 688px;column-gap:16px;grid-template-rows:56px 848px;row-gap:16px;padding:20px 24px}
+.half{display:flex;flex-direction:column;gap:16px;min-height:0}
+.card{background:var(--c1);border-radius:24px;padding:24px;position:relative;overflow:hidden}
+.mono{font-family:'JetBrains Mono';font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--t3)}
+.ch{display:flex;align-items:center;justify-content:space-between}
+.h{font-size:20px;font-weight:500;letter-spacing:-.4px;margin-top:8px}
+.ax{font-family:'JetBrains Mono';font-size:11px;fill:rgba(236,251,253,.42)}
+.xl{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.8px;fill:rgba(236,251,253,.5)}
+.val{font-family:'Space Grotesk';font-size:14px;font-weight:500;fill:#ECFBFD}
+.bub{font-family:'Space Grotesk';font-size:13px;font-weight:700;fill:#061418}
+.pill{display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 12px;border-radius:999px;font-size:13px;white-space:nowrap;background:var(--c2);color:var(--t2)}
+/* top bar */
+.top{display:flex;align-items:center;gap:8px}
+.logo{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:600;letter-spacing:-.8px;margin-right:24px}
+.logo i{width:40px;height:40px;border-radius:12px 12px 12px 4px;background:linear-gradient(135deg,#CFFAFE,#67E8F9 50%,#0EA5B7);display:grid;place-items:center}
+.tabs{display:flex;gap:4px;padding:4px;height:56px;border-radius:999px;background:var(--c1)}
+.tabs a{height:48px;padding:0 20px;border-radius:999px;display:flex;align-items:center;gap:8px;font-size:15px;color:var(--t2)}
+.tabs a.on{background:var(--t1);color:var(--bg);font-weight:600}
+.rgt{justify-content:flex-end}
+.stat{height:56px;border-radius:999px;background:var(--c1);display:flex;align-items:center;gap:12px;padding:0 20px;font-size:14px;color:var(--t2);margin-right:auto}
+.stat b{color:var(--t1);font-weight:600}
+.dot{width:8px;height:8px;border-radius:50%;background:#5EEAD4;box-shadow:0 0 12px #5EEAD4}
+.rb{width:56px;height:56px;border-radius:50%;background:var(--c1);display:grid;place-items:center;position:relative}
+.rb em{position:absolute;top:14px;right:16px;width:8px;height:8px;border-radius:50%;background:var(--coral)}
+.user{display:flex;align-items:center;gap:12px;border-radius:999px;padding:4px 20px 4px 4px;height:56px;background:var(--c1)}
+.user .ph{width:48px;height:48px}
+.user b{display:block;font-size:14px;font-weight:600}.user span{font-size:12px;color:var(--t3)}
+.ph{border-radius:50%;background-size:cover;background-position:center 30%;flex:none}
+/* hero: valve tag */
+.hero{height:400px;flex:none;border-radius:28px;padding:28px 32px;color:#032A31;
+ background:radial-gradient(120% 140% at 0% 0%,#E6FDFF 0%,#A5F3FC 38%,#4FD8EB 72%,#22B8CF 100%);
+ clip-path:polygon(0 0,calc(100% - 72px) 0,100% 72px,100% 100%,0 100%);position:relative}
+.hero .hole{position:absolute;top:20px;right:100px;width:24px;height:24px;border-radius:50%;background:var(--bg);box-shadow:inset 0 2px 4px rgba(0,0,0,.3)}
+.hero .mono{color:rgba(3,42,49,.62)}
+.live{display:inline-flex;align-items:center;gap:8px;height:28px;padding:0 12px;border-radius:999px;background:rgba(3,42,49,.1);font-size:12px;font-weight:600}
+.live i{width:8px;height:8px;border-radius:50%;background:#032A31}
+.big{display:flex;align-items:flex-end;gap:12px;margin-top:12px}
+.big b{font-size:112px;font-weight:300;letter-spacing:-6px;line-height:100px}
+.big b em{font-style:normal;opacity:.4}
+.big span{font-size:24px;font-weight:500;padding-bottom:12px}
+.big .d span{font-size:13px;padding-bottom:0}
+.big .d{margin-left:auto;align-self:center;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.dk{height:32px;padding:0 12px;border-radius:999px;background:#032A31;color:#A5F3FC;font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.lt{height:32px;padding:0 12px;border-radius:999px;background:rgba(255,255,255,.5);font-size:13px;font-weight:500;display:inline-flex;align-items:center;gap:6px}
+.tanks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.tank{display:flex;gap:16px;align-items:flex-end;background:rgba(255,255,255,.32);border-radius:20px;padding:12px}
+.tube{width:40px;height:136px;border-radius:20px;border:1.5px solid rgba(3,42,49,.45);position:relative;overflow:hidden;flex:none}
+.tube i{position:absolute;left:3px;right:3px;bottom:3px;border-radius:16px;background:linear-gradient(#0E7C8C,#032A31)}
+.tube i:before{content:"";position:absolute;left:0;right:0;top:0;height:6px;border-radius:16px;background:rgba(255,255,255,.35)}
+.tank .n{font-size:13px;font-weight:600}
+.tank .p{font-size:36px;font-weight:400;letter-spacing:-1.2px;line-height:40px;margin-top:4px}
+.tank .m{font-size:12px;color:rgba(3,42,49,.62);margin-top:2px}
+.tank.low .p{color:#B3361E}
+/* waterfall */
+.wf{flex:1}
+.wfh{display:flex;justify-content:space-between;align-items:flex-start}
+.nrw{text-align:right}
+.nrw b{font-size:40px;font-weight:300;letter-spacing:-2px;line-height:44px}
+.nrw b em{font-style:normal;color:var(--coral)}
+.nrw div{font-size:12px;color:var(--t3)}
+.chart{margin-top:24px}
+/* tile map */
+.map{height:416px;flex:none}
+.tiles{display:grid;grid-template-columns:repeat(8,72px);grid-auto-rows:64px;gap:8px;margin-top:20px}
+.tl{border-radius:12px;padding:8px 10px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid rgba(255,255,255,.04)}
+.tl span{font-family:'JetBrains Mono';font-size:11px;color:var(--t3)}
+.tl b{font-size:16px;font-weight:500;letter-spacing:-.3px}
+.tl.riv{background:repeating-linear-gradient(135deg,rgba(103,232,249,.05) 0 4px,transparent 4px 10px);border:1px dashed rgba(103,232,249,.14)}
+.tl.warm{background:rgba(255,176,128,.22);border-color:rgba(255,176,128,.3)}
+.tl.lit{background:linear-gradient(160deg,#FFB199,#FF6B4A);border:none;box-shadow:0 0 0 4px rgba(255,107,74,.18),0 0 32px rgba(255,107,74,.55)}
+.tl.lit span{color:rgba(40,8,0,.7);font-weight:700}.tl.lit b{color:#280800;font-weight:700}
+.leg{display:flex;align-items:center;gap:20px;margin-top:20px;font-size:12px;color:var(--t2)}
+.leg span{display:flex;align-items:center;gap:8px}
+.leg i{width:16px;height:12px;border-radius:4px}
+.scale{display:flex;gap:2px}.scale i{width:12px}
+.alert{margin-left:auto;display:flex;align-items:center;gap:8px;color:var(--t1);font-weight:500}
+/* bottom row */
+.row{display:grid;grid-template-columns:336px 336px;gap:16px;height:416px}
+.dialw{position:relative;margin:28px auto 0;width:288px;height:288px}
+.dialc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.dialc b{font-size:28px;font-weight:400;letter-spacing:-1px;line-height:32px}
+.dialc span{font-size:11px;color:var(--t3);font-family:'JetBrains Mono';letter-spacing:.8px;margin-top:4px}
+.crew{display:flex;flex-direction:column;gap:16px;margin-top:24px}
+.cr{display:flex;align-items:center;gap:12px}
+.cr .ph{width:40px;height:40px}
+.cr .who{flex:1;min-width:0}
+.cr .who b{display:block;font-size:14px;font-weight:600}
+.cr .who span{font-size:12px;color:var(--t3)}
+.st{height:24px;padding:0 10px;border-radius:999px;font-size:11px;font-weight:700;display:inline-flex;align-items:center;color:#061418}
+.btn{margin-top:24px;height:48px;border-radius:999px;background:var(--coral);color:#1E0600;font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 8px 24px rgba(255,107,74,.35)}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs><filter id="gl" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="6"/></filter></defs></svg>
+<div class="page">
+ <div class="top">
+  <div class="logo"><i>{{icon:droplet:20:#032A31:2.2}}</i>aquanet</div>
+  <div class="tabs"><a class="on">{{icon:waypoints:16:#061418:2}}Network</a><a>Zones</a><a>Assets</a><a>Crews</a></div>
+ </div>
+ <div class="top rgt">
+  <div class="stat"><span class="dot"></span>SCADA live · <b>412 sensors</b> · synced 08:30</div>
+  <div class="rb">{{icon:search:20:#ECFBFD}}</div>
+  <div class="rb">{{icon:bell:20:#ECFBFD}}<em></em></div>
+  <div class="user"><div class="ph" style="background-image:url(mei.jpg)"></div><div><b>Mei Tanaka</b><span>Network controller</span></div></div>
+ </div>
+
+ <div class="half">
+  <div class="hero">
+   <div class="hole"></div>
+   <div class="ch" style="padding-right:120px"><span class="mono">System input · last 24h</span><span class="live"><i></i>Tue 9 Dec · 08:30</span></div>
+   <div class="big"><b>184<em>.6</em></b><span>ML</span>
+    <div class="d"><span class="dk">{{icon:trending-down:14:#A5F3FC:2.2}}2.1% vs 7-day avg</span><span class="lt">{{icon:gauge:14:#032A31:2}}Avg pressure 3.8 bar</span></div>
+   </div>
+   <div class="tanks">
+    <div class="tank"><div class="tube"><i style="height:82%"></i></div><div><div class="n">Kestrel Hill</div><div class="p">82%</div><div class="m">36.1 of 44 ML</div></div></div>
+    <div class="tank"><div class="tube"><i style="height:64%"></i></div><div><div class="n">Millbrook</div><div class="p">64%</div><div class="m">19.2 of 30 ML</div></div></div>
+    <div class="tank low"><div class="tube"><i style="height:41%"></i></div><div><div class="n">Southgate</div><div class="p">41%</div><div class="m">8.2 of 20 ML</div></div></div>
+   </div>
+  </div>
+  <div class="card wf">
+   <div class="wfh">
+    <div><div class="mono">Water balance · ML / 24h</div><div class="h">Where yesterday's water went</div></div>
+    <div class="nrw"><b><em>17.5%</em> NRW</b><div>32.3 ML not billed · target 15%</div></div>
+   </div>
+   <div class="chart"><svg width="632" height="320" overflow="visible"><defs>
+<linearGradient id="coral" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB199"/><stop offset="1" stop-color="#FF6B4A"/></linearGradient>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="rgba(255,107,74,.08)"/><line x1="0" y1="0" x2="0" y2="6" stroke="rgba(255,138,101,.45)" stroke-width="2"/></pattern>
+<filter id="gl2" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="10"/></filter></defs><line x1="0" x2="600" y1="288.0" y2="288.0" stroke="rgba(255,255,255,.06)"/><text x="608" y="292.0" class="ax">0</text><line x1="0" x2="600" y1="220.0" y2="220.0" stroke="rgba(255,255,255,.06)"/><text x="608" y="224.0" class="ax">50</text><line x1="0" x2="600" y1="152.0" y2="152.0" stroke="rgba(255,255,255,.06)"/><text x="608" y="156.0" class="ax">100</text><line x1="0" x2="600" y1="84.0" y2="84.0" stroke="rgba(255,255,255,.06)"/><text x="608" y="88.0" class="ax">150</text><line x1="0" x2="600" y1="16.0" y2="16.0" stroke="rgba(255,255,255,.06)"/><text x="608" y="20.0" class="ax">200</text><rect x="26.0" y="36.9" width="48" height="251.1" rx="8" fill="rgba(207,250,254,.30)"/><text x="50.0" y="24.9" text-anchor="middle" class="val">184.6</text><text x="50.0" y="312.0" text-anchor="middle" class="xl">INPUT</text><rect x="126.0" y="36.9" width="48" height="207.1" rx="8" fill="rgba(207,250,254,.16)"/><text x="150.0" y="24.9" text-anchor="middle" class="val">152.3</text><line x1="74.0" x2="126.0" y1="36.9" y2="36.9" stroke="rgba(255,255,255,.22)" stroke-dasharray="3 3"/><text x="150.0" y="312.0" text-anchor="middle" class="xl">BILLED</text><rect x="226.0" y="244.1" width="48" height="4.2" rx="2" fill="rgba(207,250,254,.16)"/><text x="250.0" y="232.1" text-anchor="middle" class="val">3.1</text><line x1="174.0" x2="226.0" y1="244.1" y2="244.1" stroke="rgba(255,255,255,.22)" stroke-dasharray="3 3"/><text x="250.0" y="312.0" text-anchor="middle" class="xl">UNBILLED</text><rect x="326.0" y="248.3" width="48" height="9.2" rx="2" fill="rgba(207,250,254,.16)"/><text x="350.0" y="236.3" text-anchor="middle" class="val">6.8</text><line x1="274.0" x2="326.0" y1="248.3" y2="248.3" stroke="rgba(255,255,255,.22)" stroke-dasharray="3 3"/><text x="350.0" y="312.0" text-anchor="middle" class="xl">APPARENT</text><rect x="426.0" y="257.5" width="48" height="30.5" rx="8" fill="url(#coral)" filter="url(#gl2)"/><rect x="426.0" y="257.5" width="48" height="30.5" rx="8" fill="url(#coral)"/><g transform="translate(410.0,217.5)"><rect width="80" height="28" rx="14" fill="#fff"/><text x="40" y="19" text-anchor="middle" class="bub">22.4 ML</text></g><line x1="374.0" x2="426.0" y1="257.5" y2="257.5" stroke="rgba(255,255,255,.22)" stroke-dasharray="3 3"/><text x="450.0" y="312.0" text-anchor="middle" class="xl">REAL LOSS</text><rect x="526.0" y="244.1" width="48" height="43.9" rx="8" fill="url(#hatch)" stroke="rgba(255,138,101,.5)" stroke-dasharray="4 4"/><text x="550.0" y="232.1" text-anchor="middle" class="val">32.3</text><text x="550.0" y="312.0" text-anchor="middle" class="xl">NON-REVENUE</text></svg></div>
+  </div>
+ </div>
+
+ <div class="half">
+  <div class="card map">
+   <div class="ch"><div><div class="mono">District metered areas · night flow 02:00–04:00</div><div class="h">Leak watch, 27 zones</div></div><span class="pill">{{icon:map:14:#ECFBFD:2}}City view</span></div>
+   <div class="tiles"><div class="tl " style="background:rgba(103,232,249,0.062)"><span>N01</span><b>-2%</b></div><div class="tl " style="background:rgba(103,232,249,0.098)"><span>N02</span><b>+1%</b></div><div class="tl " style="background:rgba(103,232,249,0.134)"><span>N03</span><b>+4%</b></div><div class="tl " style="background:rgba(103,232,249,0.074)"><span>N04</span><b>-1%</b></div><div class="tl riv"></div><div class="tl " style="background:rgba(103,232,249,0.122)"><span>N06</span><b>+3%</b></div><div class="tl " style="background:rgba(103,232,249,0.086)"><span>N07</span><b>0%</b></div><div class="tl " style="background:rgba(103,232,249,0.110)"><span>N08</span><b>+2%</b></div><div class="tl " style="background:rgba(103,232,249,0.146)"><span>C09</span><b>+5%</b></div><div class="tl " style="background:rgba(103,232,249,0.110)"><span>C10</span><b>+2%</b></div><div class="tl " style="background:rgba(103,232,249,0.050)"><span>C11</span><b>-3%</b></div><div class="tl riv"></div><div class="tl warm"><span>C13</span><b>+9%</b></div><div class="tl lit"><span>DMA-14</span><b>+38%</b></div><div class="tl " style="background:rgba(103,232,249,0.158)"><span>C15</span><b>+6%</b></div><div class="tl " style="background:rgba(103,232,249,0.098)"><span>E16</span><b>+1%</b></div><div class="tl " style="background:rgba(103,232,249,0.086)"><span>C17</span><b>0%</b></div><div class="tl warm"><span>C18</span><b>+12%</b></div><div class="tl riv"></div><div class="tl " style="background:rgba(103,232,249,0.122)"><span>R20</span><b>+3%</b></div><div class="tl " style="background:rgba(103,232,249,0.074)"><span>C21</span><b>-1%</b></div><div class="tl " style="background:rgba(103,232,249,0.170)"><span>C22</span><b>+7%</b></div><div class="tl " style="background:rgba(103,232,249,0.110)"><span>E23</span><b>+2%</b></div><div class="tl " style="background:rgba(103,232,249,0.062)"><span>E24</span><b>-2%</b></div><div class="tl " style="background:rgba(103,232,249,0.098)"><span>S25</span><b>+1%</b></div><div class="tl riv"></div><div class="tl " style="background:rgba(103,232,249,0.134)"><span>S27</span><b>+4%</b></div><div class="tl " style="background:rgba(103,232,249,0.110)"><span>S28</span><b>+2%</b></div><div class="tl warm"><span>S29</span><b>+15%</b></div><div class="tl " style="background:rgba(103,232,249,0.086)"><span>S30</span><b>0%</b></div><div class="tl " style="background:rgba(103,232,249,0.122)"><span>S31</span><b>+3%</b></div><div class="tl riv"></div></div>
+   <div class="leg"><span><span class="scale"><i style="background:rgba(103,232,249,.06);height:12px;border-radius:3px"></i><i style="background:rgba(103,232,249,.13);height:12px;border-radius:3px"></i><i style="background:rgba(103,232,249,.2);height:12px;border-radius:3px"></i></span>vs baseline</span><span><i style="background:rgba(255,176,128,.4)"></i>Watch &gt;8%</span><span><i style="background:repeating-linear-gradient(135deg,rgba(103,232,249,.3) 0 2px,transparent 2px 5px)"></i>River</span>
+    <span class="alert">{{icon:triangle-alert:16:#FF6B4A:2}}DMA-14 Harbourside · 4.1 L/s over</span></div>
+  </div>
+  <div class="row">
+   <div class="card">
+    <div class="mono">Demand · 24h dial</div><div class="h">Morning peak at 07:00</div>
+    <div class="dialw"><svg width="288" height="288" viewBox="0 0 288 288" overflow="visible"><circle cx="144" cy="144" r="64" fill="none" stroke="rgba(255,255,255,.05)"/><circle cx="144" cy="144" r="80" fill="none" stroke="rgba(255,255,255,.05)"/><circle cx="144" cy="144" r="96" fill="none" stroke="rgba(255,255,255,.05)"/><circle cx="144" cy="144" r="112" fill="none" stroke="rgba(255,255,255,.05)"/><circle cx="144" cy="144" r="128" fill="none" stroke="rgba(255,255,255,.05)"/><line x1="144.0" y1="80.0" x2="144.0" y2="53.9" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="160.6" y1="82.2" x2="166.6" y2="59.5" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="176.0" y1="88.6" x2="186.9" y2="69.6" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="189.3" y1="98.7" x2="204.3" y2="83.7" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="199.4" y1="112.0" x2="218.8" y2="100.8" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="205.8" y1="127.4" x2="234.7" y2="119.7" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="208.0" y1="144.0" x2="256.0" y2="144.0" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="205.8" y1="160.6" x2="266.6" y2="176.9" stroke="#67E8F9" stroke-width="7" stroke-linecap="round" filter="url(#gl)"/><line x1="205.8" y1="160.6" x2="266.6" y2="176.9" stroke="#CFFAFE" stroke-width="7" stroke-linecap="round"/><line x1="199.4" y1="176.0" x2="250.2" y2="205.3" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="189.3" y1="189.3" x2="224.0" y2="224.0" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="176.0" y1="199.4" x2="198.7" y2="238.7" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="160.6" y1="205.8" x2="172.0" y2="248.6" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="144.0" y1="208.0" x2="144.0" y2="253.9" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="127.4" y1="205.8" x2="116.1" y2="248.1" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="112.0" y1="199.4" x2="91.5" y2="235.0" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="98.7" y1="189.3" x2="70.1" y2="217.9" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="88.6" y1="176.0" x2="50.7" y2="197.9" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="82.2" y1="160.6" x2="32.7" y2="173.8" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="80.0" y1="144.0" x2="21.9" y2="144.0" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="82.2" y1="127.4" x2="29.1" y2="113.2" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="88.6" y1="112.0" x2="47.0" y2="88.0" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="98.7" y1="98.7" x2="70.1" y2="70.1" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="112.0" y1="88.6" x2="94.9" y2="59.0" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><line x1="127.4" y1="82.2" x2="119.8" y2="53.8" stroke="rgba(207,250,254,.22)" stroke-width="7" stroke-linecap="round"/><text x="144.0" y="96.0" text-anchor="middle" class="ax">00</text><text x="196.0" y="148.0" text-anchor="middle" class="ax">06</text><text x="144.0" y="200.0" text-anchor="middle" class="ax">12</text><text x="92.0" y="148.0" text-anchor="middle" class="ax">18</text><g transform="translate(182.6,188.9)"><rect width="76" height="28" rx="14" fill="#fff"/><text x="38" y="19" text-anchor="middle" class="bub">11.8 ML/h</text></g></svg><div class="dialc"><b>7.7</b><span>ML/H AVG</span></div></div>
+   </div>
+   <div class="card">
+    <div class="ch"><div class="mono">Field crews</div><span class="mono" style="color:var(--t2)">5 crews today</span></div>
+    <div class="crew">
+     <div class="cr"><div class="ph" style="background-image:url(rohan.jpg)"></div><div class="who"><b>Rohan Das</b><span>DMA-14 · acoustic sweep</span></div><span class="st" style="background:#FF8A65">En route</span></div>
+     <div class="cr"><div class="ph" style="background-image:url(olivia.jpg)"></div><div class="who"><b>Olivia Grant</b><span>S29 · valve check</span></div><span class="st" style="background:#67E8F9">On site</span></div>
+     <div class="cr"><div class="ph" style="background-image:url(karim.jpg)"></div><div class="who"><b>Karim Haddad</b><span>C18 · hydrant flush</span></div><span class="st" style="background:#5EEAD4">Done</span></div>
+     <div class="cr"><div class="ph" style="background-image:url(daniel.jpg)"></div><div class="who"><b>Daniel Reyes</b><span>Southgate pump 3</span></div><span class="st" style="background:#CBD5E1">Standby</span></div>
+     <div class="cr"><div class="ph" style="background-image:url(marcus.jpg)"></div><div class="who"><b>Marcus Lee</b><span>N06 · meter swap</span></div><span class="st" style="background:#5EEAD4">Done</span></div>
+    </div>
+    <div class="btn">{{icon:send:16:#1E0600:2.2}}Dispatch to DMA-14</div>
+   </div>
+  </div>
+ </div>
+</div>
+</body></html>
