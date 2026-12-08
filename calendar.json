@@ -1946,7 +1946,7 @@
    "status": "ready",
    "design_dir": "designs/2026-12-02-am-halves-bill-split-app",
    "image": null,
-   "caption": null,
+   "caption": "The flat group chat is where rent splits go to die.\nBill splitting app UI design: shared rent, utilities and groceries for flatmates\nEvery bill is pinned onto a photo of the flat itself, the split bar shows who paid what against a fair share, and one swipe settles a debt. Ember glass, one coral accent, Manrope at 200 for the big totals.\nSave this for your next fintech app project.\nWould you trust an app to tell your flatmates they owe you?\n\n#uiux #mobileappdesign #appdesign #fintechdesign #fintech",
    "media_id": null,
    "format": "carousel-app-v4",
    "ai": true,
@@ -1965,7 +1965,8 @@
    ],
    "approved": "owner said \"সব কিছু ঠিক আছে\" in session 2026-12-01 ~19:40 Dhaka (Caliber hero photo swapped per his note)",
    "light_design_dir": "designs/2026-12-02-am-halo-ring-app",
-   "moved_from": "2026-12-02-am"
+   "moved_from": "2026-12-02-am",
+   "publish_note": "2026-12-08 20:4x Dhaka: not posted, Windsor Instagram account inactive (password_changed)"
   },
   {
    "id": "2026-12-09-am",
