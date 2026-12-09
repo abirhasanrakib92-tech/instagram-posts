@@ -2019,7 +2019,10 @@
    "light_design_dir": "designs/2026-12-02-am-halo-ring-app",
    "moved_from": "2026-12-08-pm",
    "schedule_note": "owner 2026-12-08 ~23:59 Dhaka: post only Halves on 2026-12-09 am; do not post or schedule any other post",
-   "posted_at": "2026-12-09T08:40+06:00"
+   "posted_at": "2026-12-09T08:40+06:00",
+   "replied_comment_ids": [
+    "18121323425032194"
+   ]
   },
   {
    "id": "2026-12-09-pm",
