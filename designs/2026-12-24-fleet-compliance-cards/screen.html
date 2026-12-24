@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fleet compliance cards</title>
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+/* tokens from Figma file "Fleet Management Case Study", Section 4 (2226:11622) */
+:root{--bg-card:#fff;--text-primary:#000;--text-secondary:#797979;--border-default:#dadadb;--border-subtle:#efefef;--bg-muted:#dadadb;
+ --brand:#f96503;--danger:#d73609;--success:#08a525;--success-soft:#44e8621a;--warning:#c27a00;
+ --r-lg:16px;--r-sm:8px;--sp4:4px;--sp8:8px;--sp12:12px;--sp16:16px;--sp24:24px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#474747;min-height:100vh;display:grid;place-items:center;padding:67px 53px 31px;
+ font:400 12px/1.12 'Inter Display','Inter Tight',system-ui,sans-serif;color:var(--text-primary);-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
+.row{display:grid;grid-template-columns:repeat(3,458px);gap:8px}
+@media (max-width:1460px){.row{grid-template-columns:repeat(auto-fit,minmax(320px,458px));justify-content:center}}
+.card{background:var(--bg-card);border-radius:var(--r-lg);padding:var(--sp16);display:flex;flex-direction:column;gap:var(--sp16);min-height:330px;overflow:hidden}
+.head{display:flex;align-items:center;justify-content:space-between;height:34px}
+h2{font:500 18px/1.08 'Space Grotesk';letter-spacing:-.03em}
+.sec{color:var(--text-secondary)}
+.big{font:500 28px/1.08 'Space Grotesk';letter-spacing:-.02em}
+.metric{display:flex;align-items:flex-end;gap:var(--sp8)}
+.metric .unit{color:var(--text-secondary);margin-left:4px}
+.chip{display:inline-flex;align-items:center;gap:2px;padding:var(--sp4) var(--sp8);border-radius:var(--r-sm);background:var(--success-soft);color:var(--success);font-weight:500;line-height:1.08;letter-spacing:-.02em;white-space:nowrap}
+.chip img{display:block}
+/* labelled bar rows */
+.bars{display:flex;flex-direction:column;gap:var(--sp16)}
+.bar{display:flex;align-items:center;gap:10px}
+.bar .lbl{width:72px;flex:none;color:var(--text-secondary);white-space:nowrap}
+.track{flex:1;min-width:1px;height:8px;border-radius:999px;background:var(--border-default);overflow:hidden}
+.fill{height:100%;border-radius:inherit;background:var(--brand)}
+.bar .val{width:26px;text-align:right;flex:none}
+/* compliance */
+.c1{gap:var(--sp24)}
+.donut{position:relative;width:260px;height:140px;align-self:center}
+.donut img{display:block}
+.donut .mid{position:absolute;left:50%;top:74px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:var(--sp8);white-space:nowrap}
+.donut .mid .sub{display:flex;align-items:center;gap:6px}
+.donut .mid .chip{padding:2px 6px}
+.below{color:var(--warning)}
+/* expiring */
+.due .track{height:14px;border-radius:4px;background:none}
+.due .fill{border-radius:4px}
+.due .val{width:20px}
+.alert{color:var(--danger)}
+.h3{font:500 11px/normal 'Inter',system-ui,sans-serif;letter-spacing:-.01em}
+.next{display:flex;flex-direction:column;gap:var(--sp16)}
+.next li{display:flex;align-items:center;gap:var(--sp8);list-style:none}
+.next li i{width:10px;height:10px;border-radius:3px;flex:none;background:var(--brand)}
+.next li.over i{background:var(--danger)}
+.next li span{flex:1;min-width:0}
+/* inspections */
+.btn{display:inline-flex;align-items:center;gap:var(--sp8);height:34px;padding:var(--sp8) var(--sp12);border:1px solid var(--border-subtle);border-radius:var(--r-sm);background:none;font:400 14px/1.08 'Space Grotesk';letter-spacing:-.03em;color:var(--text-primary);cursor:pointer}
+.btn:hover{background:#f7f7f7}
+.btn:focus-visible,.col:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.chart{position:relative;height:170px}
+.grid{position:absolute;left:30px;width:396px;height:1px}
+.grid img{display:block}
+.ytick{position:absolute;color:var(--text-secondary);right:404px}
+.col{position:absolute;bottom:18px;width:28px;cursor:default;border-radius:4px 4px 0 0}
+.col .p{position:absolute;bottom:0;left:0;right:0;background:var(--brand);opacity:.35}
+.col .f{position:absolute;left:0;right:0;background:var(--danger);opacity:.6;border-radius:4px 4px 0 0}
+.col.now .p,.col.now .f{opacity:1}
+.col .pct,.col .m{position:absolute;left:50%;transform:translateX(-50%);color:var(--text-secondary);white-space:nowrap}
+.col .m{bottom:-18px}
+.col.now .pct,.col.now .m{color:var(--text-primary)}
+.col:hover .p,.col:focus-visible .p{opacity:.6}.col.now:hover .p{opacity:1}
+.tip{position:absolute;z-index:2;pointer-events:none;background:#141414;color:#fff;border-radius:var(--r-sm);padding:8px 10px;line-height:1.4;white-space:nowrap;opacity:0;transform:translate(-50%,-100%) translateY(-6px);transition:opacity .12s}
+.tip.on{opacity:1}
+.legend{display:flex;align-items:center;gap:14px;color:var(--text-secondary)}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{width:9px;height:9px;border-radius:2px;background:var(--brand)}
+.legend i.f{background:var(--danger)}
+@media (prefers-reduced-motion:reduce){.tip{transition:none}}
+</style></head>
+<body>
+<main class="row">
+
+<section class="card c1" aria-labelledby="t1">
+  <div class="head"><h2 id="t1">Compliance Score</h2></div>
+  <div class="donut" role="img" aria-label="Fleet compliance 92 percent, up 1.5 percent">
+    <img src="assets/semi-donut.svg" width="260" height="140" alt="">
+    <div class="mid">
+      <div><span class="big">92</span><span class="sec">%</span></div>
+      <div class="sub sec">compliant <span class="chip"><img src="assets/arrow-up-02.svg" width="14" height="14" alt="">1.5%</span></div>
+    </div>
+  </div>
+  <div class="bars">
+    <div class="bar"><span class="lbl">Documents</span><div class="track"><div class="fill" style="width:96%"></div></div><span class="val">96%</span></div>
+    <div class="bar"><span class="lbl">Licenses</span><div class="track"><div class="fill" style="width:94%"></div></div><span class="val">94%</span></div>
+    <div class="bar"><span class="lbl">HOS</span><div class="track"><div class="fill" style="width:87%"></div></div><span class="val below" title="Below 90% target">87%</span></div>
+  </div>
+</section>
+
+<section class="card due" aria-labelledby="t2">
+  <div class="head"><h2 id="t2">Expiring Documents</h2></div>
+  <div class="metric"><div><span class="big">12</span><span class="unit">docs</span></div><span class="sec">due in next 30 days · <b class="alert" style="font-weight:400">1 overdue</b></span></div>
+  <div class="bars">
+    <div class="bar"><span class="lbl">Overdue</span><div class="track"><div class="fill" style="width:45px;background:var(--danger)"></div></div><span class="val">1</span></div>
+    <div class="bar"><span class="lbl">0–7 days</span><div class="track"><div class="fill" style="width:135px"></div></div><span class="val">3</span></div>
+    <div class="bar"><span class="lbl">8–14 days</span><div class="track"><div class="fill" style="width:90px;opacity:.55"></div></div><span class="val">2</span></div>
+    <div class="bar"><span class="lbl">15–30 days</span><div class="track"><div class="fill" style="width:270px;opacity:.3"></div></div><span class="val">6</span></div>
+  </div>
+  <p class="h3">Next to renew</p>
+  <ul class="next">
+    <li class="over"><i></i><span>TRK-204 · Vehicle insurance</span><em class="alert" style="font-style:normal">Expired 2 days ago</em></li>
+    <li><i></i><span>DRV-08 · Driver license</span><em class="sec" style="font-style:normal">Expires in 3 days</em></li>
+  </ul>
+</section>
+
+<section class="card" aria-labelledby="t3">
+  <div class="head"><h2 id="t3">Inspections</h2>
+    <button class="btn" type="button" aria-haspopup="listbox">Last 6 months <img src="assets/arrow-down-01.svg" width="18" height="18" alt=""></button>
+  </div>
+  <div class="metric" style="align-items:center"><div><span class="big" style="letter-spacing:-.03em">53</span><span class="unit">this month</span></div><span class="chip"><img src="assets/arrow-up-02.svg" width="14" height="14" alt="">8%</span></div>
+  <div class="chart" id="chart">
+    <div class="grid" style="top:152px"><img src="assets/line-base.svg" width="396" height="1" alt=""></div>
+    <div class="grid" style="top:103px"><img src="assets/line-grid.svg" width="396" height="1" alt=""></div>
+    <div class="grid" style="top:55px"><img src="assets/line-grid.svg" width="396" height="1" alt=""></div>
+    <div class="grid" style="top:6px"><img src="assets/line-grid.svg" width="396" height="1" alt=""></div>
+    <span class="ytick" style="top:144px">0</span><span class="ytick" style="top:95px">20</span><span class="ytick" style="top:47px">40</span><span class="ytick" style="top:-2px">60</span>
+    <div class="tip" id="tip" role="status"></div>
+  </div>
+  <div class="legend"><span><i></i>Passed</span><span><i class="f"></i>Failed</span><span>Labels = pass rate</span></div>
+</section>
+
+</main>
+<script>
+// counts read off the Figma bar heights (146px = 60 inspections)
+const months=[['Jan',31,3],['Feb',35,4],['Mar',28,2],['Apr',33,3],['May',40,3],['Jun',49,4]];
+const px=146/60, chart=document.getElementById('chart'), tip=document.getElementById('tip');
+months.forEach(([m,p,f],i)=>{
+  const rate=Math.round(p/(p+f)*100), hp=p*px, hf=f*px, now=i===months.length-1;
+  const c=document.createElement('div');
+  c.className='col'+(now?' now':''); c.tabIndex=0;
+  c.style.left=(48.17+i*64.33)+'px'; c.style.height=(hp+hf+1)+'px';
+  c.setAttribute('aria-label',`${m}: ${p} passed, ${f} failed, ${rate}% pass rate`);
+  c.innerHTML=`<div class="p" style="height:${hp}px"></div><div class="f" style="bottom:${hp+1}px;height:${hf}px"></div><span class="pct" style="bottom:${hp+hf+4}px">${rate}%</span><span class="m">${m}</span>`;
+  const show=()=>{tip.innerHTML=`<b>${m}</b> · ${p+f} inspections<br>${p} passed · ${f} failed`;tip.style.left=Math.min(48.17+i*64.33+14,chart.clientWidth-tip.offsetWidth/2)+'px';tip.style.top=(152-hp-hf-22)+'px';tip.classList.add('on')};
+  const hide=()=>tip.classList.remove('on');
+  c.onmouseenter=c.onfocus=show; c.onmouseleave=c.onblur=hide;
+  chart.appendChild(c);
+});
+console.assert(months.at(-1)[1]+months.at(-1)[2]===53,'Jun total must match the 53 metric');
+</script>
+</body></html>
